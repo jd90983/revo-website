@@ -1,0 +1,72 @@
+{
+  "batchId": "2026-12-03-auto-1-page",
+  "source": {
+    "kind": "owner-approved-exact-copy",
+    "reference": "Owner-approved exact public copy; evidence/2026-12-03/2026-12-03-auto-1-page-approved-public-copy.txt SHA256 ffe5587c8432f6902e868d5a144755da8221f590306afd6af743ab87784e11b5; keywords approved by Jorge Perez (owner) in Slack (message n8n-exec-164458-keywords@2026-12-03T19:54:39.127Z) and copy approved in Slack (message n8n-exec-164458-copy@2026-12-03T19:56:07.666Z) on December 3, 2026; implementation by the Revo SEO automation"
+  },
+  "operations": [
+    {
+      "op": "update",
+      "record": {
+        "slug": "ai-phone-assistant",
+        "title": "Best AI Phone Assistant for Home Service Teams",
+        "description": "Discover how the best AI phone assistant can help your home service business answer calls, book appointments, and support your team daily.",
+        "navigationLabel": "Team Support",
+        "eyebrow": "AI for Home Services",
+        "lead": "The best AI phone assistant is designed to answer every call your home service business receives, following your script and rules. It can book appointments, send follow-up texts, and log call details, ensuring you never miss a lead. This guide explains how the best AI phone assistant fits into your daily operations and supports your team.",
+        "intro": "The best AI phone assistant is designed to answer every call your home service business receives, following your script and rules. It can book appointments, send follow-up texts, and log call details, ensuring you never miss a lead. This guide explains how the best AI phone assistant fits into your daily operations and supports your team.",
+        "sections": [
+          {
+            "title": "How Calls Are Answered and Managed",
+            "paragraphs": [
+              "When a customer calls your business, the ai phone assistant answers right away, using your preferred greeting and script. It can handle questions, gather information, and ensure every caller feels heard. All calls are logged, and summaries are created automatically, so you always know what happened on each call."
+            ],
+            "items": []
+          },
+          {
+            "title": "Booking Appointments and Following Up",
+            "paragraphs": [
+              "The ai phone assistant can book appointments directly into your calendar, following your rules for availability and service types. After the call, it sends a confirmation and follow-up message by SMS. This keeps customers informed and reduces no-shows, while freeing up your team from scheduling tasks."
+            ],
+            "items": []
+          },
+          {
+            "title": "Connecting Your Team and Staying Organized",
+            "paragraphs": [
+              "For businesses that need more, the ai phone assistant can transfer calls to your team, connect with field service software, and provide call recordings and transcripts. This helps your team stay organized, ensures nothing is missed, and makes it easier to manage customer relationships."
+            ],
+            "items": []
+          },
+          {
+            "title": "Where Revo fits",
+            "paragraphs": [
+              "Revo answers the calls you forward to it, 24/7, and follows your script and rules. It books appointments, sends SMS follow-up and logs a summary of every call. On Crew and Fleet it can transfer calls to your team and connect to your field service software. Solo is $175/month, and new accounts pay half price for the first 3 paid months ($87.50/month). You can start with your next 10 calls answered free, no card needed. [See Revo's plans](/pricing)"
+            ],
+            "items": []
+          },
+          {
+            "title": "Frequently asked questions",
+            "paragraphs": [
+              "### Can the ai phone assistant give quotes or prices to callers?\nNo, it does not provide quotes or prices. It follows your script and books appointments, but pricing is handled by your team.\n### Does the ai phone assistant assign technicians to jobs?\nNo, it does not assign technicians. It books appointments and logs call details, but scheduling specific staff is done by your team."
+            ],
+            "items": []
+          }
+        ],
+        "faqs": [],
+        "takeaway": "Review Revo’s current plans",
+        "sourcePaths": [
+          "https://www.revoapp.ai/pricing"
+        ],
+        "template": "workflow",
+        "pricingVariant": "full",
+        "editorialDate": "2026-12-03",
+        "markdownArticle": {
+          "content": "# Best AI Phone Assistant for Home Service Teams\n\nThe best AI phone assistant is designed to answer every call your home service business receives, following your script and rules. It can book appointments, send follow-up texts, and log call details, ensuring you never miss a lead. This guide explains how the best AI phone assistant fits into your daily operations and supports your team.\n\nPublished by Revo, which sells an AI receptionist for home service businesses. Reviewed November 19, 2026.\n\n## How Calls Are Answered and Managed\nWhen a customer calls your business, the ai phone assistant answers right away, using your preferred greeting and script. It can handle questions, gather information, and ensure every caller feels heard. All calls are logged, and summaries are created automatically, so you always know what happened on each call.\n\n## Booking Appointments and Following Up\nThe ai phone assistant can book appointments directly into your calendar, following your rules for availability and service types. After the call, it sends a confirmation and follow-up message by SMS. This keeps customers informed and reduces no-shows, while freeing up your team from scheduling tasks.\n\n## Connecting Your Team and Staying Organized\nFor businesses that need more, the ai phone assistant can transfer calls to your team, connect with field service software, and provide call recordings and transcripts. This helps your team stay organized, ensures nothing is missed, and makes it easier to manage customer relationships.\n\n## Where Revo fits\nRevo answers the calls you forward to it, 24/7, and follows your script and rules. It books appointments, sends SMS follow-up and logs a summary of every call. On Crew and Fleet it can transfer calls to your team and connect to your field service software. Solo is $175/month, and new accounts pay half price for the first 3 paid months ($87.50/month). You can start with your next 10 calls answered free, no card needed. [See Revo's plans](/pricing)\n\n## Frequently asked questions\n### Can the ai phone assistant give quotes or prices to callers?\nNo, it does not provide quotes or prices. It follows your script and books appointments, but pricing is handled by your team.\n### Does the ai phone assistant assign technicians to jobs?\nNo, it does not assign technicians. It books appointments and logs call details, but scheduling specific staff is done by your team.\n",
+          "sha256": "8802a79d6dd9a33a95d849426ca9b9722b9789a71fd57810e7cc05255b12c92b",
+          "assets": []
+        },
+        "related": []
+      }
+    }
+  ]
+}
