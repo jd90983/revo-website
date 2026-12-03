@@ -1,0 +1,27 @@
+{
+  "batchId": "2026-12-03-auto-1-page",
+  "date": "2026-12-03",
+  "approver": "Jorge Perez (owner)",
+  "slack": {
+    "keywordsTs": "n8n-exec-164458-keywords@2026-12-03T19:54:39.127Z",
+    "copyTs": "n8n-exec-164458-copy@2026-12-03T19:56:07.666Z"
+  },
+  "comments": {
+    "keywords": "",
+    "copy": ""
+  },
+  "pages": [
+    {
+      "op": "update",
+      "slug": "ai-phone-assistant",
+      "keyword": "best ai phone assistant",
+      "title": "Best AI Phone Assistant for Home Service Teams",
+      "description": "Discover how the best AI phone assistant can help your home service business answer calls, book appointments, and support your team daily.",
+      "navigationLabel": "Team Support",
+      "eyebrow": "AI for Home Services",
+      "firstParagraph": "The best AI phone assistant is designed to answer every call your home service business receives, following your script and rules. It can book appointments, send follow-up texts, and log call details, ensuring you never miss a lead. This guide explains how the best AI phone assistant fits into your daily operations and supports your team.",
+      "approvedSha256": "ffe5587c8432f6902e868d5a144755da8221f590306afd6af743ab87784e11b5"
+    }
+  ],
+  "copySha256": "ffe5587c8432f6902e868d5a144755da8221f590306afd6af743ab87784e11b5"
+}

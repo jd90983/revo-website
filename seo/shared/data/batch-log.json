@@ -1549,5 +1549,18 @@
       "updated ai-voice-agent-platforms; back to draft until re-approved",
       "approved ai-voice-agent-platforms"
     ]
+  },
+  {
+    "batchId": "2026-12-03-auto-1-page",
+    "batchHash": "sha256:6b05b0bb2b9a6746e62430663b60e55f6e48393f8142a59ac57547d9ba2f0fa7",
+    "source": {
+      "kind": "owner-approved-exact-copy",
+      "reference": "Owner-approved exact public copy; evidence/2026-12-03/2026-12-03-auto-1-page-approved-public-copy.txt SHA256 ffe5587c8432f6902e868d5a144755da8221f590306afd6af743ab87784e11b5; keywords approved by Jorge Perez (owner) in Slack (message n8n-exec-164458-keywords@2026-12-03T19:54:39.127Z) and copy approved in Slack (message n8n-exec-164458-copy@2026-12-03T19:56:07.666Z) on December 3, 2026; implementation by the Revo SEO automation"
+    },
+    "appliedAt": "2026-12-03",
+    "changes": [
+      "updated ai-phone-assistant; back to draft until re-approved",
+      "approved ai-phone-assistant"
+    ]
   }
 ]
