@@ -1,8 +1,13 @@
 #!/usr/bin/env python3
-"""Builds home-draft.html (Home v3 draft from Figma) from scripts/home-v3/body.html.
+"""Builds the Home v3 page from scripts/home-v3/body.html.
 
-The <head> tracking blocks (opt-out guard, GTM, Meta pixel, TikTok definition) and the interactive
-app demo are copied from index.html so the draft keeps exactly what the live home page has.
+Writes two files:
+- index.html: the live home page (production title, meta tags, canonical and JSON-LD).
+- home-draft.html: the same page with a draft badge and noindex, for internal review.
+
+The <head> tracking blocks (opt-out guard, GTM, Meta pixel, TikTok definition), the production meta
+tags and the interactive app demo are copied from scripts/home-v3/legacy-home.html, the previous
+home page (kept as the source and for rollback).
 Run: python3 scripts/home-v3/build.py
 """
 import json
@@ -10,10 +15,11 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-index = (ROOT / 'index.html').read_text()
+index = (ROOT / 'scripts/home-v3/legacy-home.html').read_text()
 body = (ROOT / 'scripts/home-v3/body.html').read_text()
 A = '/images/home-v3/'
 APP_STORE = 'https://apps.apple.com/us/app/revo-ai-receptionist/id6768915591'
+GOOGLE_PLAY = 'https://play.google.com/store/apps/details?id=com.yahlli.revoAi'
 
 
 def between(text, start, end, include_end=True):
@@ -25,6 +31,8 @@ def between(text, start, end, include_end=True):
 head_top = between(index, '<!-- Privacy opt-out / GPC', '<!-- End Google Tag Manager -->')
 meta_pixel = between(index, '<!-- Meta Pixel Code -->', '<!-- End Meta Pixel Code -->')
 tiktok = between(index, '<!-- TikTok Pixel', '<!-- End TikTok Pixel -->')
+prod_meta = between(index, '<!-- Primary Meta Tags -->', '<!-- Favicon -->', include_end=False).rstrip()
+jsonld = between(index, '<script type="application/ld+json">', '</script>')
 gtm_noscript = between(index, '<noscript><iframe src="https://www.googletagmanager.com/ns.html', '</noscript>')
 
 # Interactive app demo (phone + app UI) from the live home page, without its "Try the demo" callout
@@ -48,7 +56,7 @@ badges = ('<div class="hv3-badges">'
           f'<a class="hv3-badge hv3-badge--apple" href="{APP_STORE}" target="_blank" rel="noopener noreferrer" aria-label="Download on the App Store">'
           f'<img class="b1" src="{A}appstore-bg.svg" alt=""><img class="b2" src="{A}appstore-border.svg" alt="">'
           f'<img class="b3" src="{A}appstore-apple.svg" alt=""><img class="b4" src="{A}appstore-text.svg" alt=""><img class="b5" src="{A}appstore-top.svg" alt=""></a>'
-          f'<span class="hv3-badge hv3-badge--google" role="img" aria-label="Google Play: Android app coming soon" title="Android app coming soon"><img src="{A}google-play.png" alt=""></span>'
+          f'<a class="hv3-badge hv3-badge--google" href="{GOOGLE_PLAY}" target="_blank" rel="noopener noreferrer" aria-label="Get it on Google Play"><img src="{A}google-play.png" alt=""></a>'
           '</div>')
 
 wave_on = [3, 11, 15, 15, 11, 6, 3, 3, 7, 13, 17]
@@ -99,28 +107,29 @@ def card(m):
             f'<div class="hv3-card__title"><h3>{title}</h3><span class="hv3-go" aria-hidden="true"><img src="{A}showcase-icon-arrow.svg" alt=""></span></div></article>')
 
 
-review = ('<div class="hv3-review"><div class="hv3-review__top"><span class="hv3-review__avatar"></span><span class="hv3-review__logo"></span></div>'
-          '<div class="hv3-review__stars">☆☆☆☆☆</div><div class="hv3-review__q">“</div>'
-          '<div class="hv3-review__line"></div><div class="hv3-review__line"></div><div class="hv3-review__line"></div><div class="hv3-review__line short"></div>'
-          '<div class="hv3-review__name"><div><i></i><i></i></div></div></div>')
-
 out = body
 out = re.sub(r'\{\{PHONE:([^:]+):([^:]+):([^}]*)\}\}', lambda m: phone(m.group(1), m.group(2), m.group(3)), out)
 out = re.sub(r'\{\{CARD:([^}]+)\}\}', card, out)
 out = (out.replace('{{WAVE}}', wave).replace('{{BADGES}}', badges).replace('{{HEAR_TRADES}}', hear_trades)
-       .replace('{{PICK_TRADES}}', pick_trades).replace('{{REVIEWS}}', review * 3).replace('{{DEMO_PHONE}}', demo_phone))
+       .replace('{{PICK_TRADES}}', pick_trades).replace('{{DEMO_PHONE}}', demo_phone))
+draft_out = out.replace('{{DRAFT_BADGE}}', '<div class="hv3-draft" aria-hidden="true">Draft v3 · for review</div>')
+live_out = out.replace('{{DRAFT_BADGE}}\n', '').replace('{{DRAFT_BADGE}}', '')
+out = draft_out
+assert '{{' not in live_out
 assert '{{' not in out, re.findall(r'\{\{[^}]*\}\}', out)[:3]
 
-html = f'''<!DOCTYPE html>
+DRAFT_META = """  <title>Revo Home v3 (draft)</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Draft of the new Revo home page for internal review.">"""
+def page(head_meta, body_html):
+    return f'''<!DOCTYPE html>
 <html lang="en" data-revo-chat-theme="v3">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 {head_top}
 
-  <title>Revo Home v3 (draft)</title>
-  <meta name="robots" content="noindex, nofollow">
-  <meta name="description" content="Draft of the new Revo home page for internal review.">
+{head_meta}
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -132,12 +141,13 @@ html = f'''<!DOCTYPE html>
 {meta_pixel}
 
 {tiktok}
+  {jsonld}
 </head>
 <body class="hv3">
 <!-- Google Tag Manager (noscript) -->
 {gtm_noscript}
 <!-- End Google Tag Manager (noscript) -->
-{out}
+{body_html}
 <script src="/js/hear-sample-config.js" defer></script>
 <script src="/js/interactive-demo.js" defer></script>
 <script src="/js/home-v3.js" defer></script>
@@ -146,5 +156,8 @@ html = f'''<!DOCTYPE html>
 </body>
 </html>
 '''
-(ROOT / 'home-draft.html').write_text(html)
-print('wrote home-draft.html', len(html))
+draft = page(DRAFT_META, draft_out)
+live = page(prod_meta, live_out)
+(ROOT / 'home-draft.html').write_text(draft)
+(ROOT / 'index.html').write_text(live)
+print('wrote home-draft.html', len(draft), 'and index.html', len(live))
