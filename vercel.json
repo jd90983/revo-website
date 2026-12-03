@@ -27,11 +27,6 @@
       "permanent": true
     },
     {
-      "source": "/ai-answering-service/bilingual-answering.html",
-      "destination": "https://www.revoapp.ai/ai-answering-service/bilingual-answering",
-      "permanent": true
-    },
-    {
       "source": "/ai-answering-service/answering-service-cost.html",
       "destination": "https://www.revoapp.ai/ai-answering-service/answering-service-cost",
       "permanent": true
@@ -872,6 +867,11 @@
       "permanent": true
     },
     {
+      "source": "/ai-answering-service/always-answer-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/always-answer-service",
+      "permanent": true
+    },
+    {
       "source": "/ai-answering-service/call-experts-answering-service.html",
       "destination": "https://www.revoapp.ai/ai-answering-service/call-experts-answering-service",
       "permanent": true
@@ -1327,8 +1327,743 @@
       "permanent": true
     },
     {
+      "source": "/ai-answering-service/abby-connect-pricing.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/abby-connect-pricing",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/answerfirst-pricing.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/answerfirst-pricing",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/gabbyville-pricing.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/gabbyville-pricing",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/nexa-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/nexa-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/phonely-pricing.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/phonely-pricing",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/broccoli-ai-pricing.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/broccoli-ai-pricing",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/posh-virtual-receptionist-reviews.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/posh-virtual-receptionist-reviews",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/dialzara-pricing.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/dialzara-pricing",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/bookipi-ai-receptionist.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/bookipi-ai-receptionist",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/zyratalk-pricing.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/zyratalk-pricing",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/unlimited-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/unlimited-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/interior-design-receptionist.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/interior-design-receptionist",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/residential-architect-receptionist.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/residential-architect-receptionist",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/flooring-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/flooring-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/ai-receptionist-return-on-investment.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/ai-receptionist-return-on-investment",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/m1-ai-receptionist.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/m1-ai-receptionist",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/propane-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/propane-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/compare/virtual-receptionist-vs-virtual-assistant.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/compare/virtual-receptionist-vs-virtual-assistant",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/compare/ai-only-vs-hybrid-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/compare/ai-only-vs-hybrid-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/horizon-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/horizon-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/conversational-receptionists.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/conversational-receptionists",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/franchise-answering-service-approval.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/franchise-answering-service-approval",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/continental-message-solutions.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/continental-message-solutions",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/zanus-ai-receptionist.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/zanus-ai-receptionist",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/answering-specialists-inc.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/answering-specialists-inc",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/ai-receptionist-under-100.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/ai-receptionist-under-100",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/compare/in-house-receptionist-vs-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/compare/in-house-receptionist-vs-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/answering-service-onboarding.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/answering-service-onboarding",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/compare/customizable-ai-receptionists.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/compare/customizable-ai-receptionists",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/compare/per-call-vs-per-minute-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/compare/per-call-vs-per-minute-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/no-contract-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/no-contract-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/compare/residential-property-management-answering-services.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/compare/residential-property-management-answering-services",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/callrail-voice-assist.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/callrail-voice-assist",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/xbert-ai-receptionist.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/xbert-ai-receptionist",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/3cx-ai-receptionist.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/3cx-ai-receptionist",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/dialpad-ai-receptionist.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/dialpad-ai-receptionist",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/nextphone-ai-receptionist.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/nextphone-ai-receptionist",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/servicem8-phone-agent.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/servicem8-phone-agent",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/aircall-ai-voice-agent.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/aircall-ai-voice-agent",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/justcall-ai-receptionist.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/justcall-ai-receptionist",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/telassist-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/telassist-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/compare/appliance-repair-answering-services.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/compare/appliance-repair-answering-services",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/compare/garage-door-answering-services.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/compare/garage-door-answering-services",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/jills-office-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/jills-office-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/compare/ai-receptionist-voice-experience.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/compare/ai-receptionist-voice-experience",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/compare/home-inspector-answering-services.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/compare/home-inspector-answering-services",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/compare/moving-company-answering-services.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/compare/moving-company-answering-services",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/allo-ai-receptionist.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/allo-ai-receptionist",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/answering-service-money-back-guarantee.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/answering-service-money-back-guarantee",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/answerhero-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/answerhero-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/go-answer-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/go-answer-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/centratel-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/centratel-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/ding-a-ling-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/ding-a-ling-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/ai-receptionist-setup-cost.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/ai-receptionist-setup-cost",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/compare/ai-receptionist-call-summaries.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/compare/ai-receptionist-call-summaries",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/business-number-and-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/business-number-and-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/southern-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/southern-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/answerusa-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/answerusa-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/answerphone-of-america.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/answerphone-of-america",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/answer-midwest.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/answer-midwest",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/answerquick-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/answerquick-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/allendale-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/allendale-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/cbsi-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/cbsi-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/community-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/community-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/kelleys-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/kelleys-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/suite-1000-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/suite-1000-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/ability-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/ability-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/answer-kc.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/answer-kc",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/southwest-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/southwest-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/keystone-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/keystone-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/tcb-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/tcb-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/compare/barbaras-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/compare/barbaras-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/answerfone-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/answerfone-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/aspire-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/aspire-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/answer-mti.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/answer-mti",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/lucy-ai-receptionist.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/lucy-ai-receptionist",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/marlie-ai.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/marlie-ai",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/alivo-ai-receptionist.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/alivo-ai-receptionist",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/podium-ai-home-services.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/podium-ai-home-services",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/agentzap-ai-receptionist.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/agentzap-ai-receptionist",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/cloudtalk-ai-voice-agents.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/cloudtalk-ai-voice-agents",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/emitrr-ai-agent-home-services.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/emitrr-ai-agent-home-services",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/autocalls-ai-receptionist.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/autocalls-ai-receptionist",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/plumbline-answering-service-cost.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/plumbline-answering-service-cost",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/compare/landscaping-answering-services.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/compare/landscaping-answering-services",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/retell-ai-pricing.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/retell-ai-pricing",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/synthflow-pricing.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/synthflow-pricing",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/trillet-ai-receptionist.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/trillet-ai-receptionist",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/newo-ai-receptionist.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/newo-ai-receptionist",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/evoice-alternatives.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/evoice-alternatives",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/bland-ai-pricing.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/bland-ai-pricing",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/lindy-ai-receptionist.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/lindy-ai-receptionist",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/brightcall-ai-pricing.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/brightcall-ai-pricing",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/ringg-ai-pricing.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/ringg-ai-pricing",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/virtual-receptionist-pricing.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/virtual-receptionist-pricing",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/grasshopper-pricing.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/grasshopper-pricing",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/automated-phone-answering-system.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/automated-phone-answering-system",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/hatch-ai-pricing.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/hatch-ai-pricing",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/leadtruffle-ai-receptionist.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/leadtruffle-ai-receptionist",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/mightycall-pricing.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/mightycall-pricing",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/talkroute-pricing.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/talkroute-pricing",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/echowin-ai-receptionist.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/echowin-ai-receptionist",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/vapi-pricing.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/vapi-pricing",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/nextiva-pricing.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/nextiva-pricing",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/emergency-call-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/emergency-call-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/weekend-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/weekend-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/ai-receptionist-software.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/ai-receptionist-software",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/ai-for-hvac-business.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/ai-for-hvac-business",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/ai-for-plumbing-business.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/ai-for-plumbing-business",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/answering-service-for-towing-company.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/answering-service-for-towing-company",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/answering-service-for-contractors.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/answering-service-for-contractors",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/electrician-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/electrician-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/hvac-call-center-alternative.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/hvac-call-center-alternative",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/plumbing-call-center-alternative.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/plumbing-call-center-alternative",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/painter-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/painter-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/handyman-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/handyman-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/carpet-cleaning-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/carpet-cleaning-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/lawn-care-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/lawn-care-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/ai-phone-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/ai-phone-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/24-hour-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/24-hour-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/construction-receptionist.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/construction-receptionist",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/pest-control-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/pest-control-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/24-7-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/24-7-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/answering-service-for-construction.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/answering-service-for-construction",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/ai-receptionist-for-small-businesses.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/ai-receptionist-for-small-businesses",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/live-answering-service-for-small-business.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/live-answering-service-for-small-business",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/24-7-live-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/24-7-live-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/after-hours-answering-service-for-small-business.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/after-hours-answering-service-for-small-business",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/roofing-call-center-alternative.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/roofing-call-center-alternative",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/roofer-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/roofer-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/contractor-call-center-alternative.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/contractor-call-center-alternative",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/home-service-call-center-alternative.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/home-service-call-center-alternative",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/dispatch-answering-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/dispatch-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/home-inspection-call-center-alternative.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/home-inspection-call-center-alternative",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/home-services-virtual-receptionist.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/home-services-virtual-receptionist",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/ai-receptionist-for-small-business-uk.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/ai-receptionist-for-small-business-uk",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/ai-voice-agent-platforms.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/ai-voice-agent-platforms",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/conversational-ai-voice-agent.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/conversational-ai-voice-agent",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/ai-phone-assistant.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/ai-phone-assistant",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/ai-appointment-setter.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/ai-appointment-setter",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/call-handling-service.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/call-handling-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/ai-voice-agent-for-small-business.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/ai-voice-agent-for-small-business",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/what-is-an-ai-voice-agent.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/what-is-an-ai-voice-agent",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/ai-voice-agent-software.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/ai-voice-agent-software",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/ai-voice-agent-for-customer-support.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/ai-voice-agent-for-customer-support",
+      "permanent": true
+    },
+    {
       "source": "/ai-answering-service.html",
       "destination": "https://www.revoapp.ai/ai-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/bilingual-answering",
+      "destination": "/ai-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/spanish-answering-service",
+      "destination": "/ai-answering-service",
       "permanent": true
     },
     {
@@ -1682,6 +2417,22 @@
       "permanent": true
     },
     {
+      "source": "/templates/industry-reviewed-form.html",
+      "destination": "https://www.revoapp.ai/templates/industry-reviewed-form",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "revoapp.ai"
+        }
+      ],
+      "destination": "https://www.revoapp.ai/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
@@ -1694,6 +2445,58 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/go/:channel",
+      "destination": "/api/go?channel=:channel"
+    },
+    {
+      "source": "/hvac",
+      "destination": "/hvac.html"
+    },
+    {
+      "source": "/plumbing",
+      "destination": "/plumbing.html"
+    },
+    {
+      "source": "/locksmith",
+      "destination": "/locksmith.html"
+    },
+    {
+      "source": "/electrical",
+      "destination": "/electrical.html"
+    },
+    {
+      "source": "/pressure-washing",
+      "destination": "/pressure-washing.html"
+    },
+    {
+      "source": "/painting",
+      "destination": "/painting.html"
+    },
+    {
+      "source": "/garage-door",
+      "destination": "/garage-door.html"
+    },
+    {
+      "source": "/pest-control",
+      "destination": "/pest-control.html"
+    },
+    {
+      "source": "/roofing",
+      "destination": "/roofing.html"
+    },
+    {
+      "source": "/start",
+      "destination": "/start.html"
+    },
+    {
+      "source": "/aloa",
+      "destination": "/aloa.html"
+    },
+    {
+      "source": "/sms-consent",
+      "destination": "/sms-consent.html"
+    },
     {
       "source": "/industry_pest_control",
       "destination": "/industry_pest_control.html"
@@ -1737,6 +2540,14 @@
     {
       "source": "/privacy-policy",
       "destination": "/privacy-policy.html"
+    },
+    {
+      "source": "/privacy-choices",
+      "destination": "/privacy-choices.html"
+    },
+    {
+      "source": "/home-draft",
+      "destination": "/home-draft.html"
     },
     {
       "source": "/industry_construction",
@@ -1841,6 +2652,10 @@
     {
       "source": "/terms-of-service",
       "destination": "/terms-of-service.html"
+    },
+    {
+      "source": "/referral-terms",
+      "destination": "/referral-terms.html"
     },
     {
       "source": "/industry_plumbing",
@@ -1959,6 +2774,10 @@
       "destination": "/ai-receptionist-demo.html"
     },
     {
+      "source": "/templates/industry-reviewed-form",
+      "destination": "/templates/industry-reviewed-form.html"
+    },
+    {
       "source": "/ai-answering-service/after-hours",
       "destination": "/ai-answering-service/after-hours.html"
     },
@@ -1977,10 +2796,6 @@
     {
       "source": "/ai-answering-service/cost-of-missed-calls",
       "destination": "/ai-answering-service/cost-of-missed-calls.html"
-    },
-    {
-      "source": "/ai-answering-service/bilingual-answering",
-      "destination": "/ai-answering-service/bilingual-answering.html"
     },
     {
       "source": "/ai-answering-service/answering-service-cost",
@@ -2655,6 +3470,10 @@
       "destination": "/ai-answering-service/responsive-answering-service.html"
     },
     {
+      "source": "/ai-answering-service/always-answer-service",
+      "destination": "/ai-answering-service/always-answer-service.html"
+    },
+    {
       "source": "/ai-answering-service/call-experts-answering-service",
       "destination": "/ai-answering-service/call-experts-answering-service.html"
     },
@@ -3019,6 +3838,586 @@
       "destination": "/ai-answering-service/landscape-crm-software.html"
     },
     {
+      "source": "/ai-answering-service/abby-connect-pricing",
+      "destination": "/ai-answering-service/abby-connect-pricing.html"
+    },
+    {
+      "source": "/ai-answering-service/answerfirst-pricing",
+      "destination": "/ai-answering-service/answerfirst-pricing.html"
+    },
+    {
+      "source": "/ai-answering-service/gabbyville-pricing",
+      "destination": "/ai-answering-service/gabbyville-pricing.html"
+    },
+    {
+      "source": "/ai-answering-service/nexa-answering-service",
+      "destination": "/ai-answering-service/nexa-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/phonely-pricing",
+      "destination": "/ai-answering-service/phonely-pricing.html"
+    },
+    {
+      "source": "/ai-answering-service/broccoli-ai-pricing",
+      "destination": "/ai-answering-service/broccoli-ai-pricing.html"
+    },
+    {
+      "source": "/ai-answering-service/posh-virtual-receptionist-reviews",
+      "destination": "/ai-answering-service/posh-virtual-receptionist-reviews.html"
+    },
+    {
+      "source": "/ai-answering-service/dialzara-pricing",
+      "destination": "/ai-answering-service/dialzara-pricing.html"
+    },
+    {
+      "source": "/ai-answering-service/bookipi-ai-receptionist",
+      "destination": "/ai-answering-service/bookipi-ai-receptionist.html"
+    },
+    {
+      "source": "/ai-answering-service/zyratalk-pricing",
+      "destination": "/ai-answering-service/zyratalk-pricing.html"
+    },
+    {
+      "source": "/ai-answering-service/unlimited-answering-service",
+      "destination": "/ai-answering-service/unlimited-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/interior-design-receptionist",
+      "destination": "/ai-answering-service/interior-design-receptionist.html"
+    },
+    {
+      "source": "/ai-answering-service/residential-architect-receptionist",
+      "destination": "/ai-answering-service/residential-architect-receptionist.html"
+    },
+    {
+      "source": "/ai-answering-service/flooring-answering-service",
+      "destination": "/ai-answering-service/flooring-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/ai-receptionist-return-on-investment",
+      "destination": "/ai-answering-service/ai-receptionist-return-on-investment.html"
+    },
+    {
+      "source": "/ai-answering-service/m1-ai-receptionist",
+      "destination": "/ai-answering-service/m1-ai-receptionist.html"
+    },
+    {
+      "source": "/ai-answering-service/propane-answering-service",
+      "destination": "/ai-answering-service/propane-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/compare/virtual-receptionist-vs-virtual-assistant",
+      "destination": "/ai-answering-service/compare/virtual-receptionist-vs-virtual-assistant.html"
+    },
+    {
+      "source": "/ai-answering-service/compare/ai-only-vs-hybrid-answering-service",
+      "destination": "/ai-answering-service/compare/ai-only-vs-hybrid-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/horizon-answering-service",
+      "destination": "/ai-answering-service/horizon-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/conversational-receptionists",
+      "destination": "/ai-answering-service/conversational-receptionists.html"
+    },
+    {
+      "source": "/ai-answering-service/franchise-answering-service-approval",
+      "destination": "/ai-answering-service/franchise-answering-service-approval.html"
+    },
+    {
+      "source": "/ai-answering-service/continental-message-solutions",
+      "destination": "/ai-answering-service/continental-message-solutions.html"
+    },
+    {
+      "source": "/ai-answering-service/zanus-ai-receptionist",
+      "destination": "/ai-answering-service/zanus-ai-receptionist.html"
+    },
+    {
+      "source": "/ai-answering-service/answering-specialists-inc",
+      "destination": "/ai-answering-service/answering-specialists-inc.html"
+    },
+    {
+      "source": "/ai-answering-service/ai-receptionist-under-100",
+      "destination": "/ai-answering-service/ai-receptionist-under-100.html"
+    },
+    {
+      "source": "/ai-answering-service/compare/in-house-receptionist-vs-answering-service",
+      "destination": "/ai-answering-service/compare/in-house-receptionist-vs-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/answering-service-onboarding",
+      "destination": "/ai-answering-service/answering-service-onboarding.html"
+    },
+    {
+      "source": "/ai-answering-service/compare/customizable-ai-receptionists",
+      "destination": "/ai-answering-service/compare/customizable-ai-receptionists.html"
+    },
+    {
+      "source": "/ai-answering-service/compare/per-call-vs-per-minute-answering-service",
+      "destination": "/ai-answering-service/compare/per-call-vs-per-minute-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/no-contract-answering-service",
+      "destination": "/ai-answering-service/no-contract-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/compare/residential-property-management-answering-services",
+      "destination": "/ai-answering-service/compare/residential-property-management-answering-services.html"
+    },
+    {
+      "source": "/ai-answering-service/callrail-voice-assist",
+      "destination": "/ai-answering-service/callrail-voice-assist.html"
+    },
+    {
+      "source": "/ai-answering-service/xbert-ai-receptionist",
+      "destination": "/ai-answering-service/xbert-ai-receptionist.html"
+    },
+    {
+      "source": "/ai-answering-service/3cx-ai-receptionist",
+      "destination": "/ai-answering-service/3cx-ai-receptionist.html"
+    },
+    {
+      "source": "/ai-answering-service/dialpad-ai-receptionist",
+      "destination": "/ai-answering-service/dialpad-ai-receptionist.html"
+    },
+    {
+      "source": "/ai-answering-service/nextphone-ai-receptionist",
+      "destination": "/ai-answering-service/nextphone-ai-receptionist.html"
+    },
+    {
+      "source": "/ai-answering-service/servicem8-phone-agent",
+      "destination": "/ai-answering-service/servicem8-phone-agent.html"
+    },
+    {
+      "source": "/ai-answering-service/aircall-ai-voice-agent",
+      "destination": "/ai-answering-service/aircall-ai-voice-agent.html"
+    },
+    {
+      "source": "/ai-answering-service/justcall-ai-receptionist",
+      "destination": "/ai-answering-service/justcall-ai-receptionist.html"
+    },
+    {
+      "source": "/ai-answering-service/telassist-answering-service",
+      "destination": "/ai-answering-service/telassist-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/compare/appliance-repair-answering-services",
+      "destination": "/ai-answering-service/compare/appliance-repair-answering-services.html"
+    },
+    {
+      "source": "/ai-answering-service/compare/garage-door-answering-services",
+      "destination": "/ai-answering-service/compare/garage-door-answering-services.html"
+    },
+    {
+      "source": "/ai-answering-service/jills-office-answering-service",
+      "destination": "/ai-answering-service/jills-office-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/compare/ai-receptionist-voice-experience",
+      "destination": "/ai-answering-service/compare/ai-receptionist-voice-experience.html"
+    },
+    {
+      "source": "/ai-answering-service/compare/home-inspector-answering-services",
+      "destination": "/ai-answering-service/compare/home-inspector-answering-services.html"
+    },
+    {
+      "source": "/ai-answering-service/compare/moving-company-answering-services",
+      "destination": "/ai-answering-service/compare/moving-company-answering-services.html"
+    },
+    {
+      "source": "/ai-answering-service/allo-ai-receptionist",
+      "destination": "/ai-answering-service/allo-ai-receptionist.html"
+    },
+    {
+      "source": "/ai-answering-service/answering-service-money-back-guarantee",
+      "destination": "/ai-answering-service/answering-service-money-back-guarantee.html"
+    },
+    {
+      "source": "/ai-answering-service/answerhero-answering-service",
+      "destination": "/ai-answering-service/answerhero-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/go-answer-answering-service",
+      "destination": "/ai-answering-service/go-answer-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/centratel-answering-service",
+      "destination": "/ai-answering-service/centratel-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/ding-a-ling-answering-service",
+      "destination": "/ai-answering-service/ding-a-ling-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/ai-receptionist-setup-cost",
+      "destination": "/ai-answering-service/ai-receptionist-setup-cost.html"
+    },
+    {
+      "source": "/ai-answering-service/compare/ai-receptionist-call-summaries",
+      "destination": "/ai-answering-service/compare/ai-receptionist-call-summaries.html"
+    },
+    {
+      "source": "/ai-answering-service/business-number-and-answering-service",
+      "destination": "/ai-answering-service/business-number-and-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/southern-answering-service",
+      "destination": "/ai-answering-service/southern-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/answerusa-answering-service",
+      "destination": "/ai-answering-service/answerusa-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/answerphone-of-america",
+      "destination": "/ai-answering-service/answerphone-of-america.html"
+    },
+    {
+      "source": "/ai-answering-service/answer-midwest",
+      "destination": "/ai-answering-service/answer-midwest.html"
+    },
+    {
+      "source": "/ai-answering-service/answerquick-answering-service",
+      "destination": "/ai-answering-service/answerquick-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/allendale-answering-service",
+      "destination": "/ai-answering-service/allendale-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/cbsi-answering-service",
+      "destination": "/ai-answering-service/cbsi-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/community-answering-service",
+      "destination": "/ai-answering-service/community-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/kelleys-answering-service",
+      "destination": "/ai-answering-service/kelleys-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/suite-1000-answering-service",
+      "destination": "/ai-answering-service/suite-1000-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/ability-answering-service",
+      "destination": "/ai-answering-service/ability-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/answer-kc",
+      "destination": "/ai-answering-service/answer-kc.html"
+    },
+    {
+      "source": "/ai-answering-service/southwest-answering-service",
+      "destination": "/ai-answering-service/southwest-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/keystone-answering-service",
+      "destination": "/ai-answering-service/keystone-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/tcb-answering-service",
+      "destination": "/ai-answering-service/tcb-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/compare/barbaras-answering-service",
+      "destination": "/ai-answering-service/compare/barbaras-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/answerfone-answering-service",
+      "destination": "/ai-answering-service/answerfone-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/aspire-answering-service",
+      "destination": "/ai-answering-service/aspire-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/answer-mti",
+      "destination": "/ai-answering-service/answer-mti.html"
+    },
+    {
+      "source": "/ai-answering-service/lucy-ai-receptionist",
+      "destination": "/ai-answering-service/lucy-ai-receptionist.html"
+    },
+    {
+      "source": "/ai-answering-service/marlie-ai",
+      "destination": "/ai-answering-service/marlie-ai.html"
+    },
+    {
+      "source": "/ai-answering-service/alivo-ai-receptionist",
+      "destination": "/ai-answering-service/alivo-ai-receptionist.html"
+    },
+    {
+      "source": "/ai-answering-service/podium-ai-home-services",
+      "destination": "/ai-answering-service/podium-ai-home-services.html"
+    },
+    {
+      "source": "/ai-answering-service/agentzap-ai-receptionist",
+      "destination": "/ai-answering-service/agentzap-ai-receptionist.html"
+    },
+    {
+      "source": "/ai-answering-service/cloudtalk-ai-voice-agents",
+      "destination": "/ai-answering-service/cloudtalk-ai-voice-agents.html"
+    },
+    {
+      "source": "/ai-answering-service/emitrr-ai-agent-home-services",
+      "destination": "/ai-answering-service/emitrr-ai-agent-home-services.html"
+    },
+    {
+      "source": "/ai-answering-service/autocalls-ai-receptionist",
+      "destination": "/ai-answering-service/autocalls-ai-receptionist.html"
+    },
+    {
+      "source": "/ai-answering-service/plumbline-answering-service-cost",
+      "destination": "/ai-answering-service/plumbline-answering-service-cost.html"
+    },
+    {
+      "source": "/ai-answering-service/compare/landscaping-answering-services",
+      "destination": "/ai-answering-service/compare/landscaping-answering-services.html"
+    },
+    {
+      "source": "/ai-answering-service/retell-ai-pricing",
+      "destination": "/ai-answering-service/retell-ai-pricing.html"
+    },
+    {
+      "source": "/ai-answering-service/synthflow-pricing",
+      "destination": "/ai-answering-service/synthflow-pricing.html"
+    },
+    {
+      "source": "/ai-answering-service/trillet-ai-receptionist",
+      "destination": "/ai-answering-service/trillet-ai-receptionist.html"
+    },
+    {
+      "source": "/ai-answering-service/newo-ai-receptionist",
+      "destination": "/ai-answering-service/newo-ai-receptionist.html"
+    },
+    {
+      "source": "/ai-answering-service/evoice-alternatives",
+      "destination": "/ai-answering-service/evoice-alternatives.html"
+    },
+    {
+      "source": "/ai-answering-service/bland-ai-pricing",
+      "destination": "/ai-answering-service/bland-ai-pricing.html"
+    },
+    {
+      "source": "/ai-answering-service/lindy-ai-receptionist",
+      "destination": "/ai-answering-service/lindy-ai-receptionist.html"
+    },
+    {
+      "source": "/ai-answering-service/brightcall-ai-pricing",
+      "destination": "/ai-answering-service/brightcall-ai-pricing.html"
+    },
+    {
+      "source": "/ai-answering-service/ringg-ai-pricing",
+      "destination": "/ai-answering-service/ringg-ai-pricing.html"
+    },
+    {
+      "source": "/ai-answering-service/virtual-receptionist-pricing",
+      "destination": "/ai-answering-service/virtual-receptionist-pricing.html"
+    },
+    {
+      "source": "/ai-answering-service/grasshopper-pricing",
+      "destination": "/ai-answering-service/grasshopper-pricing.html"
+    },
+    {
+      "source": "/ai-answering-service/automated-phone-answering-system",
+      "destination": "/ai-answering-service/automated-phone-answering-system.html"
+    },
+    {
+      "source": "/ai-answering-service/hatch-ai-pricing",
+      "destination": "/ai-answering-service/hatch-ai-pricing.html"
+    },
+    {
+      "source": "/ai-answering-service/leadtruffle-ai-receptionist",
+      "destination": "/ai-answering-service/leadtruffle-ai-receptionist.html"
+    },
+    {
+      "source": "/ai-answering-service/mightycall-pricing",
+      "destination": "/ai-answering-service/mightycall-pricing.html"
+    },
+    {
+      "source": "/ai-answering-service/talkroute-pricing",
+      "destination": "/ai-answering-service/talkroute-pricing.html"
+    },
+    {
+      "source": "/ai-answering-service/echowin-ai-receptionist",
+      "destination": "/ai-answering-service/echowin-ai-receptionist.html"
+    },
+    {
+      "source": "/ai-answering-service/vapi-pricing",
+      "destination": "/ai-answering-service/vapi-pricing.html"
+    },
+    {
+      "source": "/ai-answering-service/nextiva-pricing",
+      "destination": "/ai-answering-service/nextiva-pricing.html"
+    },
+    {
+      "source": "/ai-answering-service/emergency-call-answering-service",
+      "destination": "/ai-answering-service/emergency-call-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/weekend-answering-service",
+      "destination": "/ai-answering-service/weekend-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/ai-receptionist-software",
+      "destination": "/ai-answering-service/ai-receptionist-software.html"
+    },
+    {
+      "source": "/ai-answering-service/ai-for-hvac-business",
+      "destination": "/ai-answering-service/ai-for-hvac-business.html"
+    },
+    {
+      "source": "/ai-answering-service/ai-for-plumbing-business",
+      "destination": "/ai-answering-service/ai-for-plumbing-business.html"
+    },
+    {
+      "source": "/ai-answering-service/answering-service-for-towing-company",
+      "destination": "/ai-answering-service/answering-service-for-towing-company.html"
+    },
+    {
+      "source": "/ai-answering-service/answering-service-for-contractors",
+      "destination": "/ai-answering-service/answering-service-for-contractors.html"
+    },
+    {
+      "source": "/ai-answering-service/electrician-answering-service",
+      "destination": "/ai-answering-service/electrician-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/hvac-call-center-alternative",
+      "destination": "/ai-answering-service/hvac-call-center-alternative.html"
+    },
+    {
+      "source": "/ai-answering-service/plumbing-call-center-alternative",
+      "destination": "/ai-answering-service/plumbing-call-center-alternative.html"
+    },
+    {
+      "source": "/ai-answering-service/painter-answering-service",
+      "destination": "/ai-answering-service/painter-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/handyman-answering-service",
+      "destination": "/ai-answering-service/handyman-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/carpet-cleaning-answering-service",
+      "destination": "/ai-answering-service/carpet-cleaning-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/lawn-care-answering-service",
+      "destination": "/ai-answering-service/lawn-care-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/ai-phone-answering-service",
+      "destination": "/ai-answering-service/ai-phone-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/24-hour-answering-service",
+      "destination": "/ai-answering-service/24-hour-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/construction-receptionist",
+      "destination": "/ai-answering-service/construction-receptionist.html"
+    },
+    {
+      "source": "/ai-answering-service/pest-control-answering-service",
+      "destination": "/ai-answering-service/pest-control-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/24-7-answering-service",
+      "destination": "/ai-answering-service/24-7-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/answering-service-for-construction",
+      "destination": "/ai-answering-service/answering-service-for-construction.html"
+    },
+    {
+      "source": "/ai-answering-service/ai-receptionist-for-small-businesses",
+      "destination": "/ai-answering-service/ai-receptionist-for-small-businesses.html"
+    },
+    {
+      "source": "/ai-answering-service/live-answering-service-for-small-business",
+      "destination": "/ai-answering-service/live-answering-service-for-small-business.html"
+    },
+    {
+      "source": "/ai-answering-service/24-7-live-answering-service",
+      "destination": "/ai-answering-service/24-7-live-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/after-hours-answering-service-for-small-business",
+      "destination": "/ai-answering-service/after-hours-answering-service-for-small-business.html"
+    },
+    {
+      "source": "/ai-answering-service/roofing-call-center-alternative",
+      "destination": "/ai-answering-service/roofing-call-center-alternative.html"
+    },
+    {
+      "source": "/ai-answering-service/roofer-answering-service",
+      "destination": "/ai-answering-service/roofer-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/contractor-call-center-alternative",
+      "destination": "/ai-answering-service/contractor-call-center-alternative.html"
+    },
+    {
+      "source": "/ai-answering-service/home-service-call-center-alternative",
+      "destination": "/ai-answering-service/home-service-call-center-alternative.html"
+    },
+    {
+      "source": "/ai-answering-service/dispatch-answering-service",
+      "destination": "/ai-answering-service/dispatch-answering-service.html"
+    },
+    {
+      "source": "/ai-answering-service/home-inspection-call-center-alternative",
+      "destination": "/ai-answering-service/home-inspection-call-center-alternative.html"
+    },
+    {
+      "source": "/ai-answering-service/home-services-virtual-receptionist",
+      "destination": "/ai-answering-service/home-services-virtual-receptionist.html"
+    },
+    {
+      "source": "/ai-answering-service/ai-receptionist-for-small-business-uk",
+      "destination": "/ai-answering-service/ai-receptionist-for-small-business-uk.html"
+    },
+    {
+      "source": "/ai-answering-service/ai-voice-agent-platforms",
+      "destination": "/ai-answering-service/ai-voice-agent-platforms.html"
+    },
+    {
+      "source": "/ai-answering-service/conversational-ai-voice-agent",
+      "destination": "/ai-answering-service/conversational-ai-voice-agent.html"
+    },
+    {
+      "source": "/ai-answering-service/ai-phone-assistant",
+      "destination": "/ai-answering-service/ai-phone-assistant.html"
+    },
+    {
+      "source": "/ai-answering-service/ai-appointment-setter",
+      "destination": "/ai-answering-service/ai-appointment-setter.html"
+    },
+    {
+      "source": "/ai-answering-service/call-handling-service",
+      "destination": "/ai-answering-service/call-handling-service.html"
+    },
+    {
+      "source": "/ai-answering-service/ai-voice-agent-for-small-business",
+      "destination": "/ai-answering-service/ai-voice-agent-for-small-business.html"
+    },
+    {
+      "source": "/ai-answering-service/what-is-an-ai-voice-agent",
+      "destination": "/ai-answering-service/what-is-an-ai-voice-agent.html"
+    },
+    {
+      "source": "/ai-answering-service/ai-voice-agent-software",
+      "destination": "/ai-answering-service/ai-voice-agent-software.html"
+    },
+    {
+      "source": "/ai-answering-service/ai-voice-agent-for-customer-support",
+      "destination": "/ai-answering-service/ai-voice-agent-for-customer-support.html"
+    },
+    {
       "source": "/ai-answering-service",
       "destination": "/ai-answering-service.html"
     }
@@ -3139,6 +4538,213 @@
         {
           "key": "X-Robots-Tag",
           "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/aloa",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/aloa.html",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/hvac",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/hvac.html",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/plumbing",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/plumbing.html",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/locksmith",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/locksmith.html",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/electrical",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/electrical.html",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/pressure-washing",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/pressure-washing.html",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/painting",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/painting.html",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/garage-door",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/garage-door.html",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/pest-control",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/pest-control.html",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/roofing",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/roofing.html",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/start",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/start.html",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/go/:channel",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
         }
       ]
     }

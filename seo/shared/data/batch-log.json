@@ -839,5 +839,715 @@
       "updated septic-scheduling-software; back to draft until re-approved",
       "updated free-scheduling-software-small-business; back to draft until re-approved"
     ]
+  },
+  {
+    "batchId": "2026-10-28-revenue-first",
+    "batchHash": "sha256:c9784283fbc2901c34156c7c9675880dfba8781d7e6c68d195072ff18e65f95e",
+    "source": {
+      "kind": "manual",
+      "reference": "Original seven-article copy created October 27, 2026; planned October 28 publication. Exact editorial package Library libfile_96958ced7ae08191bba313a54f88d196 version 0 SHA256 72374b626410b821c056b5419fbaf7de7b3a45e4359902a29abaf64f77f5d9b5 accepted by Jorge in user message Sentinel_d603890ee12081918a9737a721ec4fb8, October 28, 2026. This records copy acceptance only, not formal PR approval. Private keyword research excluded."
+    },
+    "appliedAt": "2026-10-28",
+    "changes": [
+      "added abby-connect-pricing as draft",
+      "added answerfirst-pricing as draft",
+      "added gabbyville-pricing as draft",
+      "added nexa-answering-service as draft",
+      "added phonely-pricing as draft",
+      "added broccoli-ai-pricing as draft",
+      "added posh-virtual-receptionist-reviews as draft"
+    ]
+  },
+  {
+    "batchId": "2026-10-28-revenue-first-approved-supplement",
+    "batchHash": "sha256:2a539b1aac9cc251bb893ca6e96a28507b45dbea270b933baa549acafdfe93ca",
+    "source": {
+      "kind": "manual",
+      "reference": "Approved seven-page continuation of 2026-10-28-revenue-first after its seven pages published via PR109. Jorge accepted the exact seven additional texts in user Sentinel_b80f492bd3d4819187018ce1d27e6d05, 2026-10-28 18:01 UTC. Immutable add-only extension; completed batch and its hashes retained; no daily guard or automation changed."
+    },
+    "appliedAt": "2026-10-28",
+    "changes": [
+      "added dialzara-pricing as draft",
+      "added bookipi-ai-receptionist as draft",
+      "added zyratalk-pricing as draft",
+      "added unlimited-answering-service as draft",
+      "added interior-design-receptionist as draft",
+      "added residential-architect-receptionist as draft",
+      "added flooring-answering-service as draft"
+    ]
+  },
+  {
+    "batchId": "2026-10-28-supplement-source-links",
+    "batchHash": "sha256:daeece7a3cd0c1d2df91cad704412e962193581c363d021f01790c5d9c548300",
+    "source": {
+      "kind": "manual",
+      "reference": "Mechanical source module completion from the same accepted ZyraTalk review appendix; exact public body and metadata unchanged. User copy acceptance Sentinel_b80f492bd3d4819187018ce1d27e6d05. No new research or product claims."
+    },
+    "appliedAt": "2026-10-28",
+    "changes": [
+      "updated zyratalk-pricing; back to draft until re-approved"
+    ]
+  },
+  {
+    "batchId": "2026-10-28-roi-m1-approved-continuation",
+    "batchHash": "sha256:4b9ee3327cbb7272b7141f14d43fd1aac0b4ee3f6b11affeaec63be0177c19a4",
+    "source": {
+      "kind": "manual",
+      "reference": "Two-page approved add-only continuation of the October28 revenue-first cohort, after14pages published. Existing completed batches, review hashes and guards untouched. Exact user acceptance Sentinel_9c1c15e9a52081919694be62fea19404; no formal PR approval inferred."
+    },
+    "appliedAt": "2026-10-28",
+    "changes": [
+      "added ai-receptionist-return-on-investment as draft",
+      "added m1-ai-receptionist as draft"
+    ]
+  },
+  {
+    "batchId": "2026-10-28-roi-source-reference",
+    "batchHash": "sha256:34236e2c436afb45bb855cac08039872ebf567d2d96b2ab237783457a04ae15d",
+    "source": {
+      "kind": "manual",
+      "reference": "Mechanical reference completion during Preview QA: the already approved ROI copy links /pricing and its accepted source appendix names official Revo Pricing. Add that exact source to the source list to avoid an empty Sources heading. No approved body/title/meta change. Same human acceptance Sentinel_9c1c15e9a52081919694be62fea19404; PR integration still pending."
+    },
+    "appliedAt": "2026-10-28",
+    "changes": [
+      "updated ai-receptionist-return-on-investment; back to draft until re-approved"
+    ]
+  },
+  {
+    "batchId": "2026-10-28-propane-va-approved-continuation",
+    "batchHash": "sha256:8545867a0db525ed3b9f73ee17d33202d84462f387d30ea9e143711adbb2b1db",
+    "source": {
+      "kind": "manual",
+      "reference": "Explicit approved add-only continuation after 16 pages published October 28. Completed batches and hashes preserved; no guards changed. Jorge exact acceptance Sentinel_8ab2fab4554c8191a4c0d479e3b9b8bb covers these two texts for implementation and testing only."
+    },
+    "appliedAt": "2026-10-28",
+    "changes": [
+      "added propane-answering-service as draft",
+      "added compare/virtual-receptionist-vs-virtual-assistant as draft"
+    ]
+  },
+  {
+    "batchId": "2026-10-28-hybrid-horizon-conversational-approved-continuation",
+    "batchHash": "sha256:885000aa1f2e30ad36f507301eb8056fb3c590d81643089df446cf2a3ec4647c",
+    "source": {
+      "kind": "manual",
+      "reference": "Approved immutable add-only continuation after18pages published October28. Jorge exact acceptance Sentinel_0b494c8cfff08191a6a4b0603255223f permits these three texts for implementation/testing, not future PR integration. Separate documentation-only PR115 remains untouched; no guards altered."
+    },
+    "appliedAt": "2026-10-28",
+    "changes": [
+      "added compare/ai-only-vs-hybrid-answering-service as draft",
+      "added horizon-answering-service as draft",
+      "added conversational-receptionists as draft"
+    ]
+  },
+  {
+    "batchId": "2026-10-28-franchise-cms-zanus-approved-continuation",
+    "batchHash": "sha256:bca4b3940f2b8c8ea58b0059358b222d604f7e79964d8682cf673326aa97d3ce",
+    "source": {
+      "kind": "manual",
+      "reference": "Copy created October 28, 2026 America/Tijuana. Jorge accepted exact three texts for implementation and testing in Sentinel_58932ce3d3f0819197a6ad6104ab649a at 2026-10-28 21:47:58 UTC, replying to Sentinel_71df75bbd0e88191a881a7544b8328a4. Approved PDF libfile_4b0987ccef508191954a4c0b8086d4b2 v0 SHA256 b5c79661f987ab3564558eb138f19010bb0fa7544cd8b890ac914439461fe37e. Human editorial acceptance reported by parent; technical integration performed by Codex. This does not approve any future PR. Add-only continuation after21 published pages; no guards changed."
+    },
+    "appliedAt": "2026-10-28",
+    "changes": [
+      "added franchise-answering-service-approval as draft",
+      "added continental-message-solutions as draft",
+      "added zanus-ai-receptionist as draft"
+    ]
+  },
+  {
+    "batchId": "2026-10-28-answering-specialists-approved-final-continuation",
+    "batchHash": "sha256:e055ce929c829ae9360a275023c4b4cd8dfbb548c1d262b33ec84c732b008bc2",
+    "source": {
+      "kind": "manual",
+      "reference": "Copy created October 28, 2026 America/Tijuana. Jorge accepted the exact Answering Specialists text for implementation/testing in Sentinel_76295401cc5481918dcca2497d0c620e at 2026-10-28 21:58:14 UTC, directly answering grouped request Sentinel_e765c14be0f88191b5571e99e00b4641. Approved PDF libfile_b3ae5ba0c7b48191aa74ca349a3df453 v0; exact public body SHA256 dd327caf55cef4424645bb512e10e49aeeff16fb366cf9599875b3a8bae2874e. Acceptance is reported by parent, not performed by Codex. Specific authorization for this future PR integration/publication remains required. Add-only immutable continuation after24 published pages; no guards changed."
+    },
+    "appliedAt": "2026-10-28",
+    "changes": [
+      "added answering-specialists-inc as draft"
+    ]
+  },
+  {
+    "batchId": "2026-10-29-buyer-guides",
+    "batchHash": "sha256:d1dc79a46158632766f25bc0b3afdf6b5ad9a1e06f13fe4a435a65aa4704b6fc",
+    "source": {
+      "kind": "manual",
+      "reference": "Seventeen selected reception buying guides; exact-copy human review pending. Public sources checked 2026-10-29. Always Answer reuses its never-published withdrawn record originally created 2026-10-22."
+    },
+    "appliedAt": "2026-10-29",
+    "changes": [
+      "added ai-receptionist-under-100 as draft",
+      "added compare/in-house-receptionist-vs-answering-service as draft",
+      "added answering-service-onboarding as draft",
+      "added compare/customizable-ai-receptionists as draft",
+      "added compare/per-call-vs-per-minute-answering-service as draft",
+      "added no-contract-answering-service as draft",
+      "added compare/residential-property-management-answering-services as draft",
+      "added callrail-voice-assist as draft",
+      "added xbert-ai-receptionist as draft",
+      "added 3cx-ai-receptionist as draft",
+      "added dialpad-ai-receptionist as draft",
+      "updated always-answer-service; back to draft until re-approved",
+      "added nextphone-ai-receptionist as draft",
+      "added servicem8-phone-agent as draft",
+      "added aircall-ai-voice-agent as draft",
+      "added justcall-ai-receptionist as draft",
+      "added telassist-answering-service as draft"
+    ]
+  },
+  {
+    "batchId": "2026-10-29-eight-approved-buyer-continuation",
+    "batchHash": "sha256:87097bf808c0e328a02ac4a1ddd936a68d1ec5c4d814b8b6e5eb3c08ba2d1389",
+    "source": {
+      "kind": "manual",
+      "reference": "Eight additional buyer guides created October 29, 2026. Exact copy accepted by Jorge on October 29 for implementation, SEO branch push and draft PR. Human acceptance recorded by Codex as operator, not an independent human review. Immutable add-only continuation after the seventeen completed guides; no publication or future PR approval implied."
+    },
+    "appliedAt": "2026-10-29",
+    "changes": [
+      "added compare/appliance-repair-answering-services as draft",
+      "added compare/garage-door-answering-services as draft",
+      "added jills-office-answering-service as draft",
+      "added compare/ai-receptionist-voice-experience as draft",
+      "added compare/home-inspector-answering-services as draft",
+      "added compare/moving-company-answering-services as draft",
+      "added allo-ai-receptionist as draft",
+      "added answering-service-money-back-guarantee as draft"
+    ]
+  },
+  {
+    "batchId": "2026-10-30-provider-evaluations",
+    "batchHash": "sha256:f3f002fe5fe2e432533d40831c277b5a4e11439a8a185b12bd390edb83a3c0e8",
+    "source": {
+      "kind": "manual",
+      "reference": "October 30 provider evaluations: three user-accepted texts, immutable add-only batch. Research remains outside this repository. Specific PR approval is still required."
+    },
+    "appliedAt": "2026-10-30",
+    "changes": [
+      "added answerhero-answering-service as draft",
+      "added go-answer-answering-service as draft",
+      "added centratel-answering-service as draft"
+    ]
+  },
+  {
+    "batchId": "2026-10-30-provider-markdown-rendering",
+    "batchHash": "sha256:b71c469371cd4b8041e729607c1051ae69464f19fae7a76fd7a465c7bbbbbf60",
+    "source": {
+      "kind": "manual",
+      "reference": "Sequential mechanical rendering refinement within the same three-page October30 PR. Exact accepted manuscript bytes unchanged; existing shared renderer and components unchanged."
+    },
+    "appliedAt": "2026-10-30",
+    "changes": [
+      "updated answerhero-answering-service; back to draft until re-approved",
+      "updated go-answer-answering-service; back to draft until re-approved",
+      "updated centratel-answering-service; back to draft until re-approved"
+    ]
+  },
+  {
+    "batchId": "2026-10-30-setup-ding-supplement",
+    "batchHash": "sha256:a8cc7459ddc64199f1c6d866bdf268048815f812c1b518ba1d6b5dfbda372306",
+    "source": {
+      "kind": "manual",
+      "reference": "Explicitly authorized October 30 continuation of two exact accepted buying guides; immutable add-only batch."
+    },
+    "appliedAt": "2026-10-30",
+    "changes": [
+      "added ding-a-ling-answering-service as draft",
+      "added ai-receptionist-setup-cost as draft"
+    ]
+  },
+  {
+    "batchId": "2026-10-30-six-buying-guides",
+    "batchHash": "sha256:ae2b1042dc4daa2a313901c86b51b3b2e2fdf608968ac563faeeac2252005217",
+    "source": {
+      "kind": "manual",
+      "reference": "Explicitly authorized October 30 continuation of six exact accepted buying guides; immutable add-only batch."
+    },
+    "appliedAt": "2026-10-30",
+    "changes": [
+      "added compare/ai-receptionist-call-summaries as draft",
+      "added business-number-and-answering-service as draft",
+      "added southern-answering-service as draft",
+      "added answerusa-answering-service as draft",
+      "added answerphone-of-america as draft",
+      "added answer-midwest as draft"
+    ]
+  },
+  {
+    "batchId": "2026-10-30-twelve-provider-guides",
+    "batchHash": "sha256:73d7ef7543784c5528df640881f4ea9eb127fb2d89eec6815667bec83b92091f",
+    "source": {
+      "kind": "manual",
+      "reference": "Single add-only October 30 continuation of twelve delivered and accepted manuscripts; separate from eleven already verified publications."
+    },
+    "appliedAt": "2026-10-30",
+    "changes": [
+      "added answerquick-answering-service as draft",
+      "added allendale-answering-service as draft",
+      "added cbsi-answering-service as draft",
+      "added community-answering-service as draft",
+      "added kelleys-answering-service as draft",
+      "added suite-1000-answering-service as draft",
+      "added ability-answering-service as draft",
+      "added answer-kc as draft",
+      "added southwest-answering-service as draft",
+      "added keystone-answering-service as draft",
+      "added tcb-answering-service as draft",
+      "added compare/barbaras-answering-service as draft"
+    ]
+  },
+  {
+    "batchId": "2026-10-30-final-two-guides",
+    "batchHash": "sha256:76d5adb63cd060904fa20aeed46eba42b699901454c22471505a52c09765e8b4",
+    "source": {
+      "kind": "manual",
+      "reference": "Explicit final two-page continuation of October 30; separate from twenty-three verified publications."
+    },
+    "appliedAt": "2026-10-31",
+    "changes": [
+      "added answerfone-answering-service as draft",
+      "added aspire-answering-service as draft"
+    ]
+  },
+  {
+    "batchId": "2026-11-02-ctr-and-three-approved-guides",
+    "batchHash": "sha256:69e9629469beb5eae5f58b8f779c75dedb1de230f21c0647d253684b06e1725f",
+    "source": {
+      "kind": "owner-authorized-pr-preparation",
+      "reference": "Owner authorized combined PR 2026-11-02; metadata implementation review is automated, final PR approval pending"
+    },
+    "appliedAt": "2026-11-02",
+    "changes": [
+      "updated rosie-ai-pricing; back to draft until re-approved",
+      "updated broccoli-ai-pricing; back to draft until re-approved",
+      "updated zanus-ai-receptionist; back to draft until re-approved",
+      "added answer-mti as draft",
+      "added lucy-ai-receptionist as draft",
+      "added marlie-ai as draft"
+    ]
+  },
+  {
+    "batchId": "2026-11-02-seven-approved-reception-guides",
+    "batchHash": "sha256:f29cfbe91508711bb3c6cf0650049935b0b3bc5e60bdb90312f3375c45225a9b",
+    "source": {
+      "kind": "owner-approved-exact-copy",
+      "reference": "Seven copy texts approved 2026-11-02T21:24:55Z; separate PR release approval required"
+    },
+    "appliedAt": "2026-11-02",
+    "changes": [
+      "added alivo-ai-receptionist as draft",
+      "added podium-ai-home-services as draft",
+      "added agentzap-ai-receptionist as draft",
+      "added cloudtalk-ai-voice-agents as draft",
+      "added emitrr-ai-agent-home-services as draft",
+      "added autocalls-ai-receptionist as draft",
+      "added plumbline-answering-service-cost as draft"
+    ]
+  },
+  {
+    "batchId": "2026-11-03-five-approved-reception-guides",
+    "batchHash": "sha256:0ff4e9a93be5de34c486b65a73199c90161de23229d238121090b7f954034cde",
+    "source": {
+      "kind": "owner-approved-exact-copy",
+      "reference": "revo-five-pages-copy-review.txt sha256:65d9a527871b0bbc63aacb3fffc6f6317650ab26abaf778050b48499d563b003; Library libfile_303bd57837388191830dcf52d354ef66; owner approved copy for implementation and testing November 3, 2026; exact PR release approval pending"
+    },
+    "appliedAt": "2026-11-03",
+    "changes": [
+      "added compare/landscaping-answering-services as draft",
+      "added retell-ai-pricing as draft",
+      "added synthflow-pricing as draft",
+      "added trillet-ai-receptionist as draft",
+      "added newo-ai-receptionist as draft"
+    ]
+  },
+  {
+    "batchId": "2026-11-03-remaining-five-reception-guides",
+    "batchHash": "sha256:97acebe72d5692a628140b7a8016136729743d88df98e0d78f608d35cd109ffb",
+    "source": {
+      "kind": "owner-approved-exact-copy",
+      "reference": "Owner-approved exact public copy; Library libfile_bebd1b008b788191a49fe84c98f6f9b0; SHA256 8a069df4032c6f636fa73b33034ce93aa1c68a0e87e97d23220d5cf00eb92990; copy approved for implementation/testing; exact PR release approval pending"
+    },
+    "appliedAt": "2026-11-04",
+    "changes": [
+      "added evoice-alternatives as draft",
+      "added bland-ai-pricing as draft",
+      "added lindy-ai-receptionist as draft",
+      "added brightcall-ai-pricing as draft",
+      "added ringg-ai-pricing as draft"
+    ]
+  },
+  {
+    "batchId": "2026-11-04-ten-reception-guides",
+    "batchHash": "sha256:09bf94a8756f8b0bf92073907057c8858de88d2f896df092a60edb7a55daf305",
+    "source": {
+      "kind": "owner-approved-exact-copy",
+      "reference": "Owner-approved exact public copy; evidence/2026-11-04-ten/ten-guides-approved-public-copy.txt SHA256 b9a70b20943f500df66470d237015740be22a78630e17622840fe48d53c2c324; copy approved by Jorge Perez in chat on November 4, 2026; implementation by Claude; exact PR release approval pending"
+    },
+    "appliedAt": "2026-11-04",
+    "changes": [
+      "added virtual-receptionist-pricing as draft",
+      "added grasshopper-pricing as draft",
+      "added automated-phone-answering-system as draft",
+      "added hatch-ai-pricing as draft",
+      "added leadtruffle-ai-receptionist as draft",
+      "added mightycall-pricing as draft",
+      "added talkroute-pricing as draft",
+      "added echowin-ai-receptionist as draft",
+      "added vapi-pricing as draft",
+      "added nextiva-pricing as draft"
+    ]
+  },
+  {
+    "batchId": "2026-11-04-ten-guides-no-competitor-prices",
+    "batchHash": "sha256:ec337d615b2c85a3bfffe439a11f017c1a61670ae5d88cca317755c7222055dd",
+    "source": {
+      "kind": "owner-approved-exact-copy",
+      "reference": "Owner-approved exact public copy (v2, no competitor prices); evidence/2026-11-04-ten/ten-guides-v2-approved-public-copy.txt SHA256 2d097bc4efa47b690583ecded4d789a97acfb4268363aecef3a569cf32cb729d; approved by Jorge Perez in chat on November 4, 2026; implementation by Claude"
+    },
+    "appliedAt": "2026-11-04",
+    "changes": [
+      "updated virtual-receptionist-pricing; back to draft until re-approved",
+      "updated grasshopper-pricing; back to draft until re-approved",
+      "updated automated-phone-answering-system; back to draft until re-approved",
+      "updated hatch-ai-pricing; back to draft until re-approved",
+      "updated leadtruffle-ai-receptionist; back to draft until re-approved",
+      "updated mightycall-pricing; back to draft until re-approved",
+      "updated talkroute-pricing; back to draft until re-approved",
+      "updated echowin-ai-receptionist; back to draft until re-approved",
+      "updated vapi-pricing; back to draft until re-approved",
+      "updated nextiva-pricing; back to draft until re-approved"
+    ]
+  },
+  {
+    "batchId": "2026-11-04-lote-a-no-competitor-prices",
+    "batchHash": "sha256:673985c9bc5822a2edc7d427f627531ecddda14a2dbf7ff2c06d286667513ae5",
+    "source": {
+      "kind": "owner-approved-exact-copy",
+      "reference": "Lote A no-competitor-prices rewrite; evidence/2026-11-04-no-competitor-prices/lote-a-public-copy.txt SHA256 c8beca381bb93eac5a111d4677bc346f5830fa2cec59e9c53622fc2156a516f2; rewrite rule approved by Jorge Perez Nov 4, 2026; batch approval by sample pending"
+    },
+    "appliedAt": "2026-11-04",
+    "changes": [
+      "updated rosie-ai-pricing; back to draft until re-approved",
+      "updated moneypenny-pricing; back to draft until re-approved",
+      "updated housecall-pro-answering-cost; back to draft until re-approved",
+      "updated servicem8-phone-agent; back to draft until re-approved",
+      "updated goodcall-pricing; back to draft until re-approved",
+      "updated zoom-ai-receptionist-pricing; back to draft until re-approved",
+      "updated jills-office-answering-service; back to draft until re-approved",
+      "updated advanced-answering-service; back to draft until re-approved",
+      "updated dialzara-pricing; back to draft until re-approved",
+      "updated american-answering-service; back to draft until re-approved",
+      "updated compare/per-call-vs-per-minute-answering-service; back to draft until re-approved",
+      "updated gohighlevel-ai-receptionist-pricing; back to draft until re-approved",
+      "updated vonage-virtual-receptionist-setup; back to draft until re-approved",
+      "updated compare/home-services-ai-receptionists; back to draft until re-approved",
+      "updated aircall-ai-voice-agent; back to draft until re-approved",
+      "updated ai-receptionist-under-100; back to draft until re-approved",
+      "updated callers-ai-pricing; back to draft until re-approved",
+      "updated answering-service-money-back-guarantee; back to draft until re-approved",
+      "updated business-connections-answering-service; back to draft until re-approved",
+      "updated continental-message-solutions; back to draft until re-approved",
+      "updated telesec-answering-service; back to draft until re-approved",
+      "updated telassist-answering-service; back to draft until re-approved",
+      "updated justcall-ai-receptionist; back to draft until re-approved",
+      "updated ringcentral-ai-receptionist-pricing; back to draft until re-approved",
+      "updated my-ai-front-desk-pricing; back to draft until re-approved",
+      "updated receptionhq-pricing; back to draft until re-approved",
+      "updated answering-service-cost; back to draft until re-approved",
+      "updated allo-ai-receptionist; back to draft until re-approved",
+      "updated patlive-pricing; back to draft until re-approved",
+      "updated answer-america-service; back to draft until re-approved",
+      "updated compare/revo-vs-smith-ai; back to draft until re-approved",
+      "updated gabbyville-pricing; back to draft until re-approved",
+      "updated upfirst-ai-answering-service; back to draft until re-approved",
+      "updated breezy-ai-receptionist; back to draft until re-approved",
+      "updated openphone-ai-receptionist-pricing; back to draft until re-approved",
+      "updated my-receptionist-pricing; back to draft until re-approved",
+      "updated answering-service-care-pricing; back to draft until re-approved",
+      "updated acena-answering-service; back to draft until re-approved",
+      "updated anser-answering-service; back to draft until re-approved",
+      "updated abby-connect-pricing; back to draft until re-approved",
+      "updated answerhero-answering-service; back to draft until re-approved",
+      "updated answering-specialists-inc; back to draft until re-approved"
+    ]
+  },
+  {
+    "batchId": "2026-11-04-lote-b-no-competitor-prices",
+    "batchHash": "sha256:3ad3eb83b3f8f753faf851d69a1c04f48f0f5a1ff40592b1216e2507c6618845",
+    "source": {
+      "kind": "owner-approved-exact-copy",
+      "reference": "Lote B no-competitor-prices rewrite; evidence/2026-11-04-no-competitor-prices/lote-b-public-copy.txt SHA256 7bca36a84bbd8b8232f05b517f36030802243eeb8353c3dae820d08a8632c654; rewrite rule approved by Jorge Perez Nov 4, 2026; batch approval by sample pending"
+    },
+    "appliedAt": "2026-11-04",
+    "changes": [
+      "updated southern-answering-service; back to draft until re-approved",
+      "updated specialty-answering-service-pricing; back to draft until re-approved",
+      "updated pcmsi-answering-service; back to draft until re-approved",
+      "updated map-communications-pricing; back to draft until re-approved",
+      "updated compare/revo-vs-sameday; back to draft until re-approved",
+      "updated skipcalls-ai-receptionist-pricing; back to draft until re-approved",
+      "updated callrail-voice-assist; back to draft until re-approved",
+      "updated ding-a-ling-answering-service; back to draft until re-approved",
+      "updated kelleys-answering-service; back to draft until re-approved",
+      "updated marlie-ai; back to draft until re-approved",
+      "updated trillet-ai-receptionist; back to draft until re-approved",
+      "updated cbsi-answering-service; back to draft until re-approved",
+      "updated ambs-answering-service; back to draft until re-approved",
+      "updated focus-answering-service; back to draft until re-approved",
+      "updated signius-answering-service; back to draft until re-approved",
+      "updated always-answer-service; back to draft until re-approved",
+      "updated answerfirst-pricing; back to draft until re-approved",
+      "updated xbert-ai-receptionist; back to draft until re-approved",
+      "updated ai-receptionist-setup-cost; back to draft until re-approved",
+      "updated compare/barbaras-answering-service; back to draft until re-approved",
+      "updated agentzap-ai-receptionist; back to draft until re-approved",
+      "updated newo-ai-receptionist; back to draft until re-approved",
+      "updated ability-answering-service; back to draft until re-approved",
+      "updated anserve-answering-service; back to draft until re-approved",
+      "updated ruby-receptionist-pricing; back to draft until re-approved",
+      "updated answeringservice-com-pricing; back to draft until re-approved",
+      "updated google-voice-auto-attendant-cost; back to draft until re-approved",
+      "updated phonely-pricing; back to draft until re-approved",
+      "updated nextphone-ai-receptionist; back to draft until re-approved",
+      "updated allendale-answering-service; back to draft until re-approved",
+      "updated answer-mti; back to draft until re-approved",
+      "updated autocalls-ai-receptionist; back to draft until re-approved",
+      "updated ringg-ai-pricing; back to draft until re-approved",
+      "updated answer-kc; back to draft until re-approved",
+      "updated responsive-answering-service; back to draft until re-approved",
+      "updated davinci-virtual-receptionist-pricing; back to draft until re-approved",
+      "updated the-perfect-answer-answering-service; back to draft until re-approved",
+      "updated reception247-answering-service; back to draft until re-approved",
+      "updated bookipi-ai-receptionist; back to draft until re-approved",
+      "updated go-answer-answering-service; back to draft until re-approved",
+      "updated community-answering-service; back to draft until re-approved",
+      "updated lucy-ai-receptionist; back to draft until re-approved",
+      "updated retell-ai-pricing; back to draft until re-approved"
+    ]
+  },
+  {
+    "batchId": "2026-11-05-eight-reception-guides",
+    "batchHash": "sha256:901c687048a442a14ba1e337d1964be67fe9a9a922f915833cfc9df1c581b42f",
+    "source": {
+      "kind": "owner-approved-exact-copy",
+      "reference": "Owner-approved exact public copy; evidence/2026-11-05/eight-guides-approved-public-copy.txt SHA256 bc48f771876ad6ea2e2629e9aebff729b9cdcc87f3637926cb384d7788ea07cf; keywords and copy approved by Jorge Perez in chat on November 5, 2026; implementation by Claude"
+    },
+    "appliedAt": "2026-11-05",
+    "changes": [
+      "added emergency-call-answering-service as draft",
+      "added weekend-answering-service as draft",
+      "added ai-receptionist-software as draft",
+      "added ai-for-hvac-business as draft",
+      "added ai-for-plumbing-business as draft",
+      "added answering-service-for-towing-company as draft",
+      "added answering-service-for-contractors as draft",
+      "added electrician-answering-service as draft"
+    ]
+  },
+  {
+    "batchId": "2026-11-05-three-pending-no-competitor-prices",
+    "batchHash": "sha256:02ea332278921de35a66b38ed4a5cf1a6cf08619138188e741e52e450fda6c2c",
+    "source": {
+      "kind": "owner-approved-exact-copy",
+      "reference": "Owner-approved rewrite without competitor prices or example amounts; evidence/2026-11-05/three-pending-no-competitor-prices.txt SHA256 e66cc9303c58a2400254a40eca64e2fd54a5083bbe559a3ad85af04d2f784df2; approved by Jorge Perez in chat on November 5, 2026; implementation by Claude"
+    },
+    "appliedAt": "2026-11-05",
+    "changes": [
+      "updated lower-answering-service-cost; back to draft until re-approved",
+      "updated ai-receptionist-return-on-investment; back to draft until re-approved",
+      "updated cost-of-missed-calls; back to draft until re-approved"
+    ]
+  },
+  {
+    "batchId": "2026-11-05-two-call-center-alternatives",
+    "batchHash": "sha256:a9986d19edf70e634a4f484bbf07c2541437109a5408a734af7245abdaa990f4",
+    "source": {
+      "kind": "owner-approved-exact-copy",
+      "reference": "Owner-approved keywords (publish as 'alternative' pages, Jorge Perez in chat November 5, 2026); exact copy evidence/2026-11-05/two-call-center-alternative-approved-public-copy.txt SHA256 49c987c0217778f5e0a3c708b9eb751c18c231aa90d00ccb30e12da0194e65b7; implementation by Claude"
+    },
+    "appliedAt": "2026-11-05",
+    "changes": [
+      "added hvac-call-center-alternative as draft",
+      "added plumbing-call-center-alternative as draft"
+    ]
+  },
+  {
+    "batchId": "2026-11-06-four-trade-guides",
+    "batchHash": "sha256:0f335bdb7ff4800868cb32e681e3e6f1ad1bec6bab042661d82ce355a8891f2f",
+    "source": {
+      "kind": "owner-approved-exact-copy",
+      "reference": "Owner-approved exact public copy; evidence/2026-11-06/mixed-batch-approved-public-copy.txt SHA256 c00505bdde4985a1da9565636df4e2752e9d7f4181530e7555e6af812d18fd32; keywords and copy approved by Jorge Perez in chat on November 6, 2026; implementation by Claude"
+    },
+    "appliedAt": "2026-11-06",
+    "changes": [
+      "added painter-answering-service as draft",
+      "added handyman-answering-service as draft",
+      "added carpet-cleaning-answering-service as draft",
+      "added lawn-care-answering-service as draft"
+    ]
+  },
+  {
+    "batchId": "2026-11-06-six-keyword-retargets",
+    "batchHash": "sha256:97f9d2008b7a09efaa57813d6aae30886d3900fbcfd20a6cace73efcd573533e",
+    "source": {
+      "kind": "owner-approved-exact-copy",
+      "reference": "Owner-approved exact public copy; evidence/2026-11-06/mixed-batch-approved-public-copy.txt SHA256 c00505bdde4985a1da9565636df4e2752e9d7f4181530e7555e6af812d18fd32; keywords and copy approved by Jorge Perez in chat on November 6, 2026; implementation by Claude"
+    },
+    "appliedAt": "2026-11-06",
+    "changes": [
+      "updated plumbing-24-7-answering; back to draft until re-approved",
+      "updated hvac-after-hours-answering; back to draft until re-approved",
+      "updated roofing-24-7-answering; back to draft until re-approved",
+      "updated restoration-after-hours-answering; back to draft until re-approved",
+      "updated locksmith-overflow-answering; back to draft until re-approved",
+      "updated landscaping-overflow-answering; back to draft until re-approved"
+    ]
+  },
+  {
+    "batchId": "2026-11-06-six-traffic-retargets",
+    "batchHash": "sha256:585fbd7135011053f5980d1f0d0c618fc35d46950429cd18240295dcbd2c54d6",
+    "source": {
+      "kind": "owner-approved-exact-copy",
+      "reference": "Owner-approved public copy; evidence/2026-11-06/six-traffic-retargets-approved-public-copy.txt SHA256 2c0b9feb5892dc596faa9c087da8cf1aff231d65590811eb3eea294535854506; keywords and copy approved by Jorge Perez in chat on November 6, 2026 (two titles shortened to the 62-character limit); implementation by Claude"
+    },
+    "appliedAt": "2026-11-06",
+    "changes": [
+      "updated after-hours; back to draft until re-approved",
+      "updated answering-service-for-contractors; back to draft until re-approved",
+      "updated bilingual-answering; back to draft until re-approved",
+      "updated answering-service-cost; back to draft until re-approved",
+      "updated ai-receptionist-under-100; back to draft until re-approved",
+      "updated automated-phone-answering-system; back to draft until re-approved"
+    ]
+  },
+  {
+    "batchId": "2026-11-09-auto-5-pages",
+    "batchHash": "sha256:2cd37432ab04dbab7104b4cd20f99a1d6731247ee23aa82bdb6e16d5476fa75f",
+    "source": {
+      "kind": "owner-approved-exact-copy",
+      "reference": "Owner-approved exact public copy; evidence/2026-11-09/2026-11-09-auto-5-pages-approved-public-copy.txt SHA256 9c91797540b3a8572c6869181d367d94afb0ac230b3c1717f8f6ab952616147a; keywords approved by Jorge Perez (owner) in Slack (message n8n-exec-110270-keywords@2026-11-09T19:09:51.630Z) and copy approved in Slack (message n8n-exec-110270-copy@2026-11-09T19:11:05.404Z) on November 9, 2026; implementation by the Revo SEO automation"
+    },
+    "appliedAt": "2026-11-09",
+    "changes": [
+      "added ai-phone-answering-service as draft",
+      "approved ai-phone-answering-service",
+      "added 24-hour-answering-service as draft",
+      "approved 24-hour-answering-service",
+      "added construction-receptionist as draft",
+      "approved construction-receptionist",
+      "added spanish-answering-service as draft",
+      "approved spanish-answering-service",
+      "added pest-control-answering-service as draft",
+      "approved pest-control-answering-service"
+    ]
+  },
+  {
+    "batchId": "2026-11-10-auto-2-pages",
+    "batchHash": "sha256:e74f7d6ce7023d716d4debf968a290d9db03ad81837540b70f6602867e788e1e",
+    "source": {
+      "kind": "owner-approved-exact-copy",
+      "reference": "Owner-approved exact public copy; evidence/2026-11-10/2026-11-10-auto-2-pages-approved-public-copy.txt SHA256 183f813348b3cacaa71a75a8b5db0319ec1e681f3485924aae86075c79ba2b38; keywords approved by Jorge Perez (owner) in Slack (message n8n-exec-110958-keywords@2026-11-10T16:57:52.503Z) and copy approved in Slack (message n8n-exec-110958-copy@2026-11-10T16:58:44.978Z) on November 10, 2026; implementation by the Revo SEO automation"
+    },
+    "appliedAt": "2026-11-10",
+    "changes": [
+      "added 24-7-answering-service as draft",
+      "approved 24-7-answering-service",
+      "added answering-service-for-construction as draft",
+      "approved answering-service-for-construction"
+    ]
+  },
+  {
+    "batchId": "2026-11-10-auto-14-pages",
+    "batchHash": "sha256:782c6c20940d53f0dd9a9306cfc8cb1970bc0eeeb9dcab2f7715bff7a02f0f1d",
+    "source": {
+      "kind": "owner-approved-exact-copy",
+      "reference": "Owner-approved exact public copy; evidence/2026-11-10/2026-11-10-auto-14-pages-approved-public-copy.txt SHA256 67892d2fffbd93433508181a2aeee49c357e1b274e6ff034f24a2708c1685dcd; keywords approved by Jorge Perez (owner) in Slack (message n8n-exec-111164-keywords@2026-11-10T19:07:13.367Z) and copy approved in Slack (message n8n-exec-111164-copy@2026-11-10T19:08:41.773Z) on November 10, 2026; implementation by the Revo SEO automation"
+    },
+    "appliedAt": "2026-11-10",
+    "changes": [
+      "added ai-receptionist-for-small-businesses as draft",
+      "approved ai-receptionist-for-small-businesses",
+      "added live-answering-service-for-small-business as draft",
+      "approved live-answering-service-for-small-business",
+      "added 24-7-live-answering-service as draft",
+      "approved 24-7-live-answering-service",
+      "added after-hours-answering-service-for-small-business as draft",
+      "approved after-hours-answering-service-for-small-business",
+      "updated overflow-answering; back to draft until re-approved",
+      "approved overflow-answering",
+      "added roofing-call-center-alternative as draft",
+      "approved roofing-call-center-alternative",
+      "added roofer-answering-service as draft",
+      "approved roofer-answering-service",
+      "added contractor-call-center-alternative as draft",
+      "approved contractor-call-center-alternative",
+      "added home-service-call-center-alternative as draft",
+      "approved home-service-call-center-alternative",
+      "added dispatch-answering-service as draft",
+      "approved dispatch-answering-service",
+      "added home-inspection-call-center-alternative as draft",
+      "approved home-inspection-call-center-alternative",
+      "added home-services-virtual-receptionist as draft",
+      "approved home-services-virtual-receptionist",
+      "added ai-receptionist-for-small-business-uk as draft",
+      "approved ai-receptionist-for-small-business-uk",
+      "updated remodeling-answering; back to draft until re-approved",
+      "approved remodeling-answering"
+    ]
+  },
+  {
+    "batchId": "2026-11-17-auto-1-page",
+    "batchHash": "sha256:189c5e98e1205f9111df1140c363c114bf15d43ee59a4f8a1620b11e39ad0781",
+    "source": {
+      "kind": "owner-approved-exact-copy",
+      "reference": "Owner-approved exact public copy; evidence/2026-11-17/2026-11-17-auto-1-page-approved-public-copy.txt SHA256 7b6381e032fb141be2fa59f055b3901a2384a38102244136ffe72a5df6aaa220; keywords approved by Jorge Perez (owner) in Slack (message n8n-exec-123026-keywords@2026-11-17T17:32:33.363Z) and copy approved in Slack (message n8n-exec-123026-copy@2026-11-17T17:33:02.008Z) on November 17, 2026; implementation by the Revo SEO automation"
+    },
+    "appliedAt": "2026-11-17",
+    "changes": [
+      "updated ai-receptionist-for-small-businesses; back to draft until re-approved",
+      "approved ai-receptionist-for-small-businesses"
+    ]
+  },
+  {
+    "batchId": "2026-11-19-auto-9-pages",
+    "batchHash": "sha256:8b9a1b203640785cc42348497d3d60b665a7c3ed1d5cced2766f08a2bb401459",
+    "source": {
+      "kind": "owner-approved-exact-copy",
+      "reference": "Owner-approved exact public copy; evidence/2026-11-19/2026-11-19-auto-9-pages-approved-public-copy.txt SHA256 aaeb9626ee9bf8f83bf6c4ceda4732143f0b5960666d95a0b7beb7dd8d0c19e2; keywords approved by Jorge Perez (owner) in Slack (message n8n-exec-129306-keywords@2026-11-19T18:25:47.703Z) and copy approved in Slack (message n8n-exec-129306-copy@2026-11-19T18:56:42.174Z) on November 19, 2026; implementation by the Revo SEO automation"
+    },
+    "appliedAt": "2026-11-19",
+    "changes": [
+      "added ai-voice-agent-platforms as draft",
+      "approved ai-voice-agent-platforms",
+      "added conversational-ai-voice-agent as draft",
+      "approved conversational-ai-voice-agent",
+      "added ai-phone-assistant as draft",
+      "approved ai-phone-assistant",
+      "added ai-appointment-setter as draft",
+      "approved ai-appointment-setter",
+      "added call-handling-service as draft",
+      "approved call-handling-service",
+      "added ai-voice-agent-for-small-business as draft",
+      "approved ai-voice-agent-for-small-business",
+      "added what-is-an-ai-voice-agent as draft",
+      "approved what-is-an-ai-voice-agent",
+      "added ai-voice-agent-software as draft",
+      "approved ai-voice-agent-software",
+      "added ai-voice-agent-for-customer-support as draft",
+      "approved ai-voice-agent-for-customer-support"
+    ]
+  },
+  {
+    "batchId": "2026-11-26-auto-2-pages",
+    "batchHash": "sha256:8b8866aa134f2e9cfb53dd3bfae60929b716003917ceb6cea827fe97302c0faf",
+    "source": {
+      "kind": "owner-approved-exact-copy",
+      "reference": "Owner-approved exact public copy; evidence/2026-11-26/2026-11-26-auto-2-pages-approved-public-copy.txt SHA256 95d5a8cc959e20cc54690924bc2036ee14acc0ee50822e0b98b4693b35c14d18; keywords approved by Jorge Perez (owner) in Slack (message n8n-exec-149023-keywords@2026-11-26T18:32:35.858Z) and copy approved in Slack (message n8n-exec-149023-copy@2026-11-26T18:37:24.179Z) on November 26, 2026; implementation by the Revo SEO automation"
+    },
+    "appliedAt": "2026-11-26",
+    "changes": [
+      "updated ai-phone-assistant; back to draft until re-approved",
+      "approved ai-phone-assistant",
+      "updated ai-voice-agent-platforms; back to draft until re-approved",
+      "approved ai-voice-agent-platforms"
+    ]
   }
 ]

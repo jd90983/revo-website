@@ -3,6 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Privacy opt-out / GPC: must stay the first script in <head> -->
+<script>
+(function () {
+  var optout = false;
+  try { optout = navigator.globalPrivacyControl === true; } catch (e) {}
+  try { if (localStorage.getItem('revo_ad_optout') === '1') optout = true; } catch (e) {}
+  if (!optout && /(?:^|;\s*)revo_ad_optout=1/.test(document.cookie)) optout = true;
+  window.revoAdOptOut = optout;
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  if (optout) {
+    gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+  }
+  dataLayer.push({ revo_ad_optout: optout ? 'yes' : 'no' });
+})();
+// Opted out: a no-op fbq keeps page code working and stops any later Meta snippet from loading.
+if (window.revoAdOptOut && !window.fbq) { window.fbq = window._fbq = function () {}; }
+</script>
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -41,6 +59,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <!-- Meta Pixel Code -->
 <script>
+if (!window.revoAdOptOut) {
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
 n.callMethod.apply(n,arguments):n.queue.push(arguments)};
@@ -55,10 +74,8 @@ document.addEventListener('click', function (e) {
   var a = e.target.closest && e.target.closest('a[href*="apps.apple.com"]');
   if (a && window.fbq) fbq('trackCustom', 'AppStoreClick');
 }, true);
+}
 </script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=2435811520564771&ev=PageView&noscript=1"
-/></noscript>
 <!-- End Meta Pixel Code -->
 
 <!-- TikTok Pixel (definition only; fires after ad consent via installRevoTikTokPixel) -->
@@ -67,7 +84,7 @@ src="https://www.facebook.com/tr?id=2435811520564771&ev=PageView&noscript=1"
   var installed = false;
 
   window.installRevoTikTokPixel = function () {
-    if (installed) return;
+    if (installed || window.revoAdOptOut) return;
     installed = true;
 
     window.TiktokAnalyticsObject = 'ttq';
@@ -429,6 +446,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="mobile-menu-footer">
       <div class="mobile-menu-actions">
         <a class="btn-login" href="https://apps.apple.com/us/app/revo-ai-receptionist/id6768915591" target="_blank" rel="noopener noreferrer">Download for iPhone</a>
+        <a class="btn-login" href="https://play.google.com/store/apps/details?id=com.yahlli.revoAi" target="_blank" rel="noopener noreferrer">Get it on Google Play</a>
         <button class="btn-register" type="button">Get Started</button>
       </div>
     </div>
@@ -465,6 +483,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <button class="btn-primary-large">Get Started</button>
           </div>
           <a class="btn-secondary-large" href="https://apps.apple.com/us/app/revo-ai-receptionist/id6768915591" target="_blank" rel="noopener noreferrer">Download for iPhone</a>
+          <a class="btn-secondary-large" href="https://play.google.com/store/apps/details?id=com.yahlli.revoAi" target="_blank" rel="noopener noreferrer">Get it on Google Play</a>
         </div>
       </div>
     </section>
@@ -856,6 +875,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
                   </svg>
                 </a>
+                <a class="benefits-modern-btn-secondary benefits-modern-btn-link" href="https://play.google.com/store/apps/details?id=com.yahlli.revoAi" target="_blank" rel="noopener noreferrer">
+                  Get it on Google Play
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
               </div>
             </div>
           </div>
@@ -878,6 +903,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     </div>
                     <div class="products-actions">
                       <a class="benefits-modern-btn-secondary" href="https://apps.apple.com/us/app/revo-ai-receptionist/id6768915591" target="_blank" rel="noopener noreferrer">Download for iPhone</a>
+                      <a class="benefits-modern-btn-secondary" href="https://play.google.com/store/apps/details?id=com.yahlli.revoAi" target="_blank" rel="noopener noreferrer">Get it on Google Play</a>
                     </div>
                     <div class="products-item-media">
                       <img src="images/services/always_on_availability.webp" alt="Always-on availability" width="600" height="600" loading="lazy" />
@@ -894,6 +920,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     </div>
                     <div class="products-actions">
                       <a class="benefits-modern-btn-secondary" href="https://apps.apple.com/us/app/revo-ai-receptionist/id6768915591" target="_blank" rel="noopener noreferrer">Download for iPhone</a>
+                      <a class="benefits-modern-btn-secondary" href="https://play.google.com/store/apps/details?id=com.yahlli.revoAi" target="_blank" rel="noopener noreferrer">Get it on Google Play</a>
                     </div>
                     <div class="products-item-media">
                       <img src="images/services/smart_call_management.webp" alt="Smart Call Management" width="600" height="600" loading="lazy" />
@@ -910,6 +937,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     </div>
                     <div class="products-actions">
                       <a class="benefits-modern-btn-secondary" href="https://apps.apple.com/us/app/revo-ai-receptionist/id6768915591" target="_blank" rel="noopener noreferrer">Download for iPhone</a>
+                      <a class="benefits-modern-btn-secondary" href="https://play.google.com/store/apps/details?id=com.yahlli.revoAi" target="_blank" rel="noopener noreferrer">Get it on Google Play</a>
                     </div>
                     <div class="products-item-media">
                       <img src="images/services/assign_jobs_to_the_specialist.webp" alt="Assign Jobs to the Specialist" width="600" height="600" loading="lazy" />
@@ -921,6 +949,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                   <button class="benefits-modern-btn-primary" type="button">Get Started</button>
                   <a class="benefits-modern-btn-secondary benefits-modern-btn-link" href="https://apps.apple.com/us/app/revo-ai-receptionist/id6768915591" target="_blank" rel="noopener noreferrer">
                   Download for iPhone
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                      <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </a>
+                  <a class="benefits-modern-btn-secondary benefits-modern-btn-link" href="https://play.google.com/store/apps/details?id=com.yahlli.revoAi" target="_blank" rel="noopener noreferrer">
+                  Get it on Google Play
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                       <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
                     </svg>
@@ -955,6 +989,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                   <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
               </a>
+              <a class="benefits-modern-btn-secondary benefits-modern-btn-link" href="https://play.google.com/store/apps/details?id=com.yahlli.revoAi" target="_blank" rel="noopener noreferrer">
+                  Get it on Google Play
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
             </div>
           </div>
           <div class="products_wr products_wr--tabs">
@@ -971,6 +1011,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     </div>
                     <div class="products-actions">
                       <a class="benefits-modern-btn-secondary" href="https://apps.apple.com/us/app/revo-ai-receptionist/id6768915591" target="_blank" rel="noopener noreferrer">Download for iPhone</a>
+                      <a class="benefits-modern-btn-secondary" href="https://play.google.com/store/apps/details?id=com.yahlli.revoAi" target="_blank" rel="noopener noreferrer">Get it on Google Play</a>
                     </div>
                     <div class="products-item-media">
                       <img src="images/services/detailed_call_reports.webp" alt="Detailed Call Reports" width="600" height="600" loading="lazy" />
@@ -986,6 +1027,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     </div>
                     <div class="products-actions">
                       <a class="benefits-modern-btn-secondary" href="https://apps.apple.com/us/app/revo-ai-receptionist/id6768915591" target="_blank" rel="noopener noreferrer">Download for iPhone</a>
+                      <a class="benefits-modern-btn-secondary" href="https://play.google.com/store/apps/details?id=com.yahlli.revoAi" target="_blank" rel="noopener noreferrer">Get it on Google Play</a>
                     </div>
                     <div class="products-item-media">
                       <img src="images/services/smart_response_timing.webp" alt="Smart Response Timing" width="600" height="600" loading="lazy" />
@@ -1001,6 +1043,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     </div>
                     <div class="products-actions">
                       <a class="benefits-modern-btn-secondary" href="https://apps.apple.com/us/app/revo-ai-receptionist/id6768915591" target="_blank" rel="noopener noreferrer">Download for iPhone</a>
+                      <a class="benefits-modern-btn-secondary" href="https://play.google.com/store/apps/details?id=com.yahlli.revoAi" target="_blank" rel="noopener noreferrer">Get it on Google Play</a>
                     </div>
                     <div class="products-item-media">
                       <img src="images/services/blocked_numbers.webp" alt="Blocked numbers" width="600" height="600" loading="lazy" />
@@ -1011,6 +1054,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                   <button class="benefits-modern-btn-primary" type="button">Get Started</button>
                   <a class="benefits-modern-btn-secondary benefits-modern-btn-link" href="https://apps.apple.com/us/app/revo-ai-receptionist/id6768915591" target="_blank" rel="noopener noreferrer">
                   Download for iPhone
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                      <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </a>
+                  <a class="benefits-modern-btn-secondary benefits-modern-btn-link" href="https://play.google.com/store/apps/details?id=com.yahlli.revoAi" target="_blank" rel="noopener noreferrer">
+                  Get it on Google Play
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                       <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
                     </svg>
@@ -1049,7 +1098,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </div>
             <ul class="ser-reliability-list">
               <li>End-to-end encryption protects every interaction</li>
-              <li>99.99% uptime guarantee ensures continuous service</li>
+              <li>Answers your calls 24/7</li>
               <li>Compliant with global data protection regulations</li>
             </ul>
             <div class="ser-ai-actions">
@@ -1081,9 +1130,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             
             <!-- Content -->
             <div class="get-started-form-content">
-              <div class="get-started-form-tagline">
-                <p>Join 12,000+ Business Pros</p>
-              </div>
               <div class="get-started-form-heading">
                 <h2>Get ready to <span class="get-started-form-highlight">skyrocket</span> your business</h2>
               </div>
@@ -1265,32 +1311,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div id="transform-cta-template-container"></div>
 
     <!-- Testimonial/Impact Section -->
-    <section class="ser-testimonial">
-      <div class="ser-testimonial-background" style="background-image: url('images/backgrounds/testimonial_white_background.png');"></div>
-      <div class="ser-section-container">
-        <div class="ser-testimonial-content">
-          <div class="ser-testimonial-left">
-            <div class="ser-testimonial-image-wrapper">
-              <img src="images/avatars/Laura Bennett.webp" alt="Laura Bennett" class="ser-testimonial-image">
-            </div>
-          </div>
-          <div class="ser-testimonial-right">
-            <div class="ser-testimonial-stars">
-              <img src="images/icons/Stars.svg" alt="5 stars rating" class="ser-testimonial-stars-icon">
-            </div>
-            <div class="ser-testimonial-author">
-              <p class="ser-testimonial-name">Laura Bennett</p>
-              <p class="ser-testimonial-company">
-                <span class="testimonial-role">Operations Manager</span>
-              </p>
-            </div>
-            <p class="ser-testimonial-text">
-              "Before Revo, we were missing calls every evening and weekend. Now, every inquiry is answered instantly — even when our office is closed. It's like having a full team working 24/7 without the overhead"
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
+    
 
     <!-- FAQs Section -->
     <section class="ser-faqs animate-in" id="faq">
@@ -1506,6 +1527,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p>© 2026 Revo. All communication rights reserved</p>
         <div class="footer-legal">
           <a href="privacy-policy">Privacy policy</a>
+          <a href="privacy-choices">Your Privacy Choices</a>
           <a href="terms-of-service">Terms of service</a>
           <a href="#cookies">Cookie settings</a>
         </div>

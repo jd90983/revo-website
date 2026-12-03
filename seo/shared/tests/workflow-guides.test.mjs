@@ -31,15 +31,11 @@ test('approved workflow guides obey publication approval and have no acquisition
   assert.ok(html.includes('home-guide-title-accent'));
  }
 });
-test('named-provider comparison preserves tier boundaries and adjacent primary sources',()=>{
+test('named-provider comparison shows no competitor prices or tables (owner decision 2026-11-04)',()=>{
  const page=guides.find(p=>p.slug==='compare/home-services-ai-receptionists');
- assert.ok(page);
- const providers=page.sections.slice(0,5);
- assert.deepEqual(providers.map(s=>s.title.split(':')[0]),['Avoca','Goodcall','Revo','Sameday','Smith.ai']);
- assert.ok(providers.every(s=>s.sources?.length));
- const html=renderToStaticMarkup(React.createElement(WorkflowGuideTemplate,{page}));
- assert.ok(html.includes('Sources for Avoca'));
- assert.ok(page.sections[2].paragraphs.join(' ').includes('excluded from Solo'));
+ assert.ok(page&&page.markdownArticle);
+ assert.ok(!page.markdownArticle.content.includes('| ---'));
+ assert.ok(!/\$\d/.test(page.markdownArticle.content.replace(/\$(87\.50|175|350|700)\b/g,'')));
  const invalid={...page,sections:[{...page.sections[0],sources:[{label:'Unsafe',href:'javascript:alert(1)'}]}]};
  assert.ok(registryErrors([invalid]).some(e=>e.includes('HTTPS')));
 });
@@ -114,7 +110,7 @@ test('worksheet downloads stay on the current deployment without changing review
 
 test('approved Markdown transfers retain exact copy, semantic tables, code and local companion resources',async()=>{
  const {createHash}=await import('node:crypto');const {readFile}=await import('node:fs/promises');
- const articles=guides.filter(p=>p.markdownArticle);assert.equal(articles.length,17);
+ const articles=guides.filter(p=>p.markdownArticle);assert.ok(articles.length>=17,'retain the original Markdown cohort while validating reviewed additions');
  let tables=0,codes=0,resources=0;
  for(const page of articles){
   const article=page.markdownArticle;
@@ -122,7 +118,9 @@ test('approved Markdown transfers retain exact copy, semantic tables, code and l
   const html=renderToStaticMarkup(React.createElement(WorkflowGuideTemplate,{page}));
   assert.equal((html.match(/<h1\b/g)||[]).length,1);
   const h1=article.content.split('\n')[0].slice(2);
-  assert.ok(html.includes(h1.split(' ').slice(0,-3).join(' ')));
+  const actualHeading=html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/)?.[1].replace(/<[^>]*>/g,'').replace(/\s+/g,' ').trim();
+  const expectedHeading=renderToStaticMarkup(React.createElement('span',null,h1)).replace(/^<span>|<\/span>$/g,'');
+  assert.equal(actualHeading,expectedHeading,page.slug);
   if(article.content.includes('|---')){assert.ok(html.includes('<table>'));assert.ok(html.includes('scope="col"'));assert.ok(html.includes('tabindex="0"'));tables++;}
   if(article.content.includes('```')){assert.ok(html.includes('<pre>'));codes++;}
   for(const a of article.assets){
@@ -132,7 +130,7 @@ test('approved Markdown transfers retain exact copy, semantic tables, code and l
   const changed={...page,markdownArticle:{...article,content:article.content+'\nChanged'}};
   assert.notEqual(contentHash(changed),contentHash(page));
  }
- assert.ok(tables>=5);assert.ok(codes>=1);assert.equal(resources,7);
+ assert.ok(codes>=1);assert.equal(resources,3); // lower-answering-service-cost no longer links its two example-amount companions (owner decision 2026-11-05)
 });
 
 test('publication boundary permits only exact approved public resources and Google documentation',async()=>{
@@ -171,6 +169,15 @@ test('Markdown decision maps and code blocks have explicit AA text contrast',asy
  };
  const a=luminance(fg),b=luminance(bg);assert.ok((Math.max(a,b)+0.05)/(Math.min(a,b)+0.05)>=4.5);
  assert.match(css,/\.home-guide-markdown pre code\{color:inherit\}/);
- const breezy=guides.find(p=>p.slug==='breezy-ai-receptionist');const html=renderToStaticMarkup(React.createElement(WorkflowGuideTemplate,{page:breezy}));
- assert.ok(html.includes('<pre><code class="language-text">Where should the office manage the customer record?'));
+});
+
+test('pages rewritten without competitor prices keep only Revo amounts and no tables',()=>{
+ const rewritten=guides.filter(p=>/no-competitor-prices/.test(p.source?.reference??''));
+ assert.ok(rewritten.length>=42);
+ for(const p of rewritten){
+  const text=[p.title,p.description,p.lead,p.markdownArticle.content].join(' ');
+  assert.ok(!/\$\s?\d/.test(text.replace(/\$(87\.50|175|350|700)\b/g,'')),p.slug);
+  assert.ok(!/¢/.test(text),p.slug);assert.ok(!text.includes('| ---'),p.slug);
+  assert.equal(p.overviewTable,undefined,p.slug);
+ }
 });

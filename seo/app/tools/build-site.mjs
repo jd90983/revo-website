@@ -1,3 +1,4 @@
+import {assertReleaseReview} from '../../shared/lib/release-review.mjs';
 import {readFile,writeFile,readdir,mkdir,rm,cp,stat,lstat,symlink} from 'node:fs/promises';
 import {resolve,dirname,join,extname,relative} from 'node:path';import {fileURLToPath,pathToFileURL} from 'node:url';import {spawn} from 'node:child_process';import {createHash} from 'node:crypto';
 const app=resolve(dirname(fileURLToPath(import.meta.url)),'..');const config=JSON.parse(await readFile(join(app,'site.config.json'),'utf8'));
@@ -8,6 +9,7 @@ const {readRegistry,landingPath,approvedPages}=await import(pathToFileURL(join(s
 const {publicRoutes,homeNavigation,seoRewrites,currentSeoRewrites,INDEX_PATH}=await import(pathToFileURL(join(app,'tools/routes.mjs')));
 // The registry is validated in full (fields, uniqueness, review hash, assets) before anything is built.
 const registry=readRegistry(pathToFileURL(shared+'/'),{websiteRoot:website});const pages=approvedPages(registry);if(!pages.length)throw Error('No approved pages');
+assertReleaseReview(registry, process.env.VERCEL_ENV);
 // Vercel reads routes from the committed vercel.json, so a stale file must stop the build rather than publish unrouted pages.
 const vercelConfig=JSON.parse(await readFile(join(website,'vercel.json'),'utf8'));if(JSON.stringify(currentSeoRewrites(vercelConfig))!==JSON.stringify(seoRewrites(registry,config)))throw Error('vercel.json routes are out of date with the approved registry: run `npm run seo:routes` and commit');
 const routes=publicRoutes(registry,config);
@@ -40,7 +42,11 @@ const sitemapPath=join(stage,'sitemap.xml');let sitemap=await readFile(sitemapPa
 const contentDates=new Map(pages.filter(page=>page.editorialDate).map(page=>[landingPath(page),page.editorialDate]));
 for(const route of routes){const url=origin+route;const date=contentDates.get(route);if(!sitemap.includes('<loc>'+url+'</loc>'))sitemap=sitemap.replace('</urlset>',`  <url><loc>${url}</loc>${date?'<lastmod>'+date+'</lastmod>':''}</url>\n</urlset>`);}
 await writeFile(sitemapPath,sitemap);
+// AGENT-12: the same URLs split by page type (sitemap.xml stays the complete list), so Search Console reports indexing per type.
+{const {sitemapsByType}=await import(pathToFileURL(join(shared,'lib/sitemap-types.mjs')));for(const [file,body] of sitemapsByType(sitemap,origin))await writeFile(join(stage,file),body);}
 const indexPath=join(stage,'index.html');let index=await readFile(indexPath,'utf8');if(index.includes('data-revo-call-planning'))throw Error('Unexpected preexisting generated nav');const pos=index.lastIndexOf('</footer>');if(pos<0)throw Error('Homepage footer missing');const escape=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');const nav='<nav data-revo-call-planning aria-label="Call planning" style="padding:24px 0;display:flex;gap:20px;flex-wrap:wrap">'+homeNavigation(registry,config).map(link=>`<a href="${link.href}">${escape(link.label)}</a>`).join('')+'</nav>';await writeFile(indexPath,index.slice(0,pos)+nav+index.slice(pos));
+// Vercel Web Analytics (enabled Dec 1, 2026): add the insights script to every public HTML page.
+{const tag='<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script><script defer src="/_vercel/insights/script.js"></script>';for(const f of (await walk(stage)).filter(f=>f.endsWith('.html'))){const body=await readFile(f,'utf8');if(body.includes('/_vercel/insights/script.js'))continue;const at=body.indexOf('</head>');if(at<0)continue;await writeFile(f,body.slice(0,at)+tag+body.slice(at));}}
 const all=await walk(stage);
 const {verifyPublicAssetBoundary}=await import(pathToFileURL(join(shared,'lib/publication-boundary.mjs')));
 const publicCompanions=JSON.parse(await readFile(join(shared,'data/public-companion-assets.json'),'utf8'));

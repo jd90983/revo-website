@@ -25,14 +25,9 @@
     "template": null
   },
   {
-    "slug": "bilingual-answering",
-    "label": "English and Spanish",
-    "template": null
-  },
-  {
     "slug": "answering-service-cost",
     "label": "Budget and coverage",
-    "template": null
+    "template": "workflow"
   },
   {
     "slug": "appointment-booking",
@@ -41,7 +36,7 @@
   },
   {
     "slug": "overflow-answering",
-    "label": "Office-hours backup",
+    "label": "Never Miss a Call",
     "template": null
   },
   {
@@ -266,12 +261,12 @@
   },
   {
     "slug": "hvac-after-hours-answering",
-    "label": "HVAC after hours",
+    "label": "HVAC calls after hours",
     "template": "workflow"
   },
   {
     "slug": "plumbing-24-7-answering",
-    "label": "Plumbing 24/7",
+    "label": "Plumbing calls, day and night",
     "template": "workflow"
   },
   {
@@ -281,12 +276,12 @@
   },
   {
     "slug": "restoration-after-hours-answering",
-    "label": "Restoration after hours",
+    "label": "Damage calls after hours",
     "template": "workflow"
   },
   {
     "slug": "roofing-24-7-answering",
-    "label": "Roofing 24/7",
+    "label": "Roofing calls, day and night",
     "template": "workflow"
   },
   {
@@ -346,12 +341,12 @@
   },
   {
     "slug": "remodeling-answering",
-    "label": "Remodeling calls",
+    "label": "For Remodeling Businesses",
     "template": "workflow"
   },
   {
     "slug": "landscaping-overflow-answering",
-    "label": "Landscaping overflow",
+    "label": "Landscaping overflow calls",
     "template": "workflow"
   },
   {
@@ -361,7 +356,7 @@
   },
   {
     "slug": "locksmith-overflow-answering",
-    "label": "Locksmith overflow",
+    "label": "Locksmith overflow calls",
     "template": "workflow"
   },
   {
@@ -870,6 +865,11 @@
     "template": "workflow"
   },
   {
+    "slug": "always-answer-service",
+    "label": "Reception buying decisions",
+    "template": "workflow"
+  },
+  {
     "slug": "call-experts-answering-service",
     "label": "Provider buying guide",
     "template": "workflow"
@@ -1322,6 +1322,731 @@
   {
     "slug": "landscape-crm-software",
     "label": "Service-business operating guide",
+    "template": "workflow"
+  },
+  {
+    "slug": "abby-connect-pricing",
+    "label": "Home-service answering decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "answerfirst-pricing",
+    "label": "Home-service answering decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "gabbyville-pricing",
+    "label": "Home-service answering decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "nexa-answering-service",
+    "label": "Home-service answering decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "phonely-pricing",
+    "label": "Home-service answering decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "broccoli-ai-pricing",
+    "label": "Home-service answering decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "posh-virtual-receptionist-reviews",
+    "label": "Home-service answering decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "dialzara-pricing",
+    "label": "Home-service answering decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "bookipi-ai-receptionist",
+    "label": "Home-service answering decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "zyratalk-pricing",
+    "label": "Home-service answering decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "unlimited-answering-service",
+    "label": "Home-service answering decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "interior-design-receptionist",
+    "label": "Home-service answering decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "residential-architect-receptionist",
+    "label": "Home-service answering decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "flooring-answering-service",
+    "label": "Home-service answering decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "ai-receptionist-return-on-investment",
+    "label": "Home-service answering decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "m1-ai-receptionist",
+    "label": "Home-service answering decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "propane-answering-service",
+    "label": "Home-service answering decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "compare/virtual-receptionist-vs-virtual-assistant",
+    "label": "Home-service answering decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "compare/ai-only-vs-hybrid-answering-service",
+    "label": "Home-service answering decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "horizon-answering-service",
+    "label": "Home-service answering decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "conversational-receptionists",
+    "label": "Home-service answering decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "franchise-answering-service-approval",
+    "label": "Home-service answering decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "continental-message-solutions",
+    "label": "Home-service answering decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "zanus-ai-receptionist",
+    "label": "Home-service answering decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "answering-specialists-inc",
+    "label": "Home-service answering decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "ai-receptionist-under-100",
+    "label": "Reception buying decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "compare/in-house-receptionist-vs-answering-service",
+    "label": "Reception buying decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "answering-service-onboarding",
+    "label": "Reception buying decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "compare/customizable-ai-receptionists",
+    "label": "Reception buying decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "compare/per-call-vs-per-minute-answering-service",
+    "label": "Reception buying decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "no-contract-answering-service",
+    "label": "Reception buying decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "compare/residential-property-management-answering-services",
+    "label": "Reception buying decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "callrail-voice-assist",
+    "label": "Reception buying decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "xbert-ai-receptionist",
+    "label": "Reception buying decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "3cx-ai-receptionist",
+    "label": "Reception buying decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "dialpad-ai-receptionist",
+    "label": "Reception buying decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "nextphone-ai-receptionist",
+    "label": "Reception buying decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "servicem8-phone-agent",
+    "label": "Reception buying decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "aircall-ai-voice-agent",
+    "label": "Reception buying decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "justcall-ai-receptionist",
+    "label": "Reception buying decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "telassist-answering-service",
+    "label": "Reception buying decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "compare/appliance-repair-answering-services",
+    "label": "Reception buying decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "compare/garage-door-answering-services",
+    "label": "Reception buying decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "jills-office-answering-service",
+    "label": "Reception buying decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "compare/ai-receptionist-voice-experience",
+    "label": "Reception buying decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "compare/home-inspector-answering-services",
+    "label": "Reception buying decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "compare/moving-company-answering-services",
+    "label": "Reception buying decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "allo-ai-receptionist",
+    "label": "Reception buying decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "answering-service-money-back-guarantee",
+    "label": "Reception buying decisions",
+    "template": "workflow"
+  },
+  {
+    "slug": "answerhero-answering-service",
+    "label": "Home-service buying guide",
+    "template": "workflow"
+  },
+  {
+    "slug": "go-answer-answering-service",
+    "label": "Home-service buying guide",
+    "template": "workflow"
+  },
+  {
+    "slug": "centratel-answering-service",
+    "label": "Home-service buying guide",
+    "template": "workflow"
+  },
+  {
+    "slug": "ding-a-ling-answering-service",
+    "label": "Home-service buying guide",
+    "template": "workflow"
+  },
+  {
+    "slug": "ai-receptionist-setup-cost",
+    "label": "Home-service buying guide",
+    "template": "workflow"
+  },
+  {
+    "slug": "compare/ai-receptionist-call-summaries",
+    "label": "Home-service buying guide",
+    "template": "workflow"
+  },
+  {
+    "slug": "business-number-and-answering-service",
+    "label": "Home-service buying guide",
+    "template": "workflow"
+  },
+  {
+    "slug": "southern-answering-service",
+    "label": "Home-service buying guide",
+    "template": "workflow"
+  },
+  {
+    "slug": "answerusa-answering-service",
+    "label": "Home-service buying guide",
+    "template": "workflow"
+  },
+  {
+    "slug": "answerphone-of-america",
+    "label": "Home-service buying guide",
+    "template": "workflow"
+  },
+  {
+    "slug": "answer-midwest",
+    "label": "Home-service buying guide",
+    "template": "workflow"
+  },
+  {
+    "slug": "answerquick-answering-service",
+    "label": "Home-service buying guide",
+    "template": "workflow"
+  },
+  {
+    "slug": "allendale-answering-service",
+    "label": "Home-service buying guide",
+    "template": "workflow"
+  },
+  {
+    "slug": "cbsi-answering-service",
+    "label": "Home-service buying guide",
+    "template": "workflow"
+  },
+  {
+    "slug": "community-answering-service",
+    "label": "Home-service buying guide",
+    "template": "workflow"
+  },
+  {
+    "slug": "kelleys-answering-service",
+    "label": "Home-service buying guide",
+    "template": "workflow"
+  },
+  {
+    "slug": "suite-1000-answering-service",
+    "label": "Home-service buying guide",
+    "template": "workflow"
+  },
+  {
+    "slug": "ability-answering-service",
+    "label": "Home-service buying guide",
+    "template": "workflow"
+  },
+  {
+    "slug": "answer-kc",
+    "label": "Home-service buying guide",
+    "template": "workflow"
+  },
+  {
+    "slug": "southwest-answering-service",
+    "label": "Home-service buying guide",
+    "template": "workflow"
+  },
+  {
+    "slug": "keystone-answering-service",
+    "label": "Home-service buying guide",
+    "template": "workflow"
+  },
+  {
+    "slug": "tcb-answering-service",
+    "label": "Home-service buying guide",
+    "template": "workflow"
+  },
+  {
+    "slug": "compare/barbaras-answering-service",
+    "label": "Home-service buying guide",
+    "template": "workflow"
+  },
+  {
+    "slug": "answerfone-answering-service",
+    "label": "Home-service buying guide",
+    "template": "workflow"
+  },
+  {
+    "slug": "aspire-answering-service",
+    "label": "Home-service buying guide",
+    "template": "workflow"
+  },
+  {
+    "slug": "answer-mti",
+    "label": "AnswerMTI",
+    "template": "workflow"
+  },
+  {
+    "slug": "lucy-ai-receptionist",
+    "label": "Lucy AI",
+    "template": "workflow"
+  },
+  {
+    "slug": "marlie-ai",
+    "label": "Marlie AI",
+    "template": "workflow"
+  },
+  {
+    "slug": "alivo-ai-receptionist",
+    "label": "Alivo reception review",
+    "template": "workflow"
+  },
+  {
+    "slug": "podium-ai-home-services",
+    "label": "Podium reception review",
+    "template": "workflow"
+  },
+  {
+    "slug": "agentzap-ai-receptionist",
+    "label": "AgentZap reception review",
+    "template": "workflow"
+  },
+  {
+    "slug": "cloudtalk-ai-voice-agents",
+    "label": "CloudTalk reception review",
+    "template": "workflow"
+  },
+  {
+    "slug": "emitrr-ai-agent-home-services",
+    "label": "Emitrr reception review",
+    "template": "workflow"
+  },
+  {
+    "slug": "autocalls-ai-receptionist",
+    "label": "Autocalls reception review",
+    "template": "workflow"
+  },
+  {
+    "slug": "plumbline-answering-service-cost",
+    "label": "PlumbLine reception review",
+    "template": "workflow"
+  },
+  {
+    "slug": "compare/landscaping-answering-services",
+    "label": "Landscaping reception",
+    "template": "workflow"
+  },
+  {
+    "slug": "retell-ai-pricing",
+    "label": "Voice platform or reception service",
+    "template": "workflow"
+  },
+  {
+    "slug": "synthflow-pricing",
+    "label": "Enterprise scope and reception fit",
+    "template": "workflow"
+  },
+  {
+    "slug": "trillet-ai-receptionist",
+    "label": "Choose the correct product path",
+    "template": "workflow"
+  },
+  {
+    "slug": "newo-ai-receptionist",
+    "label": "Published terms, no performance rating",
+    "template": "workflow"
+  },
+  {
+    "slug": "evoice-alternatives",
+    "label": "Phone service and reception",
+    "template": "workflow"
+  },
+  {
+    "slug": "bland-ai-pricing",
+    "label": "Platform or agent phone plan",
+    "template": "workflow"
+  },
+  {
+    "slug": "lindy-ai-receptionist",
+    "label": "Reception and shared credits",
+    "template": "workflow"
+  },
+  {
+    "slug": "brightcall-ai-pricing",
+    "label": "Product and quote scope",
+    "template": "workflow"
+  },
+  {
+    "slug": "ringg-ai-pricing",
+    "label": "US voice and optional charges",
+    "template": "workflow"
+  },
+  {
+    "slug": "virtual-receptionist-pricing",
+    "label": "Pricing models explained",
+    "template": "workflow"
+  },
+  {
+    "slug": "grasshopper-pricing",
+    "label": "Phone line or reception",
+    "template": "workflow"
+  },
+  {
+    "slug": "automated-phone-answering-system",
+    "label": "Menu or conversation",
+    "template": "workflow"
+  },
+  {
+    "slug": "hatch-ai-pricing",
+    "label": "Quoted platform or published plan",
+    "template": "workflow"
+  },
+  {
+    "slug": "leadtruffle-ai-receptionist",
+    "label": "Lead response for contractors",
+    "template": "workflow"
+  },
+  {
+    "slug": "mightycall-pricing",
+    "label": "Phone seats or reception",
+    "template": "workflow"
+  },
+  {
+    "slug": "talkroute-pricing",
+    "label": "Phone plan plus AI add-on",
+    "template": "workflow"
+  },
+  {
+    "slug": "echowin-ai-receptionist",
+    "label": "Usage or flat plan",
+    "template": "workflow"
+  },
+  {
+    "slug": "vapi-pricing",
+    "label": "Build or buy reception",
+    "template": "workflow"
+  },
+  {
+    "slug": "nextiva-pricing",
+    "label": "Phone system or reception",
+    "template": "workflow"
+  },
+  {
+    "slug": "emergency-call-answering-service",
+    "label": "Triage urgent calls",
+    "template": "workflow"
+  },
+  {
+    "slug": "weekend-answering-service",
+    "label": "Saturdays, Sundays and holidays",
+    "template": "workflow"
+  },
+  {
+    "slug": "ai-receptionist-software",
+    "label": "Buying guide for owners",
+    "template": "workflow"
+  },
+  {
+    "slug": "ai-for-hvac-business",
+    "label": "HVAC phones and booking",
+    "template": "workflow"
+  },
+  {
+    "slug": "ai-for-plumbing-business",
+    "label": "Plumbing calls and booking",
+    "template": "workflow"
+  },
+  {
+    "slug": "answering-service-for-towing-company",
+    "label": "Urgent roadside calls",
+    "template": "workflow"
+  },
+  {
+    "slug": "answering-service-for-contractors",
+    "label": "Job calls during the workday",
+    "template": "workflow"
+  },
+  {
+    "slug": "electrician-answering-service",
+    "label": "Calls while you are on a job",
+    "template": "workflow"
+  },
+  {
+    "slug": "hvac-call-center-alternative",
+    "label": "Outsourced team or AI answering",
+    "template": "workflow"
+  },
+  {
+    "slug": "plumbing-call-center-alternative",
+    "label": "Call team or AI receptionist",
+    "template": "workflow"
+  },
+  {
+    "slug": "painter-answering-service",
+    "label": "Estimate calls while you paint",
+    "template": "workflow"
+  },
+  {
+    "slug": "handyman-answering-service",
+    "label": "Small jobs, booked right",
+    "template": "workflow"
+  },
+  {
+    "slug": "carpet-cleaning-answering-service",
+    "label": "Bookings by room and stain",
+    "template": "workflow"
+  },
+  {
+    "slug": "lawn-care-answering-service",
+    "label": "Recurring mowing calls",
+    "template": "workflow"
+  },
+  {
+    "slug": "ai-phone-answering-service",
+    "label": "Missed calls after hours",
+    "template": "workflow"
+  },
+  {
+    "slug": "24-hour-answering-service",
+    "label": "Late-night emergencies",
+    "template": "workflow"
+  },
+  {
+    "slug": "construction-receptionist",
+    "label": "Missed calls from project sites",
+    "template": "workflow"
+  },
+  {
+    "slug": "pest-control-answering-service",
+    "label": "Missed calls from urgent customers",
+    "template": "workflow"
+  },
+  {
+    "slug": "24-7-answering-service",
+    "label": "Missed calls after business hours",
+    "template": "workflow"
+  },
+  {
+    "slug": "answering-service-for-construction",
+    "label": "Busy on the job site",
+    "template": "workflow"
+  },
+  {
+    "slug": "ai-receptionist-for-small-businesses",
+    "label": "For Small Business Owners",
+    "template": "workflow"
+  },
+  {
+    "slug": "live-answering-service-for-small-business",
+    "label": "Busy lines during the day",
+    "template": "workflow"
+  },
+  {
+    "slug": "24-7-live-answering-service",
+    "label": "Urgent customer requests",
+    "template": "workflow"
+  },
+  {
+    "slug": "after-hours-answering-service-for-small-business",
+    "label": "Missed calls after closing",
+    "template": "workflow"
+  },
+  {
+    "slug": "roofing-call-center-alternative",
+    "label": "Missed calls from new leads",
+    "template": "workflow"
+  },
+  {
+    "slug": "roofer-answering-service",
+    "label": "Missed calls from new customers",
+    "template": "workflow"
+  },
+  {
+    "slug": "contractor-call-center-alternative",
+    "label": "Busy lines during peak season",
+    "template": "workflow"
+  },
+  {
+    "slug": "home-service-call-center-alternative",
+    "label": "Busy phones during peak hours",
+    "template": "workflow"
+  },
+  {
+    "slug": "dispatch-answering-service",
+    "label": "When every call matters",
+    "template": "workflow"
+  },
+  {
+    "slug": "home-inspection-call-center-alternative",
+    "label": "Clients want quick answers",
+    "template": "workflow"
+  },
+  {
+    "slug": "home-services-virtual-receptionist",
+    "label": "After-hours service requests",
+    "template": "workflow"
+  },
+  {
+    "slug": "ai-receptionist-for-small-business-uk",
+    "label": "Busy lines during peak times",
+    "template": "workflow"
+  },
+  {
+    "slug": "ai-voice-agent-platforms",
+    "label": "For Home Service Owners",
+    "template": "workflow"
+  },
+  {
+    "slug": "conversational-ai-voice-agent",
+    "label": "Customers needing quick booking",
+    "template": "workflow"
+  },
+  {
+    "slug": "ai-phone-assistant",
+    "label": "Smarter Call Handling",
+    "template": "workflow"
+  },
+  {
+    "slug": "ai-appointment-setter",
+    "label": "Busy phone lines during the day",
+    "template": "workflow"
+  },
+  {
+    "slug": "call-handling-service",
+    "label": "Busy phone lines during peak hours",
+    "template": "workflow"
+  },
+  {
+    "slug": "ai-voice-agent-for-small-business",
+    "label": "Busy phone lines",
+    "template": "workflow"
+  },
+  {
+    "slug": "what-is-an-ai-voice-agent",
+    "label": "No time to answer every call",
+    "template": "workflow"
+  },
+  {
+    "slug": "ai-voice-agent-software",
+    "label": "No time for constant answering",
+    "template": "workflow"
+  },
+  {
+    "slug": "ai-voice-agent-for-customer-support",
+    "label": "Customers needing quick answers",
     "template": "workflow"
   }
 ]

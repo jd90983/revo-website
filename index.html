@@ -4,6 +4,24 @@
   <meta name="msvalidate.01" content="F00D0FFC934C99B19F845BC501247377" />
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Privacy opt-out / GPC: must stay the first script in <head> -->
+<script>
+(function () {
+  var optout = false;
+  try { optout = navigator.globalPrivacyControl === true; } catch (e) {}
+  try { if (localStorage.getItem('revo_ad_optout') === '1') optout = true; } catch (e) {}
+  if (!optout && /(?:^|;\s*)revo_ad_optout=1/.test(document.cookie)) optout = true;
+  window.revoAdOptOut = optout;
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  if (optout) {
+    gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+  }
+  dataLayer.push({ revo_ad_optout: optout ? 'yes' : 'no' });
+})();
+// Opted out: a no-op fbq keeps page code working and stops any later Meta snippet from loading.
+if (window.revoAdOptOut && !window.fbq) { window.fbq = window._fbq = function () {}; }
+</script>
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -57,6 +75,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <!-- Meta Pixel Code -->
 <script>
+if (!window.revoAdOptOut) {
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
 n.callMethod.apply(n,arguments):n.queue.push(arguments)};
@@ -71,10 +90,8 @@ document.addEventListener('click', function (e) {
   var a = e.target.closest && e.target.closest('a[href*="apps.apple.com"]');
   if (a && window.fbq) fbq('trackCustom', 'AppStoreClick');
 }, true);
+}
 </script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=2435811520564771&ev=PageView&noscript=1"
-/></noscript>
 <!-- End Meta Pixel Code -->
 
 <!-- TikTok Pixel (definition only; fires after ad consent via installRevoTikTokPixel) -->
@@ -83,7 +100,7 @@ src="https://www.facebook.com/tr?id=2435811520564771&ev=PageView&noscript=1"
   var installed = false;
 
   window.installRevoTikTokPixel = function () {
-    if (installed) return;
+    if (installed || window.revoAdOptOut) return;
     installed = true;
 
     window.TiktokAnalyticsObject = 'ttq';
@@ -157,7 +174,15 @@ src="https://www.facebook.com/tr?id=2435811520564771&ev=PageView&noscript=1"
       "@type": "Organization",
       "@id": "https://www.revoapp.ai/#organization",
       "name": "Revo",
-      "url": "https://www.revoapp.ai/"
+      "url": "https://www.revoapp.ai/",
+      "logo": "https://www.revoapp.ai/images/logo.png",
+      "sameAs": [
+        "https://apps.apple.com/us/app/revo-ai-receptionist/id6768915591",
+        "https://www.instagram.com/revoapp.ai/",
+        "https://www.facebook.com/people/Revo-AI/61577485884527/",
+        "https://x.com/Revo_app_ai",
+        "https://www.youtube.com/@Revo_app_ai"
+      ]
     },
     {
       "@type": "WebSite",
@@ -528,6 +553,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="mobile-menu-footer">
       <div class="mobile-menu-actions">
         <a class="btn-login" href="https://apps.apple.com/us/app/revo-ai-receptionist/id6768915591" target="_blank" rel="noopener noreferrer">Download for iPhone</a>
+        <a class="btn-login" href="https://play.google.com/store/apps/details?id=com.yahlli.revoAi" target="_blank" rel="noopener noreferrer">Get it on Google Play</a>
         <button class="btn-register" type="button">Get Started</button>
       </div>
     </div>
@@ -560,13 +586,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                class="btn-secondary-large"
                target="_blank" rel="noopener noreferrer"
               >Download for iPhone</a>
+            <a href="https://play.google.com/store/apps/details?id=com.yahlli.revoAi"
+               class="btn-secondary-large"
+               target="_blank" rel="noopener noreferrer"
+              >Get it on Google Play</a>
           </div>
-        </div>
-        <div class="hero-trust">
-          <div class="avatar-group">
-            <img src="images/avatars/Avatars.webp" alt="User avatars" class="avatars-combined" width="200" height="48">
-          </div>
-          <p class="trust-text">Trusted by 12,000+ home service businesses</p>
         </div>
       </div>
     </section>
@@ -1271,6 +1295,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="rv-demo__after">
             <div class="rv-demo__cta">
               <a class="rv-btn rv-btn--primary" href="https://apps.apple.com/us/app/revo-ai-receptionist/id6768915591" target="_blank" rel="noopener noreferrer">Download Revo for iPhone</a>
+              <a class="rv-btn rv-btn--primary" href="https://play.google.com/store/apps/details?id=com.yahlli.revoAi" target="_blank" rel="noopener noreferrer">Get Revo on Google Play</a>
               <a class="rv-btn rv-btn--link" href="#get-started-form-template-container">Have Questions? Request a Callback</a>
             </div>
             <p class="rv-demo__note">Demo only. All calls, contacts and results shown are sample data. No live account is connected.</p>
@@ -1391,29 +1416,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
 
         <!-- Statistics Row -->
-        <div class="performance-stats-wrapper">
-          <div class="performance-stats-row">
-
-            <!-- Stat 1: 95% -->
-            <div class="performance-stat-item">
-              <p class="performance-stat-number" data-target="95"><span class="performance-stat-value" aria-hidden="true">95%</span><span class="performance-stat-accessible">95%</span></p>
-              <p class="performance-stat-label">Call handling accuracy</p>
-            </div>
-
-            <!-- Stat 2: 80% -->
-            <div class="performance-stat-item">
-              <p class="performance-stat-number" data-target="80"><span class="performance-stat-value" aria-hidden="true">80%</span><span class="performance-stat-accessible">80%</span></p>
-              <p class="performance-stat-label">Reduced operational costs</p>
-            </div>
-
-            <!-- Stat 3: 60% -->
-            <div class="performance-stat-item">
-              <p class="performance-stat-number" data-target="60"><span class="performance-stat-value" aria-hidden="true">60%</span><span class="performance-stat-accessible">60%</span></p>
-              <p class="performance-stat-label">Faster response times</p>
-            </div>
-
-          </div>
-        </div>
+        
 
       </div>
 
@@ -1560,88 +1563,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div id="get-started-form-template-container"></div>
 
     <!-- What Our Clients Are Saying Section -->
-    <section class="main-testimonials-section animate-in">
-      <div class="main-testimonials-container">
-        <div class="main-testimonials-wrapper">
-          <!-- Section Title -->
-          <div class="main-testimonials-title-section">
-            <h2 class="main-testimonials-heading">What <span class="main-testimonials-highlight">Our Clients </span>Are<br>Saying</h2>
-            <p class="main-testimonials-subtitle">Hear from business owners who've modernized the way they connect with customers using Revo.</p>
-          </div>
-          
-          <!-- Testimonials Content -->
-          <div class="main-testimonials-content">
-            <div class="main-testimonials-grid">
-              <!-- Testimonial 1: Sarah Lopez -->
-              <div class="main-testimonial-column">
-                <div class="main-testimonials-stars">
-                  <img src="./images/icons/Stars.svg" alt="5 stars" width="116" height="19">
-                </div>
-                <p class="main-testimonial-quote">"Before Revo, we were missing after-hours calls every week. Now our AI receptionist books jobs 24/7 and even follows our custom script. It feels like having a full-time dispatcher who never sleeps."</p>
-                <div class="main-testimonial-avatar-section">
-                  <img src="./images/avatars/Sarah Lopez.webp" alt="Sarah Lopez" class="main-testimonial-avatar" width="56" height="56">
-                  <div class="main-testimonial-avatar-info">
-                    <p class="main-testimonial-name">Sarah Lopez</p>
-                    <p class="main-testimonial-title">Operations Manager</p>
-                  </div>
-                </div>
-              </div>
-              
-              <!-- Testimonial 2: Melissa Turner -->
-              <div class="main-testimonial-column">
-                <div class="main-testimonials-stars">
-                  <img src="./images/icons/Stars.svg" alt="5 stars" width="116" height="19">
-                </div>
-                <p class="main-testimonial-quote">"Revo helps me sound professional even when I'm out with clients. The AI handles inquiries, schedules viewings, and sends me updates in real time. It's like having a personal assistant who never makes mistakes"</p>
-                <div class="main-testimonial-avatar-section">
-                  <img src="./images/avatars/Melissa Turner.webp" alt="Melissa Turner" class="main-testimonial-avatar" width="56" height="56">
-                  <div class="main-testimonial-avatar-info">
-                    <p class="main-testimonial-name">Melissa Turner</p>
-                    <p class="main-testimonial-title">Real Estate Broker</p>
-                  </div>
-                </div>
-              </div>
-              
-              <!-- Testimonial 3: Daniel Reyes -->
-              <div class="main-testimonial-column">
-                <div class="main-testimonials-stars">
-                  <img src="./images/icons/Stars.svg" alt="5 stars" width="116" height="19">
-                </div>
-                <p class="main-testimonial-quote">"Revo changed the way we connect with clients. It answers instantly, confirms appointments, and even reminds customers of their bookings. My team finally has time to focus on service, not the phones."</p>
-                <div class="main-testimonial-avatar-section">
-                  <img src="./images/avatars/Daniel Reyes.webp" alt="Daniel Reyes" class="main-testimonial-avatar" width="56" height="56">
-                  <div class="main-testimonial-avatar-info">
-                    <p class="main-testimonial-name">Daniel Reyes</p>
-                    <p class="main-testimonial-title">Owner</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-            
-            <!-- Controls -->
-            <div class="main-testimonials-controls">
-              <div class="main-slider-dots">
-                <button class="main-dot main-dot-active" type="button" aria-label="Testimonial 1" data-index="0"></button>
-                <button class="main-dot" type="button" aria-label="Testimonial 2" data-index="1"></button>
-                <button class="main-dot" type="button" aria-label="Testimonial 3" data-index="2"></button>
-              </div>
-              <div class="main-slider-buttons">
-                <button class="main-slider-btn main-slider-btn-prev" type="button" aria-label="Previous">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                  </svg>
-                </button>
-                <button class="main-slider-btn main-slider-btn-next" type="button" aria-label="Next">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                  </svg>
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+    
 
     <!-- Transform Business Communications CTA Section - Loaded from template -->
     <div id="transform-cta-template-container"></div>
@@ -1889,6 +1811,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p>© 2026 Revo. All communication rights reserved</p>
         <div class="footer-legal">
           <a href="privacy-policy">Privacy policy</a>
+          <a href="privacy-choices">Your Privacy Choices</a>
           <a href="terms-of-service">Terms of service</a>
           <a href="#cookies">Cookie settings</a>
         </div>
@@ -2025,5 +1948,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <script src="js/hero-neural-network.js" defer></script>
   <!-- Spline script will be loaded lazily via JavaScript -->
   <script src="js/main.js" defer></script>
+  <!-- AGENT-26 Revo web chat (opt-in widget). Remove this line to roll back. -->
+  <script src="js/revo-chat.js" defer></script>
 </body>
 </html>

@@ -3,6 +3,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Privacy opt-out / GPC: must stay the first script in <head> -->
+<script>
+(function () {
+  var optout = false;
+  try { optout = navigator.globalPrivacyControl === true; } catch (e) {}
+  try { if (localStorage.getItem('revo_ad_optout') === '1') optout = true; } catch (e) {}
+  if (!optout && /(?:^|;\s*)revo_ad_optout=1/.test(document.cookie)) optout = true;
+  window.revoAdOptOut = optout;
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  if (optout) {
+    gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+  }
+  dataLayer.push({ revo_ad_optout: optout ? 'yes' : 'no' });
+})();
+// Opted out: a no-op fbq keeps page code working and stops any later Meta snippet from loading.
+if (window.revoAdOptOut && !window.fbq) { window.fbq = window._fbq = function () {}; }
+</script>
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#ffffff">
 
@@ -36,6 +54,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <!-- Meta Pixel Code -->
 <script>
+if (!window.revoAdOptOut) {
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
 n.callMethod.apply(n,arguments):n.queue.push(arguments)};
@@ -53,10 +72,8 @@ document.addEventListener('click', function (e) {
     if (window.dataLayer) window.dataLayer.push({event: 'app_store_click'});
   }
 }, true);
+}
 </script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=2435811520564771&ev=PageView&noscript=1"
-/></noscript>
 <!-- End Meta Pixel Code -->
 
 <!-- TikTok Pixel (definition only; fires after ad consent via installRevoTikTokPixel) -->
@@ -65,7 +82,7 @@ src="https://www.facebook.com/tr?id=2435811520564771&ev=PageView&noscript=1"
   var installed = false;
 
   window.installRevoTikTokPixel = function () {
-    if (installed) return;
+    if (installed || window.revoAdOptOut) return;
     installed = true;
 
     window.TiktokAnalyticsObject = 'ttq';
@@ -164,10 +181,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a class="benefits-modern-btn-secondary" href="#hear-revo">Hear how it sounds</a>
       </div>
       <p class="c1-cta-note">Free to download · Works from the first ring · Nothing to set up</p>
-      <div class="c1-proof">
-        <img src="images/avatars/Avatars.webp" alt="" width="120" height="36" loading="lazy">
-        <span>Trusted by 12,000+ businesses across the U.S.</span>
-      </div>
     </div>
     <div class="c1-hero-visual">
       <img src="images/landing_pages/landing_page_hero_section.png" alt="Service technician with Revo dashboard cards for calls, bookings, techs, and jobs" width="560" height="560" loading="eager">
@@ -473,34 +486,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <!-- ============ RESULTS ============ -->
-<section class="c1-center c1-results">
-  <div class="c1-results-bg" aria-hidden="true">
-    <div class="c1-results-gradient"></div>
-  </div>
 
-  <div class="c1-wrap">
-    <p class="c1-kicker">Results</p>
-    <h2>Call performance you can measure in the app</h2>
-    <p class="c1-lead">Open the dashboard between jobs. Calls answered, leads qualified, jobs booked, and where each one came from.</p>
-    <div class="c1-stats performance-stats-row">
-      <div class="performance-stat-item c1-stat">
-        <img class="c1-stat-icon" src="images/icons/analytics.svg" alt="" width="28" height="28" aria-hidden="true">
-        <p class="performance-stat-number" data-target="95">0%</p>
-        <p class="performance-stat-label">Call handling accuracy</p>
-      </div>
-      <div class="performance-stat-item c1-stat">
-        <img class="c1-stat-icon" src="images/icons/money_bag.svg" alt="" width="28" height="28" aria-hidden="true">
-        <p class="performance-stat-number" data-target="80">0%</p>
-        <p class="performance-stat-label">Reduced operational costs</p>
-      </div>
-      <div class="performance-stat-item c1-stat">
-        <img class="c1-stat-icon" src="images/icons/rocket_launch.svg" alt="" width="28" height="28" aria-hidden="true">
-        <p class="performance-stat-number" data-target="60">0%</p>
-        <p class="performance-stat-label">Faster response times</p>
-      </div>
-    </div>
-  </div>
-</section>
 
 <!-- ============ DOWNLOAD APP BANNER ============ -->
 <section class="c1-download" id="get-started">
@@ -542,59 +528,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <!-- ============ TESTIMONIALS ============ -->
-<section class="main-testimonials-section">
-  <div class="main-testimonials-container">
-    <div class="main-testimonials-wrapper">
-      <div class="main-testimonials-title-section">
-        <p class="c1-kicker">From business owners</p>
-        <h2 class="main-testimonials-heading">What it's like having Revo on the phones</h2>
-      </div>
-      <div class="main-testimonials-content">
-        <div class="main-testimonials-grid">
-          <div class="main-testimonial-column">
-            <div class="main-testimonials-stars">
-              <img src="images/icons/Stars.svg" alt="5 stars" width="116" height="19">
-            </div>
-            <p class="main-testimonial-quote">"Before Revo, we were missing after-hours calls every week. Now our AI receptionist books jobs 24/7 and even follows our custom script. It feels like having a full-time dispatcher who never sleeps."</p>
-            <div class="main-testimonial-avatar-section">
-              <img src="images/avatars/Sarah Lopez.webp" alt="Sarah Lopez" class="main-testimonial-avatar" width="56" height="56" loading="lazy">
-              <div class="main-testimonial-avatar-info">
-                <p class="main-testimonial-name">Sarah Lopez</p>
-                <p class="main-testimonial-title">Operations Manager</p>
-              </div>
-            </div>
-          </div>
-          <div class="main-testimonial-column">
-            <div class="main-testimonials-stars">
-              <img src="images/icons/Stars.svg" alt="5 stars" width="116" height="19">
-            </div>
-            <p class="main-testimonial-quote">"Revo changed the way we connect with clients. It answers instantly, confirms appointments, and even reminds customers of their bookings. My team finally has time to focus on service, not the phones."</p>
-            <div class="main-testimonial-avatar-section">
-              <img src="images/avatars/Daniel Reyes.webp" alt="Daniel Reyes" class="main-testimonial-avatar" width="56" height="56" loading="lazy">
-              <div class="main-testimonial-avatar-info">
-                <p class="main-testimonial-name">Daniel Reyes</p>
-                <p class="main-testimonial-title">Owner</p>
-              </div>
-            </div>
-          </div>
-          <div class="main-testimonial-column">
-            <div class="main-testimonials-stars">
-              <img src="images/icons/Stars.svg" alt="5 stars" width="116" height="19">
-            </div>
-            <p class="main-testimonial-quote">"Revo helps me sound professional even when I'm out with clients. The AI handles inquiries, schedules viewings, and sends me updates in real time. It's like having a personal assistant who never makes mistakes."</p>
-            <div class="main-testimonial-avatar-section">
-              <img src="images/avatars/Melissa Turner.webp" alt="Melissa Turner" class="main-testimonial-avatar" width="56" height="56" loading="lazy">
-              <div class="main-testimonial-avatar-info">
-                <p class="main-testimonial-name">Melissa Turner</p>
-                <p class="main-testimonial-title">Real Estate Broker</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+
 
 <!-- ============ FAQ ============ -->
 <section class="faq-section" id="faq">
@@ -696,6 +630,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <span>© 2026 Revo AI. Serving businesses across the United States.</span>
     <span>
       <a href="privacy-policy">Privacy policy</a>
+          <a href="privacy-choices">Your Privacy Choices</a>
       <a href="terms-of-service">Terms of service</a>
     </span>
   </div>

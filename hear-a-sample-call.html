@@ -3,6 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Privacy opt-out / GPC: must stay the first script in <head> -->
+<script>
+(function () {
+  var optout = false;
+  try { optout = navigator.globalPrivacyControl === true; } catch (e) {}
+  try { if (localStorage.getItem('revo_ad_optout') === '1') optout = true; } catch (e) {}
+  if (!optout && /(?:^|;\s*)revo_ad_optout=1/.test(document.cookie)) optout = true;
+  window.revoAdOptOut = optout;
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  if (optout) {
+    gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+  }
+  dataLayer.push({ revo_ad_optout: optout ? 'yes' : 'no' });
+})();
+// Opted out: a no-op fbq keeps page code working and stops any later Meta snippet from loading.
+if (window.revoAdOptOut && !window.fbq) { window.fbq = window._fbq = function () {}; }
+</script>
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -14,21 +32,21 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- Primary Meta Tags -->
   <title>Hear a Sample Call | Revo - AI Receptionist</title>
   <meta name="title" content="Hear a Sample Call | Revo - AI Receptionist">
-  <meta name="description" content="Listen to a real conversation powered by Revo's AI receptionist. Experience clarity, professionalism, and a natural human tone.">
+  <meta name="description" content="Hear an example call with Revo's AI receptionist: an acted scenario that shows its clarity, professionalism, and natural tone.">
 
   <link rel="canonical" href="https://www.revoapp.ai/hear-a-sample-call">
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://revo.app/hear-a-sample-call">
   <meta property="og:title" content="Hear a Sample Call | Revo - AI Receptionist">
-  <meta property="og:description" content="Listen to a real conversation powered by Revo's AI receptionist.">
+  <meta property="og:description" content="Hear an example call with Revo's AI receptionist.">
   <meta property="og:image" content="/images/og-image.jpg">
 
   <!-- Twitter -->
   <meta property="twitter:card" content="summary_large_image">
   <meta property="twitter:url" content="https://revo.app/hear-a-sample-call">
   <meta property="twitter:title" content="Hear a Sample Call | Revo - AI Receptionist">
-  <meta property="twitter:description" content="Listen to a real conversation powered by Revo's AI receptionist.">
+  <meta property="twitter:description" content="Hear an example call with Revo's AI receptionist.">
   <meta property="twitter:image" content="/images/twitter-image.jpg">
 
   <!-- Favicon -->
@@ -53,6 +71,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <!-- Meta Pixel Code -->
 <script>
+if (!window.revoAdOptOut) {
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
 n.callMethod.apply(n,arguments):n.queue.push(arguments)};
@@ -67,10 +86,8 @@ document.addEventListener('click', function (e) {
   var a = e.target.closest && e.target.closest('a[href*="apps.apple.com"]');
   if (a && window.fbq) fbq('trackCustom', 'AppStoreClick');
 }, true);
+}
 </script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=2435811520564771&ev=PageView&noscript=1"
-/></noscript>
 <!-- End Meta Pixel Code -->
 
 <!-- TikTok Pixel (definition only; fires after ad consent via installRevoTikTokPixel) -->
@@ -79,7 +96,7 @@ src="https://www.facebook.com/tr?id=2435811520564771&ev=PageView&noscript=1"
   var installed = false;
 
   window.installRevoTikTokPixel = function () {
-    if (installed) return;
+    if (installed || window.revoAdOptOut) return;
     installed = true;
 
     window.TiktokAnalyticsObject = 'ttq';
@@ -441,6 +458,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="mobile-menu-footer">
       <div class="mobile-menu-actions">
         <a class="btn-login" href="https://apps.apple.com/us/app/revo-ai-receptionist/id6768915591" target="_blank" rel="noopener noreferrer">Download for iPhone</a>
+        <a class="btn-login" href="https://play.google.com/store/apps/details?id=com.yahlli.revoAi" target="_blank" rel="noopener noreferrer">Get it on Google Play</a>
         <button class="btn-register" type="button">Get Started</button>
       </div>
     </div>
@@ -458,32 +476,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="hear-sample-call-header-container">
         <div class="hear-sample-call-header-content">
           <h1 class="hear-sample-call-title">
-            Listen to a Real Conversation<br>
+            Hear an Example Call<br>
             <span class="hear-sample-call-title-highlight">Powered by Revo</span>
           </h1>
           <p class="hear-sample-call-description">
-            Hear how Revo's AI receptionist handles real customer calls with clarity, professionalism, and a natural human tone.
+            Example scenario: hear how Revo's AI receptionist handles a call with clarity, professionalism, and a natural tone. Acted example with a simulated caller.
           </p>
-          <div class="hear-sample-call-trust">
-            <div class="hear-sample-call-avatars">
-              <div class="hear-sample-call-avatar">
-                <img src="images/avatars/Carlos Mendoza.webp" alt="Customer avatar">
-              </div>
-              <div class="hear-sample-call-avatar">
-                <img src="images/avatars/Daniel Reyes.webp" alt="Customer avatar">
-              </div>
-              <div class="hear-sample-call-avatar">
-                <img src="images/avatars/David Brooks.webp" alt="Customer avatar">
-              </div>
-              <div class="hear-sample-call-avatar">
-                <img src="images/avatars/Emily Carter.webp" alt="Customer avatar">
-              </div>
-              <div class="hear-sample-call-avatar">
-                <img src="images/avatars/Jessica Lee.webp" alt="Customer avatar">
-              </div>
-            </div>
-            <p class="hear-sample-call-trust-text">Trusted by 12,000+<br>businesses.</p>
-          </div>
         </div>
       </div>
     </section>
@@ -713,6 +711,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <div class="hear-sample-chat">
                 <!-- Chat messages will be populated by JavaScript -->
               </div>
+              <p class="hear-sample-example-note" style="margin:12px 0 0;font-size:13px;line-height:1.4;color:inherit;opacity:.72">Example scenario. Acted example with a simulated caller.</p>
               <div class="hear-sample-audio-player">
                 <button class="hear-sample-play-button" aria-label="Play audio">
                   <img src="images/icons/play.svg" alt="Play" class="hear-sample-play-icon">
@@ -801,6 +800,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="hear-sample-cta-actions">
             <button class="btn-primary-large">Get Started</button>
             <a class="btn-secondary-large" href="https://apps.apple.com/us/app/revo-ai-receptionist/id6768915591" target="_blank" rel="noopener noreferrer">Download for iPhone</a>
+            <a class="btn-secondary-large" href="https://play.google.com/store/apps/details?id=com.yahlli.revoAi" target="_blank" rel="noopener noreferrer">Get it on Google Play</a>
           </div>
           <div class="hear-sample-cta-features">
             <div class="hear-sample-cta-feature">
@@ -952,6 +952,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p>© 2026 Revo. All communication rights reserved</p>
         <div class="footer-legal">
           <a href="privacy-policy">Privacy policy</a>
+          <a href="privacy-choices">Your Privacy Choices</a>
           <a href="terms-of-service">Terms of service</a>
           <a href="#cookies">Cookie settings</a>
         </div>
