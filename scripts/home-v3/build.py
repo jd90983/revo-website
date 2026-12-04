@@ -117,8 +117,12 @@ out = re.sub(r'\{\{PHONE:([^:]+):([^:]+):([^}]*)\}\}', lambda m: phone(m.group(1
 out = re.sub(r'\{\{CARD:([^}]+)\}\}', card, out)
 out = (out.replace('{{WAVE}}', wave).replace('{{BADGES}}', badges).replace('{{HEAR_TRADES}}', hear_trades)
        .replace('{{PICK_TRADES}}', pick_trades).replace('{{REVIEWS}}', review * 3).replace('{{DEMO_PHONE}}', demo_phone))
+# Reviews block: kept in the draft (Figma reference), hidden on the live page until there are real, linked reviews (Jorge, Dec 3, 2026)
+live_base = re.sub(r'\{\{REVIEWS_BLOCK_START\}\}\n.*?\{\{REVIEWS_BLOCK_END\}\}\n', '', out, flags=re.S)
+live_base = live_base.replace('<section class="hv3-trust" aria-labelledby="hv3-trust-title">', '<section class="hv3-trust" aria-label="Support">')
+out = out.replace('{{REVIEWS_BLOCK_START}}\n', '').replace('{{REVIEWS_BLOCK_END}}\n', '')
 draft_out = out.replace('{{DRAFT_BADGE}}', '<div class="hv3-draft" aria-hidden="true">Draft v3 · for review</div>')
-live_out = out.replace('{{DRAFT_BADGE}}\n', '').replace('{{DRAFT_BADGE}}', '')
+live_out = live_base.replace('{{DRAFT_BADGE}}\n', '').replace('{{DRAFT_BADGE}}', '')
 out = draft_out
 assert '{{' not in live_out
 assert '{{' not in out, re.findall(r'\{\{[^}]*\}\}', out)[:3]
