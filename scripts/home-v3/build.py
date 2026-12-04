@@ -107,11 +107,16 @@ def card(m):
             f'<div class="hv3-card__title"><h3>{title}</h3><span class="hv3-go" aria-hidden="true"><img src="{A}showcase-icon-arrow.svg" alt=""></span></div></article>')
 
 
+review = ('<div class="hv3-review"><div class="hv3-review__top"><span class="hv3-review__avatar"></span><span class="hv3-review__logo"></span></div>'
+          '<div class="hv3-review__stars">☆☆☆☆☆</div><div class="hv3-review__q">“</div>'
+          '<div class="hv3-review__line"></div><div class="hv3-review__line"></div><div class="hv3-review__line"></div><div class="hv3-review__line short"></div>'
+          '<div class="hv3-review__name"><div><i></i><i></i></div></div></div>')
+
 out = body
 out = re.sub(r'\{\{PHONE:([^:]+):([^:]+):([^}]*)\}\}', lambda m: phone(m.group(1), m.group(2), m.group(3)), out)
 out = re.sub(r'\{\{CARD:([^}]+)\}\}', card, out)
 out = (out.replace('{{WAVE}}', wave).replace('{{BADGES}}', badges).replace('{{HEAR_TRADES}}', hear_trades)
-       .replace('{{PICK_TRADES}}', pick_trades).replace('{{DEMO_PHONE}}', demo_phone))
+       .replace('{{PICK_TRADES}}', pick_trades).replace('{{REVIEWS}}', review * 3).replace('{{DEMO_PHONE}}', demo_phone))
 draft_out = out.replace('{{DRAFT_BADGE}}', '<div class="hv3-draft" aria-hidden="true">Draft v3 · for review</div>')
 live_out = out.replace('{{DRAFT_BADGE}}\n', '').replace('{{DRAFT_BADGE}}', '')
 out = draft_out
