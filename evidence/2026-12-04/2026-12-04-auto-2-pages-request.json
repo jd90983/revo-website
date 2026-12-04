@@ -1,0 +1,38 @@
+{
+  "batchId": "2026-12-04-auto-2-pages",
+  "date": "2026-12-04",
+  "approver": "Jorge Perez (owner)",
+  "slack": {
+    "keywordsTs": "n8n-exec-166070-keywords@2026-12-04T17:46:35.197Z",
+    "copyTs": "n8n-exec-166070-copy@2026-12-04T17:53:35.746Z"
+  },
+  "comments": {
+    "keywords": "",
+    "copy": ""
+  },
+  "pages": [
+    {
+      "op": "update",
+      "slug": "zanus-ai-receptionist",
+      "keyword": "zanus ai receptionist",
+      "title": "Zanus AI Receptionist: How It Handles Calls for Home Services",
+      "description": "See how Zanus AI Receptionist manages missed calls, books appointments, and fits into your daily routine so you can decide if it suits your business.",
+      "navigationLabel": "Features Overview",
+      "eyebrow": "For busy home service owners",
+      "firstParagraph": "If you run a home service business and need help managing incoming calls while you’re out on jobs, Zanus AI Receptionist can answer calls and book appointments for you. This guide explains its main features and what to consider before adding it to your business workflow.",
+      "approvedSha256": "968d5376f934ac0e1ebde2e33b527a83d9b6307cf70a809e54f2d730b8adc47e"
+    },
+    {
+      "op": "update",
+      "slug": "virtual-receptionist-pricing",
+      "keyword": "virtual receptionist pricing",
+      "title": "Virtual Receptionist Pricing: Compare the 3 Main Models",
+      "description": "See how virtual receptionist pricing works for small business owners. Learn the key pricing models so you can choose the right fit for your call needs.",
+      "navigationLabel": "How Pricing Works",
+      "eyebrow": "Handling Missed Calls",
+      "firstParagraph": "If you’re considering a virtual receptionist, understanding the main pricing models helps you compare offers. Most services use one of three ways to charge, each based on a different part of the call. Knowing which unit you’re paying for makes it easier to see what works best for your business.",
+      "approvedSha256": "d76009b76c2aba011937128aa085048ed5fcde8534f08e79669084f20e08b795"
+    }
+  ],
+  "copySha256": "24793cd1893aba000cdb5552dc4a6c504de6d9dde7d2bf122774ba67ee03d5cd"
+}
