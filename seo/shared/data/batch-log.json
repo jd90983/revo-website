@@ -1577,5 +1577,22 @@
       "updated virtual-receptionist-pricing; back to draft until re-approved",
       "approved virtual-receptionist-pricing"
     ]
+  },
+  {
+    "batchId": "2026-12-08-auto-3-pages",
+    "batchHash": "sha256:f4d055a6b563b5fdf7410de2228fddd6e3073bd9d95766926df8cca6d68be829",
+    "source": {
+      "kind": "owner-approved-exact-copy",
+      "reference": "Owner-approved exact public copy; evidence/2026-12-08/2026-12-08-auto-3-pages-approved-public-copy.txt SHA256 70733f8000ca2f9666af7df43b6c0dfd3e6c3f1a54fc4bceaed0738c2e89c714; keywords approved by Jorge Perez (owner) in Slack (message n8n-exec-169609-keywords@2026-12-08T19:00:55.130Z) and copy approved in Slack (message n8n-exec-169609-copy@2026-12-08T19:02:30.450Z) on December 8, 2026; implementation by the Revo SEO automation"
+    },
+    "appliedAt": "2026-12-08",
+    "changes": [
+      "updated ask-customer-for-payment; back to draft until re-approved",
+      "approved ask-customer-for-payment",
+      "updated empathy-statements-customer-service; back to draft until re-approved",
+      "approved empathy-statements-customer-service",
+      "updated allo-ai-receptionist; back to draft until re-approved",
+      "approved allo-ai-receptionist"
+    ]
   }
 ]
