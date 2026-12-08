@@ -1,0 +1,49 @@
+{
+  "batchId": "2026-12-08-auto-3-pages",
+  "date": "2026-12-08",
+  "approver": "Jorge Perez (owner)",
+  "slack": {
+    "keywordsTs": "n8n-exec-169609-keywords@2026-12-08T19:00:55.130Z",
+    "copyTs": "n8n-exec-169609-copy@2026-12-08T19:02:30.450Z"
+  },
+  "comments": {
+    "keywords": "",
+    "copy": ""
+  },
+  "pages": [
+    {
+      "op": "update",
+      "slug": "ask-customer-for-payment",
+      "keyword": "customer for payment",
+      "title": "How to Ask a Customer for Payment: Clear Invoice Steps",
+      "description": "Learn how to ask a customer for payment with a clear invoice message. Find out what to say and how to word your request so it gets results.",
+      "navigationLabel": "Invoice Message Tips",
+      "eyebrow": "Invoice Communication",
+      "firstParagraph": "When you need to ask a customer for payment, start by sending an accurate invoice and a direct, polite message explaining what you need from them. Clearly state the amount, payment terms, and how they can pay, without adding pressure or negative consequences. This keeps your request professional and easy to understand.",
+      "approvedSha256": "1f028367c5950d455084c00a24cd515dcc6de8d3a5ab1026a4fee823bc9fa55c"
+    },
+    {
+      "op": "update",
+      "slug": "empathy-statements-customer-service",
+      "keyword": "empathy statements",
+      "title": "Empathy Statements for Service Calls: Real Examples",
+      "description": "See practical empathy statements you can use on service calls to show customers you understand their concerns and keep calls moving forward.",
+      "navigationLabel": "Empathy in Service Calls",
+      "eyebrow": "Improve Customer Calls",
+      "firstParagraph": "Empathy statements help you show customers you understand what matters to them during a service call. The most effective phrases clearly name the customer’s concern and guide the conversation toward the next step. Use friendly language, but avoid making promises about refunds, disputed facts, or technician arrival.",
+      "approvedSha256": "c00fa6f93904e46ff57d581de0e3fb9e648c344e07b84ed03fbf95449e9f5a09"
+    },
+    {
+      "op": "update",
+      "slug": "allo-ai-receptionist",
+      "keyword": "allo ai receptionist",
+      "title": "Allo AI Receptionist: Know Which Service You’re Reviewing",
+      "description": "Learn how to tell which Allo AI receptionist service you’re looking at, so you can compare features and make the right choice for your business.",
+      "navigationLabel": "How to Tell the Difference",
+      "eyebrow": "Avoid Service Confusion",
+      "firstParagraph": "Two different companies use the name Allo AI Receptionist, each offering separate products. Before you compare features or make a decision, confirm which company and product you’re reviewing. Write down the seller and service details to avoid confusion and ensure you’re looking at the right information.",
+      "approvedSha256": "c58c6e614ea0e23761434eb355d0de8a1252f43d7fb0ebdb50fdcd734363b9ce"
+    }
+  ],
+  "copySha256": "70733f8000ca2f9666af7df43b6c0dfd3e6c3f1a54fc4bceaed0738c2e89c714"
+}
