@@ -1,0 +1,358 @@
+{
+  "batchId": "2026-12-09-auto-3-pages",
+  "source": {
+    "kind": "owner-approved-exact-copy",
+    "reference": "Owner-approved exact public copy; evidence/2026-12-09/2026-12-09-auto-3-pages-approved-public-copy.txt SHA256 6a163f1526ac31c0f599a63548deaf82c9f7892b40be9362ec8c460ecf696320; keywords approved by Jorge Perez (owner) in Slack (message n8n-exec-170567-keywords@2026-12-09T17:55:27.870Z) and copy approved in Slack (message n8n-exec-170567-copy@2026-12-09T17:56:23.428Z) on December 9, 2026; implementation by the Revo SEO automation"
+  },
+  "operations": [
+    {
+      "op": "update",
+      "record": {
+        "template": "workflow",
+        "pricingVariant": "full",
+        "slug": "septic-service-ai-answering",
+        "title": "How AI Answering Handles Septic Service Requests",
+        "description": "See how AI answering can help your septic service business handle calls, book appointments, and keep your office organized—day or night.",
+        "navigationLabel": "Benefits for Septic Pros",
+        "eyebrow": "For Septic Service Providers",
+        "lead": "If you run a septic service business, missed calls can mean lost jobs. AI answering can take every call, gather the right details for pumping, inspections, or unknown issues, and make sure your office gets the information needed to follow up—without treating every call as a plumbing request.",
+        "intro": "If you run a septic service business, missed calls can mean lost jobs. AI answering can take every call, gather the right details for pumping, inspections, or unknown issues, and make sure your office gets the information needed to follow up—without treating every call as a plumbing request.\n\nAsk about the septic service being requested, the property location and any existing appointment. Preserve uncertainty in the call summary so the authorized person can decide what the business can offer and which next step is appropriate.",
+        "sourcePaths": [
+          "ai-receptionist-demo.html",
+          "pricing.html",
+          "services.html",
+          "https://www.revoapp.ai/ai-receptionist-demo.html",
+          "https://www.revoapp.ai/pricing.html"
+        ],
+        "sections": [
+          {
+            "title": "Routine pumping inquiry",
+            "paragraphs": [
+              "Capture the property and requested service. Record system or access information only when the caller already knows it."
+            ],
+            "items": []
+          },
+          {
+            "title": "Inspection or documentation request",
+            "paragraphs": [
+              "Identify the purpose of the inquiry and who should receive the follow-up, without promising a specific inspection or certificate."
+            ],
+            "items": []
+          },
+          {
+            "title": "A caller reports a problem",
+            "paragraphs": [
+              "Record the caller’s description and apply your approved escalation policy. Do not diagnose the system over the phone."
+            ],
+            "items": []
+          },
+          {
+            "title": "Information to collect",
+            "paragraphs": [],
+            "items": [
+              "Name and reliable callback number",
+              "Property address and service-area fit",
+              "Pumping, inspection, repair inquiry or existing visit",
+              "Problem as described by the caller",
+              "Known system or access information, without asking for an inspection",
+              "Preferred timing and authorized follow-up contact"
+            ]
+          },
+          {
+            "title": "Give each request a defined next step",
+            "paragraphs": [
+              "Define the septic services your business actually offers and the requests that require staff review.",
+              "Collect existing information without directing the caller to open, enter or inspect any system component.",
+              "Have the office review the summary and confirm service acceptance and attendance. Appointment booking or team transfer must match the selected plan and supported configuration."
+            ],
+            "items": []
+          },
+          {
+            "title": "Set accurate expectations",
+            "paragraphs": [
+              "AI intake does not establish system condition, safety, inspection eligibility or emergency attendance. Do not substitute a general plumbing script for a septic-specific service scope."
+            ],
+            "items": [],
+            "sources": [
+              {
+                "label": "Revo: answering workflow and supported setup",
+                "href": "https://www.revoapp.ai/ai-receptionist-demo.html"
+              },
+              {
+                "label": "Revo: current plans and feature boundaries",
+                "href": "https://www.revoapp.ai/pricing.html"
+              }
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "q": "Is septic intake the same as plumbing intake?",
+            "a": "No. Ask which septic service is requested and follow the business’s actual scope. Do not assume a general plumbing visit covers it."
+          },
+          {
+            "q": "Should the caller inspect the tank to answer questions?",
+            "a": "No. Collect what they already know; the script should not direct a physical inspection or access to system components."
+          },
+          {
+            "q": "Can an inspection be guaranteed on the call?",
+            "a": "Only your authorized process can confirm the service and appointment. Intake alone does not establish what inspection is required or available."
+          }
+        ],
+        "takeaway": "Set your answering workflow around the coverage, questions and next steps your business can support.",
+        "related": [
+          "call-screening",
+          "after-hours"
+        ],
+        "editorialDate": "2026-12-09"
+      }
+    },
+    {
+      "op": "update",
+      "record": {
+        "template": "workflow",
+        "pricingVariant": "full",
+        "slug": "compare/lead-qualification-receptionists",
+        "title": "How virtual reception services handle lead qualification calls",
+        "navigationLabel": "Compare service features",
+        "description": "See how virtual reception services qualify leads for home service businesses, and learn what to look for when deciding which option fits your needs.",
+        "eyebrow": "Managing new leads",
+        "lead": "When you use a virtual reception service for lead qualification, the main value is in how calls are handled and information is passed to your team. This guide explains what these services actually do for home service businesses, how they qualify leads, and what to consider when comparing your options.",
+        "intro": "When you use a virtual reception service for lead qualification, the main value is in how calls are handled and information is passed to your team. This guide explains what these services actually do for home service businesses, how they qualify leads, and what to consider when comparing your options.",
+        "sections": [
+          {
+            "title": "Smith.ai: explicit screening decisions and a separate intake stage",
+            "paragraphs": [
+              "Smith.ai’s current screening page describes custom criteria, AI-first intake and human escalation for complex situations, with dashboard notes, summaries and call metadata. Its dated March 26, 2025 product announcement describes up to three yes/no qualification questions in addition to location/service screening, with a disqualifying answer ending the call. Confirm current package limits; the older announcement is evidence of that documented design, not a universal limit on all intake today.",
+              "This is a useful candidate when the business wants explicit decision gates. Ask it to show the actual rule order and the record for a rejected caller, not only a successful intake. A vague answer such as “I think the property is in your area” must have a reviewed handling rule; do not silently convert uncertainty into a negative answer. Confirm the human handoff scope and terms for your chosen AI or staffed package."
+            ],
+            "items": [
+              "Request: applied rule version, answer captured, screening decision and exception reason.",
+              "Keep qualification gates separate from the longer intake questions asked after a caller passes."
+            ],
+            "sources": [
+              {
+                "label": "Smith.ai current screening offer",
+                "href": "https://smith.ai/features/lead-screening-intake-service"
+              },
+              {
+                "label": "Dated yes/no qualification announcement",
+                "href": "https://smith.ai/blog/yes-no-custom-qualification-for-ai-receptionist"
+              }
+            ]
+          },
+          {
+            "title": "AnswerConnect: live scripted scoring against your criteria",
+            "paragraphs": [
+              "AnswerConnect’s inbound-sales service describes a team using a scripting tool to score leads against client criteria and customize scripts during setup. Its small-business explanation says receptionists screen using your criteria and send the details afterward. Those descriptions establish a staffed screening model, not a particular home-service scoring formula or a guaranteed qualified lead.",
+              "Shortlist it if a person working from your scoring policy is important. Supply the score inputs, mandatory disqualifiers and the treatment of missing answers. Ask for the exact delivered fields and destination, including the record for an inquiry that fails the score. The reviewed pages do not specify a portable rule-version audit field or your CRM mapping; treat those as demonstration requirements."
+            ],
+            "items": [
+              "Separate mandatory service-area exclusion from a preference such as requested timing.",
+              "Require an unscored or needs-review path when a required answer is unavailable."
+            ],
+            "sources": [
+              {
+                "label": "AnswerConnect inbound sales and scripting",
+                "href": "https://www.answerconnect.com/services/answering-services/inbound-sales"
+              },
+              {
+                "label": "AnswerConnect screening and delivery description",
+                "href": "https://www.answerconnect.com/blog/answerconnect-services/small-business-live-answering-service/"
+              }
+            ]
+          },
+          {
+            "title": "Ruby: configurable information collection with live reception",
+            "paragraphs": [
+              "Ruby documents live receptionists, call handling instructions that can be updated, lead capture and notifications through email, text or its app. Its plan page says the information collected can be customized. These sources do not establish a specific numerical scoring engine or the same automatic rejection behavior as the Smith.ai announcement.",
+              "Shortlist Ruby when live collection and an accountable office decision are more important than a published scoring mechanism. Ask what the receptionist may decide and what remains a message for your team. Demonstrate a caller who changes an answer, an existing customer misidentified as a new prospect and a request needing a specialist; confirm the resulting notification contains the uncertainty rather than an unsupported qualified label."
+            ],
+            "items": [
+              "Confirm the actual questions and call handling update process.",
+              "Request a sample delivered message and prove that the responsible person can retrieve it."
+            ],
+            "sources": [
+              {
+                "label": "Ruby live reception and delivery",
+                "href": "https://www.ruby.com/solutions/live-virtual-receptionists/"
+              },
+              {
+                "label": "Ruby customizable information collection",
+                "href": "https://www.ruby.com/plans-and-pricing/"
+              }
+            ]
+          },
+          {
+            "title": "Compare the same evidence packet from every finalist",
+            "paragraphs": [
+              "Use this original fictional acceptance case: the business serves residential properties in its approved ZIP list and offers plumbing repairs but not restoration work. The caller reports water damage, cannot yet confirm the service address and asks for a repair visit. The correct business decision is not supplied by a vendor’s qualified label: preserve the missing address, the requested work and the boundary between plumbing and restoration for office review.",
+              "Ask each finalist for one example that passes all mandatory rules, one clearly outside the service area and the uncertain example above. Compare the original answers, applied rule version, decision with reason, unresolved field, delivery destination and named follow-up owner. A CRM contact created without those details is a different deliverable from a reviewable screening record.",
+              "Repeat the uncertain case after a documented rule change and check that the new version governs it. This is a proposed evaluation protocol, not a claim that any listed provider already exports every field. Confirm what is included, requires configuration or is unavailable before selecting a plan."
+            ],
+            "items": [
+              "Do not count existing-customer service calls as new qualified prospects.",
+              "Ask how rejected and uncertain inquiries remain available for review.",
+              "A screening decision does not promise a booking, completed job or revenue."
+            ],
+            "sources": []
+          }
+        ],
+        "overviewTable": {
+          "caption": "Qualification service comparison — published mechanisms and unresolved buying requirements",
+          "columns": [
+            "Service",
+            "Documented mechanism",
+            "Documented handoff",
+            "Critical item to demonstrate"
+          ],
+          "rows": [
+            [
+              "Smith.ai",
+              "Custom screening; dated yes/no gate design; AI with human support",
+              "Dashboard notes, summaries and call metadata",
+              "Current limits, rejection record and unknown-answer path"
+            ],
+            [
+              "AnswerConnect",
+              "Live scripted scoring against client criteria",
+              "Screened details sent afterward",
+              "Score inputs, missing-answer treatment and delivery mapping"
+            ],
+            [
+              "Ruby",
+              "Live collection and configurable call instructions",
+              "Email, text or app notifications",
+              "Decision authority and complete uncertain-case message"
+            ]
+          ],
+          "sources": [
+            {
+              "label": "Smith.ai",
+              "href": "https://smith.ai/features/lead-screening-intake-service"
+            },
+            {
+              "label": "AnswerConnect",
+              "href": "https://www.answerconnect.com/services/answering-services/inbound-sales"
+            },
+            {
+              "label": "Ruby",
+              "href": "https://www.ruby.com/solutions/live-virtual-receptionists/"
+            }
+          ]
+        },
+        "faqs": [
+          {
+            "q": "Does qualified mean the caller will buy?",
+            "a": "No. It describes a screening decision under the chosen rules. Availability, follow-up and the customer’s decision remain separate."
+          },
+          {
+            "q": "How should missing answers affect a score?",
+            "a": "Define that with your business before setup. Preserve an unknown value and a needs-review path rather than assuming missing means no."
+          },
+          {
+            "q": "Are all compared services automatic lead-scoring products?",
+            "a": "No. The comparison distinguishes explicit gates, live scripted scoring and configurable live collection. Verify the exact mechanism and output in the proposed package."
+          }
+        ],
+        "related": [
+          "lead-qualification",
+          "choose-virtual-receptionist",
+          "call-quality-monitoring",
+          "answering-service-conversion-rate-comparison"
+        ],
+        "sourcePaths": [
+          "https://smith.ai/features/lead-screening-intake-service",
+          "https://smith.ai/blog/yes-no-custom-qualification-for-ai-receptionist",
+          "https://www.answerconnect.com/services/answering-services/inbound-sales",
+          "https://www.answerconnect.com/blog/answerconnect-services/small-business-live-answering-service/",
+          "https://www.ruby.com/solutions/live-virtual-receptionists/",
+          "https://www.ruby.com/plans-and-pricing/"
+        ],
+        "takeaway": "Select the service that delivers a reviewable decision and assigns the next action under your rules.",
+        "editorialDate": "2026-12-09"
+      }
+    },
+    {
+      "op": "update",
+      "record": {
+        "slug": "lead-qualification",
+        "title": "Lead Qualification for Answering Services: What to Ask",
+        "description": "Learn what info your answering service should collect for effective lead qualification and intake, so your team can focus on real business opportunities.",
+        "navigationLabel": "Lead intake process",
+        "eyebrow": "Answering service tips",
+        "lead": "To qualify leads through an answering service, you need to know exactly what details your team requires to make follow-up decisions. This guide explains which questions to ask callers and what information to collect during intake, so your business can focus on the most promising opportunities and avoid wasting time on unqualified leads.",
+        "intro": "To qualify leads through an answering service, you need to know exactly what details your team requires to make follow-up decisions. This guide explains which questions to ask callers and what information to collect during intake, so your business can focus on the most promising opportunities and avoid wasting time on unqualified leads.",
+        "sections": [
+          {
+            "title": "Define fit with observable intake questions.",
+            "paragraphs": [
+              "Revo’s Services page describes lead qualification and intake. Translate that broad capability into your own reviewed questions and acceptance rules before routing calls."
+            ],
+            "items": [
+              "Service: what work is the caller requesting, in their own words?",
+              "Area: what ZIP code and property address need service?",
+              "Timing: when is help requested, and what availability still needs confirmation?",
+              "Contact: who should your team call back, and at what number?",
+              "Context: is this a new inquiry, an existing appointment or an unresolved customer issue?"
+            ]
+          },
+          {
+            "title": "Keep qualification separate from diagnosis and pricing.",
+            "paragraphs": [
+              "A caller saying “the AC is not cooling” provides a service request, not a confirmed fault. Record that description without converting it into a diagnosis or an invented repair price.",
+              "If a request is outside your services or area, follow your approved explanation. If the details are unclear, preserve the uncertainty for your office rather than forcing a qualified label."
+            ],
+            "items": []
+          },
+          {
+            "title": "Make the handoff actionable.",
+            "paragraphs": [
+              "An illustrative summary might read: “New HVAC inquiry; property ZIP provided; caller requests a weekday visit; callback number confirmed; availability pending office review.” This is an example format, not a Revo customer record.",
+              "Assign an owner to review the request and document which supported route delivers it. Solo lists call summaries but excludes team transfers and field-service software connections; Crew and Fleet include those features. Do not assume a named integration or an automatic dispatch."
+            ],
+            "items": [
+              "Include the caller’s requested work and any unresolved question.",
+              "State whether the result is intake only or a confirmed appointment.",
+              "Define a fallback when the responsible person is unavailable."
+            ]
+          },
+          {
+            "title": "Review the borderline inquiries.",
+            "paragraphs": [
+              "Test an out-of-area property, a vague service request, a repeat caller and an existing customer reporting a problem. Check that your team can distinguish them without relying on invented information.",
+              "Use your own records to measure which inquiries fit and what happens afterward. Search-volume estimates and intake counts are not qualified Revo leads, completed jobs or measured conversion gains."
+            ],
+            "items": []
+          }
+        ],
+        "faqs": [
+          {
+            "q": "Does a qualified inquiry guarantee a booked job?",
+            "a": "No. Qualification checks fit under your business rules. Availability, customer choice and office follow-up still affect the outcome."
+          },
+          {
+            "q": "Should the answering flow estimate a repair price?",
+            "a": "Only use an explicitly approved pricing policy where supported. Do not invent a repair quote from an intake description."
+          },
+          {
+            "q": "What if the caller cannot describe the problem clearly?",
+            "a": "Collect their description and contact details, mark the uncertainty and route it for human review according to your policy."
+          }
+        ],
+        "related": [
+          "appointment-booking",
+          "overflow-answering"
+        ],
+        "takeaway": "Collect enough context for your team to decide.",
+        "pricingVariant": "missed-calls",
+        "sourcePaths": [
+          "https://www.revoapp.ai/services.html",
+          "https://www.revoapp.ai/pricing.html",
+          "seo/shared/lib/official-pricing.ts"
+        ],
+        "editorialDate": "2026-12-09"
+      }
+    }
+  ]
+}

@@ -816,12 +816,12 @@
   },
   {
     "slug": "lead-qualification",
-    "title": "Answering service lead qualification and intake",
-    "description": "Build service, location, timing and contact intake for home service calls, with clear qualification criteria and an accountable handoff.",
-    "navigationLabel": "Lead qualification",
-    "eyebrow": "Service intake",
-    "lead": "Collect enough context for your team to decide.",
-    "intro": "Lead qualification for a home service answering flow means checking whether an inquiry fits your services and area, then passing useful context to the people who can act. It is not a technical diagnosis or a promise that the caller will buy.",
+    "title": "Lead Qualification for Answering Services: What to Ask",
+    "description": "Learn what info your answering service should collect for effective lead qualification and intake, so your team can focus on real business opportunities.",
+    "navigationLabel": "Lead intake process",
+    "eyebrow": "Answering service tips",
+    "lead": "To qualify leads through an answering service, you need to know exactly what details your team requires to make follow-up decisions. This guide explains which questions to ask callers and what information to collect during intake, so your business can focus on the most promising opportunities and avoid wasting time on unqualified leads.",
+    "intro": "To qualify leads through an answering service, you need to know exactly what details your team requires to make follow-up decisions. This guide explains which questions to ask callers and what information to collect during intake, so your business can focus on the most promising opportunities and avoid wasting time on unqualified leads.",
     "sections": [
       {
         "title": "Define fit with observable intake questions.",
@@ -890,16 +890,17 @@
       "https://www.revoapp.ai/pricing.html",
       "seo/shared/lib/official-pricing.ts"
     ],
+    "editorialDate": "2026-12-09",
     "source": {
-      "kind": "manual",
-      "reference": "Authorized second October 8 batch; Sentinel_31743d7c0fe081918f57addac5d853c0; official Services and Pricing reviewed 2026-10-08 (batch 2026-10-08-second-five)"
+      "kind": "owner-approved-exact-copy",
+      "reference": "Owner-approved exact public copy; evidence/2026-12-09/2026-12-09-auto-3-pages-approved-public-copy.txt SHA256 6a163f1526ac31c0f599a63548deaf82c9f7892b40be9362ec8c460ecf696320; keywords approved by Jorge Perez (owner) in Slack (message n8n-exec-170567-keywords@2026-12-09T17:55:27.870Z) and copy approved in Slack (message n8n-exec-170567-copy@2026-12-09T17:56:23.428Z) on December 9, 2026; implementation by the Revo SEO automation (batch 2026-12-09-auto-3-pages)"
     },
     "publicationStatus": "approved",
     "review": {
       "reviewer": "Jorge Perez (owner)",
-      "reviewedAt": "2026-11-23",
-      "contentHash": "sha256:1acf492c35e66e0a43f3b1898d3e434487046a6427ad81054a81d55f071b3d5f",
-      "note": "Jorge Perez (owner) asked in chat on November 23, 2026 to fix the #41 claim rejections (Revo is English only; trial is 10 free calls, no card); edits by Claude"
+      "reviewedAt": "2026-12-09",
+      "contentHash": "sha256:61c90d57626c6a4904fb31637ec0af523d526ed1948e74d6e5ce14ad2ff790d2",
+      "note": "Jorge Perez (owner) approved keywords and exact copy in Slack on December 9, 2026 (messages n8n-exec-170567-keywords@2026-12-09T17:55:27.870Z, n8n-exec-170567-copy@2026-12-09T17:56:23.428Z); implemented by the Revo SEO automation"
     }
   },
   {
@@ -7926,12 +7927,12 @@
     "template": "workflow",
     "pricingVariant": "full",
     "slug": "septic-service-ai-answering",
-    "title": "AI answering for septic service requests",
-    "description": "Collect septic pumping, inspection and service inquiries with the location and reported need. Keep diagnosis and attendance decisions with your team.",
-    "navigationLabel": "Septic service calls",
-    "eyebrow": "Septic service calls",
-    "lead": "Septic calls can involve routine pumping, an inspection request or a concern the caller cannot identify. Revo can answer and collect the information your office needs without assuming every request is a general plumbing job.",
-    "intro": "Septic calls can involve routine pumping, an inspection request or a concern the caller cannot identify. Revo can answer and collect the information your office needs without assuming every request is a general plumbing job.\n\nAsk about the septic service being requested, the property location and any existing appointment. Preserve uncertainty in the call summary so the authorized person can decide what the business can offer and which next step is appropriate.",
+    "title": "How AI Answering Handles Septic Service Requests",
+    "description": "See how AI answering can help your septic service business handle calls, book appointments, and keep your office organized—day or night.",
+    "navigationLabel": "Benefits for Septic Pros",
+    "eyebrow": "For Septic Service Providers",
+    "lead": "If you run a septic service business, missed calls can mean lost jobs. AI answering can take every call, gather the right details for pumping, inspections, or unknown issues, and make sure your office gets the information needed to follow up—without treating every call as a plumbing request.",
+    "intro": "If you run a septic service business, missed calls can mean lost jobs. AI answering can take every call, gather the right details for pumping, inspections, or unknown issues, and make sure your office gets the information needed to follow up—without treating every call as a plumbing request.\n\nAsk about the septic service being requested, the property location and any existing appointment. Preserve uncertainty in the call summary so the authorized person can decide what the business can offer and which next step is appropriate.",
     "sourcePaths": [
       "ai-receptionist-demo.html",
       "pricing.html",
@@ -8019,16 +8020,17 @@
       "call-screening",
       "after-hours"
     ],
+    "editorialDate": "2026-12-09",
     "source": {
-      "kind": "user-authorized-content-drafts",
-      "reference": "20 English drafts delivered 2026-10-16; local implementation only; publication and visual review pending (batch 2026-10-16-twenty-trade-pages)"
+      "kind": "owner-approved-exact-copy",
+      "reference": "Owner-approved exact public copy; evidence/2026-12-09/2026-12-09-auto-3-pages-approved-public-copy.txt SHA256 6a163f1526ac31c0f599a63548deaf82c9f7892b40be9362ec8c460ecf696320; keywords approved by Jorge Perez (owner) in Slack (message n8n-exec-170567-keywords@2026-12-09T17:55:27.870Z) and copy approved in Slack (message n8n-exec-170567-copy@2026-12-09T17:56:23.428Z) on December 9, 2026; implementation by the Revo SEO automation (batch 2026-12-09-auto-3-pages)"
     },
     "publicationStatus": "approved",
     "review": {
-      "reviewer": "Jorge — explicit approval to review and publish this 20-page batch",
-      "reviewedAt": "2026-10-16",
-      "contentHash": "sha256:cbc5ba241c768b3f6159e0879de2ef69b39604aa0ffc07c3e10bcfe475d3b1bc",
-      "note": "User-authorized publication following final visual review. Official HTTPS source paths populate the template references; source links also sit beside operating limits."
+      "reviewer": "Jorge Perez (owner)",
+      "reviewedAt": "2026-12-09",
+      "contentHash": "sha256:e90c8d306d212df95c65e8361e537a82dd111beb02a9701e2d0bb6659551bbd5",
+      "note": "Jorge Perez (owner) approved keywords and exact copy in Slack on December 9, 2026 (messages n8n-exec-170567-keywords@2026-12-09T17:55:27.870Z, n8n-exec-170567-copy@2026-12-09T17:56:23.428Z); implemented by the Revo SEO automation"
     }
   },
   {
@@ -21405,12 +21407,12 @@
     "template": "workflow",
     "pricingVariant": "full",
     "slug": "compare/lead-qualification-receptionists",
-    "title": "Virtual reception services for lead qualification: compare",
-    "navigationLabel": "Compare lead qualification",
-    "description": "Compare receptionist services by qualification rules, rejected and uncertain inquiries, delivered records and the evidence your office needs to act.",
-    "eyebrow": "Compare the qualification handoff",
-    "lead": "Buy a decision trail and usable handoff, not a qualified-lead label.",
-    "intro": "This comparison examines Smith.ai, AnswerConnect and Ruby by how documented screening becomes an office handoff. It covers rule design, delivery and uncertain answers, rather than repeating an intake question list. Published by Revo; official sources checked October 23, 2026. No qualified-lead yield or conversion improvement was measured.",
+    "title": "How virtual reception services handle lead qualification calls",
+    "navigationLabel": "Compare service features",
+    "description": "See how virtual reception services qualify leads for home service businesses, and learn what to look for when deciding which option fits your needs.",
+    "eyebrow": "Managing new leads",
+    "lead": "When you use a virtual reception service for lead qualification, the main value is in how calls are handled and information is passed to your team. This guide explains what these services actually do for home service businesses, how they qualify leads, and what to consider when comparing your options.",
+    "intro": "When you use a virtual reception service for lead qualification, the main value is in how calls are handled and information is passed to your team. This guide explains what these services actually do for home service businesses, how they qualify leads, and what to consider when comparing your options.",
     "sections": [
       {
         "title": "Smith.ai: explicit screening decisions and a separate intake stage",
@@ -21562,17 +21564,17 @@
       "https://www.ruby.com/plans-and-pricing/"
     ],
     "takeaway": "Select the service that delivers a reviewable decision and assigns the next action under your rules.",
-    "editorialDate": "2026-10-23",
+    "editorialDate": "2026-12-09",
     "source": {
-      "kind": "manual",
-      "reference": "Primary provider documentation checked 2026-10-23; four differentiated service-comparison and coverage-planning drafts. Demand evidence retained privately; no human approval recorded. (batch 2026-10-23-sameday-four-distinct-expansion)"
+      "kind": "owner-approved-exact-copy",
+      "reference": "Owner-approved exact public copy; evidence/2026-12-09/2026-12-09-auto-3-pages-approved-public-copy.txt SHA256 6a163f1526ac31c0f599a63548deaf82c9f7892b40be9362ec8c460ecf696320; keywords approved by Jorge Perez (owner) in Slack (message n8n-exec-170567-keywords@2026-12-09T17:55:27.870Z) and copy approved in Slack (message n8n-exec-170567-copy@2026-12-09T17:56:23.428Z) on December 9, 2026; implementation by the Revo SEO automation (batch 2026-12-09-auto-3-pages)"
     },
     "publicationStatus": "approved",
     "review": {
-      "reviewer": "Jorge",
-      "reviewedAt": "2026-10-23",
-      "contentHash": "sha256:30b4438a2ada49037f8fb5350f49f50a567c49f7f836029d34b2ef200d5f1a7e",
-      "note": "Human editorial approval by Jorge on 2026-10-23, recorded by Codex as operator. Exact reviewed cohort: Library PDF version1 and JSON version4; source content commit41ce8046859ec535fa665a0852fd437c97dd6e03. Publication remains conditional on CI and visual QA."
+      "reviewer": "Jorge Perez (owner)",
+      "reviewedAt": "2026-12-09",
+      "contentHash": "sha256:32b03e0f722c012e635851a450b4e4dbe55610517726bda366426817508b150b",
+      "note": "Jorge Perez (owner) approved keywords and exact copy in Slack on December 9, 2026 (messages n8n-exec-170567-keywords@2026-12-09T17:55:27.870Z, n8n-exec-170567-copy@2026-12-09T17:56:23.428Z); implemented by the Revo SEO automation"
     }
   },
   {
