@@ -1,0 +1,49 @@
+{
+  "batchId": "2026-12-09-auto-3-pages",
+  "date": "2026-12-09",
+  "approver": "Jorge Perez (owner)",
+  "slack": {
+    "keywordsTs": "n8n-exec-170567-keywords@2026-12-09T17:55:27.870Z",
+    "copyTs": "n8n-exec-170567-copy@2026-12-09T17:56:23.428Z"
+  },
+  "comments": {
+    "keywords": "",
+    "copy": ""
+  },
+  "pages": [
+    {
+      "op": "update",
+      "slug": "septic-service-ai-answering",
+      "keyword": "septic service",
+      "title": "How AI Answering Handles Septic Service Requests",
+      "description": "See how AI answering can help your septic service business handle calls, book appointments, and keep your office organized—day or night.",
+      "navigationLabel": "Benefits for Septic Pros",
+      "eyebrow": "For Septic Service Providers",
+      "firstParagraph": "If you run a septic service business, missed calls can mean lost jobs. AI answering can take every call, gather the right details for pumping, inspections, or unknown issues, and make sure your office gets the information needed to follow up—without treating every call as a plumbing request.",
+      "approvedSha256": "7e1bf9a3514df5dfe446ac4c7ac740d911cad5d7d24b65fdc5c863964640c906"
+    },
+    {
+      "op": "update",
+      "slug": "compare/lead-qualification-receptionists",
+      "keyword": "lead qualification",
+      "title": "How virtual reception services handle lead qualification calls",
+      "description": "See how virtual reception services qualify leads for home service businesses, and learn what to look for when deciding which option fits your needs.",
+      "navigationLabel": "Compare service features",
+      "eyebrow": "Managing new leads",
+      "firstParagraph": "When you use a virtual reception service for lead qualification, the main value is in how calls are handled and information is passed to your team. This guide explains what these services actually do for home service businesses, how they qualify leads, and what to consider when comparing your options.",
+      "approvedSha256": "692cad568647213a735e687a482126ed3b976de64418f1a000635e0d6b3898b7"
+    },
+    {
+      "op": "update",
+      "slug": "lead-qualification",
+      "keyword": "lead qualification",
+      "title": "Lead Qualification for Answering Services: What to Ask",
+      "description": "Learn what info your answering service should collect for effective lead qualification and intake, so your team can focus on real business opportunities.",
+      "navigationLabel": "Lead intake process",
+      "eyebrow": "Answering service tips",
+      "firstParagraph": "To qualify leads through an answering service, you need to know exactly what details your team requires to make follow-up decisions. This guide explains which questions to ask callers and what information to collect during intake, so your business can focus on the most promising opportunities and avoid wasting time on unqualified leads.",
+      "approvedSha256": "e1dd02b57ce84da5440a04e6e608a3deae9ffaea688b3ff6447c3030cd2d4fab"
+    }
+  ],
+  "copySha256": "6a163f1526ac31c0f599a63548deaf82c9f7892b40be9362ec8c460ecf696320"
+}
