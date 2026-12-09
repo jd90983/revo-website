@@ -37,8 +37,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lexend+Deca:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/variables.css">
   <link rel="stylesheet" href="/css/interactive-demo.css">
   <link rel="stylesheet" href="/css/home-v3.css">
+  <link rel="stylesheet" href="/css/home-v3-legacy-blocks.css">
 
 <!-- Meta Pixel Code -->
 <script>
@@ -180,6 +182,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <div class="hv3-draft" aria-hidden="true">Draft v3 · for review</div>
 
+<div class="hv3-sheet">
 <header class="hv3-hero">
   <div class="hv3-hero__card">
     <div class="hv3-hero__bg" aria-hidden="true"><img src="/images/home-v3/hero-photo-blur.webp" alt="" fetchpriority="high"></div>
@@ -187,16 +190,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <nav class="hv3-nav" aria-label="Main">
         <div class="hv3-nav__left">
           <a class="hv3-nav__logo" href="/" aria-label="Revo home"><img src="/images/home-v3/hero-revo-logo.svg" alt="Revo"></a>
-          <div class="hv3-nav__links">
+          <div class="hv3-nav__links" id="hv3-nav-links">
             <a class="is-active" href="#product">Product</a>
             <a href="#how-it-works">How it works</a>
             <a href="/industries">Industries <img src="/images/home-v3/hero-frame.svg" alt=""></a>
             <a href="/pricing">Pricing</a>
+            <a class="hv3-nav__links-login" href="https://web.revoapp.ai/">Log in</a>
           </div>
         </div>
         <div class="hv3-nav__right">
           <a class="hv3-nav__login" href="https://web.revoapp.ai/">Log in</a>
           <a class="hv3-btn hv3-btn--primary hv3-btn--md" href="/start">Get started</a>
+          <button class="hv3-nav__menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="hv3-nav-links">
+            <img src="/images/home-v3/icon-menu.svg" alt="">
+          </button>
         </div>
       </nav>
 
@@ -215,20 +222,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </ul>
       </div>
 
-      <div class="hv3-hero__phone"><div class="hv3-phone" style="--w:320px" role="img" aria-label="Revo app, Calls screen"><div class="hv3-phone__screen"><div class="hv3-phone__bar"><span class="hv3-phone__time">9:41</span><img class="hv3-phone__icons" src="/images/home-v3/ios-status.svg" alt=""></div><div class="hv3-phone__app"><img src="/images/home-v3/screen-calls.png" alt="" loading="lazy"></div></div><img class="hv3-phone__frame" src="/images/home-v3/phone-frame.webp" alt="" loading="lazy"></div></div>
-      <div class="hv3-notif" aria-hidden="true">
-        <span class="hv3-mark"><img src="/images/home-v3/hero-ro.svg" alt=""></span>
-        <span class="hv3-notif__text">
-          <span class="hv3-notif__row"><span class="hv3-notif__title">New job booked</span><span class="hv3-notif__time">now</span></span>
-          <span class="hv3-notif__body">AC repair · Tue, 2–4 PM</span>
-        </span>
+      <div class="hv3-hero__visual">
+        <div class="hv3-hero__phone"><div class="hv3-phone" style="--w:320px" role="img" aria-label="Revo app, Calls screen"><div class="hv3-phone__screen"><div class="hv3-phone__bar"><span class="hv3-phone__time">9:41</span><img class="hv3-phone__icons" src="/images/home-v3/ios-status.svg" alt=""></div><div class="hv3-phone__app"><img src="/images/home-v3/screen-calls.png" alt="" loading="lazy"></div></div><img class="hv3-phone__frame" src="/images/home-v3/phone-frame.webp" alt="" loading="lazy"></div></div>
+        <div class="hv3-notif" aria-hidden="true">
+          <span class="hv3-mark"><img src="/images/home-v3/hero-ro.svg" alt=""></span>
+          <span class="hv3-notif__text">
+            <span class="hv3-notif__row"><span class="hv3-notif__title">New job booked</span><span class="hv3-notif__time">now</span></span>
+            <span class="hv3-notif__body">AC repair · Tue, 2–4 PM</span>
+          </span>
+        </div>
+        <button class="hv3-try" type="button" data-audio="/audio/sample-home-services.mp3" aria-label="Play an example call (acted example with a simulated caller)">
+          <span class="hv3-try__label">Try it</span>
+          <img class="hv3-try__arrow" src="/images/home-v3/hero-arrow.svg" alt="">
+          <span class="hv3-try__play"><img src="/images/home-v3/hero-play.svg" alt=""><span class="hv3-try__pause"><span></span><span></span></span></span>
+          <span class="hv3-try__time" hidden></span>
+        </button>
       </div>
-      <button class="hv3-try" type="button" data-audio="/audio/sample-home-services.mp3" aria-label="Play an example call (acted example with a simulated caller)">
-        <span class="hv3-try__label">Try it</span>
-        <img class="hv3-try__arrow" src="/images/home-v3/hero-arrow.svg" alt="">
-        <span class="hv3-try__play"><img src="/images/home-v3/hero-play.svg" alt=""><span class="hv3-try__pause"><span></span><span></span></span></span>
-        <span class="hv3-try__time" hidden></span>
-      </button>
     </div>
   </div>
 </header>
@@ -237,17 +246,58 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <section class="hv3-strip" aria-label="Trades">
     <div class="hv3-wrap hv3-strip__row">
       <span class="hv3-strip__built">Built for</span>
-      <span class="hv3-strip__item"><img src="/images/home-v3/strip-icon-flame.svg" alt="">HVAC</span>
-      <span class="hv3-strip__sep"></span>
-      <span class="hv3-strip__item"><img src="/images/home-v3/strip-icon-droplet.svg" alt="">Plumbing</span>
-      <span class="hv3-strip__sep"></span>
-      <span class="hv3-strip__item"><img src="/images/home-v3/strip-icon-key.svg" alt="">Locksmith</span>
-      <span class="hv3-strip__sep"></span>
-      <span class="hv3-strip__item"><img src="/images/home-v3/strip-icon-roof.svg" alt="">Roofing</span>
-      <span class="hv3-strip__sep"></span>
-      <span class="hv3-strip__item"><img src="/images/home-v3/strip-icon-leaf.svg" alt="">Landscaping</span>
-      <span class="hv3-strip__sep"></span>
-      <span class="hv3-strip__item"><img src="/images/home-v3/strip-icon-wind.svg" alt="">Air Duct Cleaning</span>
+      <div class="hv3-strip__viewport">
+        <div class="hv3-strip__marquee">
+          <div class="hv3-strip__group">
+            <span class="hv3-strip__item"><img src="/images/icons/fa6-solid_fan.svg" alt="">HVAC</span>
+            <span class="hv3-strip__item"><img src="/images/icons/plumbing_.svg" alt="">Plumbing</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa7-solid_key_.svg" alt="">Locksmith</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa6-solid_house_.svg" alt="">Roofing</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa6-solid_tree.svg" alt="">Landscaping</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa6-solid_wind.svg" alt="">Air Duct Cleaning</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa6-solid_plug.svg" alt="">Electrical</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa6-solid_warehouse.svg" alt="">Garage Door</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa7-solid_tools.svg" alt="">Handyman</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa7-solid_bug.svg" alt="">Pest Control</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa6-solid_truck-pickup.svg" alt="">Towing</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa6-solid_paint-roller.svg" alt="">Painting</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa6-solid_water.svg" alt="">Pool Services</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa6-solid_broom.svg" alt="">Maid &amp; Cleaning</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa6-solid_dumpster.svg" alt="">Junk Removal</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa7-solid_snowplow.svg" alt="">Snow Removal</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa6-solid_house-chimney-window.svg" alt="">Window Cleaning</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa6-solid_faucet-drip.svg" alt="">Pressure Washing</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa6-solid_fire-burner.svg" alt="">Chimney Sweep</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa6-solid_solar-panel.svg" alt="">Solar Installation</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa6-solid_alarm.svg" alt="">Alarm &amp; Security</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa6-solid_store.svg" alt="">Appliance Repair</span>
+          </div>
+          <div class="hv3-strip__group" aria-hidden="true">
+            <span class="hv3-strip__item"><img src="/images/icons/fa6-solid_fan.svg" alt="">HVAC</span>
+            <span class="hv3-strip__item"><img src="/images/icons/plumbing_.svg" alt="">Plumbing</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa7-solid_key_.svg" alt="">Locksmith</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa6-solid_house_.svg" alt="">Roofing</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa6-solid_tree.svg" alt="">Landscaping</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa6-solid_wind.svg" alt="">Air Duct Cleaning</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa6-solid_plug.svg" alt="">Electrical</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa6-solid_warehouse.svg" alt="">Garage Door</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa7-solid_tools.svg" alt="">Handyman</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa7-solid_bug.svg" alt="">Pest Control</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa6-solid_truck-pickup.svg" alt="">Towing</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa6-solid_paint-roller.svg" alt="">Painting</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa6-solid_water.svg" alt="">Pool Services</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa6-solid_broom.svg" alt="">Maid &amp; Cleaning</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa6-solid_dumpster.svg" alt="">Junk Removal</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa7-solid_snowplow.svg" alt="">Snow Removal</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa6-solid_house-chimney-window.svg" alt="">Window Cleaning</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa6-solid_faucet-drip.svg" alt="">Pressure Washing</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa6-solid_fire-burner.svg" alt="">Chimney Sweep</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa6-solid_solar-panel.svg" alt="">Solar Installation</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa6-solid_alarm.svg" alt="">Alarm &amp; Security</span>
+            <span class="hv3-strip__item"><img src="/images/icons/fa6-solid_store.svg" alt="">Appliance Repair</span>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -309,11 +359,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p class="hv3-lead">Same caller, same question. One sounds like a phone tree. The other sounds like your front desk.</p>
       </div>
       <div class="hv3-hear__picker">
-        <div class="hv3-hear__menu" role="group" aria-label="Pick a trade"><button class="hv3-trade-btn" type="button" aria-pressed="true" data-name="HVAC" data-banner="/images/home-v3/hear-banner-hvac.webp"><span class="hv3-trade-btn__icon"><img class="off" src="/images/home-v3/strip-icon-flame.svg" alt=""><img class="on" src="/images/home-v3/strip-icon-flame.svg" alt=""></span>HVAC</button><button class="hv3-trade-btn" type="button" aria-pressed="false" data-name="Plumbing" data-banner="/images/home-v3/trade-plumbing.webp"><span class="hv3-trade-btn__icon"><img class="off" src="/images/home-v3/strip-icon-droplet.svg" alt=""><img class="on" src="/images/home-v3/strip-icon-droplet.svg" alt=""></span>Plumbing</button><button class="hv3-trade-btn" type="button" aria-pressed="false" data-name="Locksmith" data-banner="/images/home-v3/trade-locksmith.webp"><span class="hv3-trade-btn__icon"><img class="off" src="/images/home-v3/strip-icon-key.svg" alt=""><img class="on" src="/images/home-v3/strip-icon-key.svg" alt=""></span>Locksmith</button><button class="hv3-trade-btn" type="button" aria-pressed="false" data-name="Roofing" data-banner="/images/home-v3/trade-roofing.webp"><span class="hv3-trade-btn__icon"><img class="off" src="/images/home-v3/strip-icon-roof.svg" alt=""><img class="on" src="/images/home-v3/strip-icon-roof.svg" alt=""></span>Roofing</button><button class="hv3-trade-btn" type="button" aria-pressed="false" data-name="Landscaping" data-banner="/images/home-v3/trade-landscaping.webp"><span class="hv3-trade-btn__icon"><img class="off" src="/images/home-v3/strip-icon-leaf.svg" alt=""><img class="on" src="/images/home-v3/strip-icon-leaf.svg" alt=""></span>Landscaping</button><button class="hv3-trade-btn" type="button" aria-pressed="false" data-name="Air Duct Cleaning" data-banner="/images/home-v3/trade-air-duct-cleaning.webp"><span class="hv3-trade-btn__icon"><img class="off" src="/images/home-v3/strip-icon-wind.svg" alt=""><img class="on" src="/images/home-v3/strip-icon-wind.svg" alt=""></span>Air Duct Cleaning</button></div>
-        <div class="hv3-voice" data-voice="revo" data-revo="/audio/revo-voice-ab-revo.mp3" data-robot="/audio/revo-voice-ab-generic.mp3">
+        <div class="hv3-hear__menu" role="group" aria-label="Pick a trade"><button class="hv3-trade-btn" type="button" aria-pressed="true" data-name="HVAC" data-banner="/images/home-v3/hear-banner-hvac.webp" data-revo="/audio/hear/revo-hvac.mp3" data-robot="/audio/hear/robot-hvac.mp3"><span class="hv3-trade-btn__icon"><img class="off" src="/images/home-v3/strip-icon-flame.svg" alt=""><img class="on" src="/images/home-v3/strip-icon-flame.svg" alt=""></span>HVAC</button><button class="hv3-trade-btn" type="button" aria-pressed="false" data-name="Plumbing" data-banner="/images/home-v3/hear-banner-plumbing.webp" data-revo="/audio/hear/revo-plumbing.mp3" data-robot="/audio/hear/robot-plumbing.mp3"><span class="hv3-trade-btn__icon"><img class="off" src="/images/home-v3/strip-icon-droplet.svg" alt=""><img class="on" src="/images/home-v3/strip-icon-droplet.svg" alt=""></span>Plumbing</button><button class="hv3-trade-btn" type="button" aria-pressed="false" data-name="Locksmith" data-banner="/images/home-v3/hear-banner-locksmith.webp" data-revo="/audio/hear/revo-locksmith.mp3" data-robot="/audio/hear/robot-locksmith.mp3"><span class="hv3-trade-btn__icon"><img class="off" src="/images/home-v3/strip-icon-key.svg" alt=""><img class="on" src="/images/home-v3/strip-icon-key.svg" alt=""></span>Locksmith</button><button class="hv3-trade-btn" type="button" aria-pressed="false" data-name="Roofing" data-banner="/images/home-v3/hear-banner-roofing.webp" data-revo="/audio/hear/revo-roofing.mp3" data-robot="/audio/hear/robot-roofing.mp3"><span class="hv3-trade-btn__icon"><img class="off" src="/images/home-v3/strip-icon-roof.svg" alt=""><img class="on" src="/images/home-v3/strip-icon-roof.svg" alt=""></span>Roofing</button><button class="hv3-trade-btn" type="button" aria-pressed="false" data-name="Landscaping" data-banner="/images/home-v3/hear-banner-landscaping.webp" data-revo="/audio/hear/revo-landscaping.mp3" data-robot="/audio/hear/robot-landscaping.mp3"><span class="hv3-trade-btn__icon"><img class="off" src="/images/home-v3/strip-icon-leaf.svg" alt=""><img class="on" src="/images/home-v3/strip-icon-leaf.svg" alt=""></span>Landscaping</button><button class="hv3-trade-btn" type="button" aria-pressed="false" data-name="Air Duct Cleaning" data-banner="/images/home-v3/hear-banner-air-duct-cleaning.webp" data-revo="/audio/hear/revo-air-duct-cleaning.mp3" data-robot="/audio/hear/robot-air-duct-cleaning.mp3"><span class="hv3-trade-btn__icon"><img class="off" src="/images/home-v3/strip-icon-wind.svg" alt=""><img class="on" src="/images/home-v3/strip-icon-wind.svg" alt=""></span>Air Duct Cleaning</button></div>
+        <div class="hv3-voice" data-voice="revo" data-revo="/audio/hear/revo-hvac.mp3" data-robot="/audio/hear/robot-hvac.mp3">
           <div class="hv3-voice__banner">
             <img class="bg" src="/images/home-v3/hear-banner-hvac.webp" alt="" loading="lazy">
-            <button class="hv3-voice__toggle" type="button" aria-pressed="true" aria-label="Revo voice on. Switch to the robot voice"><span class="robot">Robot voice</span><img src="/images/home-v3/hear-switch.svg" alt=""><span class="revo">Revo</span></button>
+            <button class="hv3-voice__toggle" type="button" aria-pressed="true" aria-label="Revo voice on. Switch to the robot voice"><span class="robot">Robot voice</span><span class="hv3-switch" aria-hidden="true"><span class="hv3-switch__knob"></span></span><span class="revo">Revo</span></button>
             <p class="hv3-voice__title">HVAC</p>
           </div>
           <div class="hv3-voice__profile"><span class="hv3-mark"><img src="/images/home-v3/hear-ro.svg" alt=""></span></div>
@@ -721,7 +771,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <img class="hv3-demo-frame" src="/images/home-v3/phone-frame.webp" alt="" aria-hidden="true">
 </div>
         <div class="hv3-explore__copy rv-demo__text">
-          <div>
+          <div class="hv3-explore__intro">
             <p class="hv3-kicker" style="margin-bottom:16px">EXPLORE THE APP</p>
             <h2 id="hv3-explore-title">See what you'd see between jobs. <span class="hv3-blue">Tap around.</span></h2>
             <p class="hv3-lead" style="margin-top:16px">This is the Revo dashboard, with real screens and sample data from a locksmith business. Open a call, check who's on the team, flip a job type on or off. Nothing here is connected to a real account.</p>
@@ -797,7 +847,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
         <div class="hv3-handles">
           <div class="hv3-handles__head"><span class="hv3-mark"><img src="/images/home-v3/trades-ro.svg" alt=""></span>How Revo handles it</div>
-          <ol data-steps><li><b>1</b>Flags a no-heat emergency</li><li><b>2</b>Collects the address</li><li><b>3</b>Books the first open slot</li></ol>
+          <ol data-steps><li class="is-active"><b>1</b>Flags a no-heat emergency</li><li><b>2</b>Collects the address</li><li><b>3</b>Books the first open slot</li></ol>
         </div>
         <div class="hv3-pick" role="group" aria-label="Pick your trade">
           <h3>Pick your trade</h3>
@@ -817,7 +867,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="hv3-pricing__row">
         <div class="hv3-pricing__copy">
           <span class="hv3-promo"><b>50% OFF</b>Launch price</span>
-          <h2 class="hv3-price" id="hv3-pricing-title"><span class="from">Plans from</span><span class="amt">$87.50</span><span class="per">/month</span></h2>
+          <h2 class="hv3-price" id="hv3-pricing-title"><span class="from">Plans from </span><span class="amt">$87.50</span><span class="per">/month</span></h2>
           <p class="hv3-price-terms">for your first 3 months, then $175/month</p>
           <p class="desc">Simple monthly plans for a solo tech, a crew or multiple locations. Launch pricing, details on the pricing page.</p>
           <a class="hv3-btn hv3-btn--inverse hv3-btn--lg" href="/pricing">See pricing <img src="/images/home-v3/icon-send-dark.svg" alt=""></a>
@@ -837,34 +887,85 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </section>
 
-  <section class="hv3-sample" aria-labelledby="hv3-sample-title">
-    <div class="hv3-wrap">
-      <div class="hv3-sample__head">
-        <p class="hv3-kicker">HEAR A SAMPLE CALL</p>
-        <h2 id="hv3-sample-title">Listen to a Real Conversation <span class="hv3-blue">Powered by Revo</span></h2>
-        <p class="hv3-lead">Experience how natural and human-like Revo’s AI sounds in real home-service calls.<br>See how Revo handles tone, urgency, and customer needs with effortless, professional responses. Choose a sample to hear it in action.</p>
-      </div>
-      <div class="hv3-sample__card">
-        <div class="hv3-sample__media">
-          <div class="hv3-sample__photo"><img src="/images/home-v3/sample-plumber.webp" alt="" loading="lazy"></div>
-          <div class="hv3-sample__tabs" role="tablist" aria-label="Sample calls">
-            <button class="hv3-sample__tab" role="tab" aria-selected="true" data-key="home" aria-label="Home services"><img src="/images/home-v3/sample-fa7-solid-home-lg.svg" alt=""></button>
-            <button class="hv3-sample__tab" role="tab" aria-selected="false" data-key="wrench" aria-label="Plumbing"><img src="/images/home-v3/sample-fa7-solid-wrench.svg" alt=""></button>
-            <button class="hv3-sample__tab" role="tab" aria-selected="false" data-key="hammer" aria-label="Legal services"><img src="/images/home-v3/sample-fa7-solid-legal.svg" alt=""></button>
-            <button class="hv3-sample__tab" role="tab" aria-selected="false" data-key="key" aria-label="Locksmith"><img src="/images/home-v3/sample-fa7-solid-key.svg" alt=""></button>
-            <button class="hv3-sample__tab" role="tab" aria-selected="false" data-key="shield" aria-label="Cybersecurity"><img src="/images/home-v3/sample-fa7-solid-shield-alt.svg" alt=""></button>
-          </div>
+  <!-- Legacy Hear a Sample card (from previous home) -->
+  <section class="hear-sample-section animate-in" id="hear-sample" aria-labelledby="hear-sample-title">
+    <div class="hear-sample-container">
+      <div class="hear-sample-header">
+        <p class="hear-sample-tagline">Hear a Sample Call</p>
+        <h2 class="hear-sample-title" id="hear-sample-title">Listen to a Real Conversation <span class="hear-sample-title-highlight">Powered by Revo</span></h2>
+        <div class="hear-sample-description">
+          <p>Experience how natural and human-like Revo’s AI sounds in real home-service calls. See how Revo handles tone, urgency, and customer needs with effortless, professional responses. Choose a sample to hear it in action.</p>
         </div>
-        <div class="hv3-sample__chat">
-          <h3 data-title>Home Services Pros</h3>
-          <div class="hv3-transcript" aria-live="polite"></div>
-          <div>
-            <div class="hv3-player">
-              <button class="hv3-player__play" type="button" aria-label="Play sample call"><img src="/images/home-v3/sample-fa7-solid-circle-play.svg" alt=""><span class="pause"><span></span><span></span></span></button>
-              <div class="hv3-player__bar"><span class="cur">0:00</span><span class="hv3-player__track"><i></i></span><span class="dur">0:00</span></div>
-              <label class="hv3-player__vol"><img src="/images/home-v3/sample-fa7-solid-volume-high.svg" alt=""><input type="range" min="0" max="1" step="0.05" value="0.7" aria-label="Volume"></label>
+      </div>
+
+      <div class="hear-sample-card">
+        <div class="hear-sample-mobile-icons">
+          <button class="hear-sample-icon-btn hear-sample-icon-btn-active" type="button" aria-label="Home Services" data-sample="home">
+            <img src="/images/icons/fa7-solid_home-lg.svg" alt="" class="hear-sample-icon-img" width="24" height="24" loading="lazy">
+          </button>
+          <button class="hear-sample-icon-btn" type="button" aria-label="Locksmith" data-sample="key">
+            <img src="/images/icons/fa7-solid_key.svg" alt="" class="hear-sample-icon-img" width="24" height="24" loading="lazy">
+          </button>
+        </div>
+        <div class="hear-sample-card-content">
+          <div class="hear-sample-left-panel">
+            <div class="hear-sample-image-container">
+              <img src="/images/hear-a-sample-call/home_service_pros_sample_call.webp" alt="Home Services Pros" class="hear-sample-professional-image" loading="lazy" width="400" height="600">
+              <div class="hear-sample-service-icons-menu">
+                <button class="hear-sample-icon-btn hear-sample-icon-btn-active" type="button" aria-label="Home Services">
+                  <img src="/images/icons/fa7-solid_home-lg.svg" alt="" class="hear-sample-icon-img" width="24" height="24" loading="lazy">
+                </button>
+                <button class="hear-sample-icon-btn" type="button" aria-label="Locksmith">
+                  <img src="/images/icons/fa7-solid_key.svg" alt="" class="hear-sample-icon-img" width="24" height="24" loading="lazy">
+                </button>
+              </div>
             </div>
-            <p class="hv3-sample__note">Example scenario. Acted example with a simulated caller.</p>
+          </div>
+
+          <div class="hear-sample-right-panel">
+            <h3 class="hear-sample-professional-label">Home Services Pros</h3>
+            <div class="hear-sample-chat">
+              <div class="hear-sample-summary-card">
+                <div class="hear-sample-summary-section">
+                  <p class="hear-sample-summary-label">Customer Issue:</p>
+                  <p class="hear-sample-summary-issue">Customer issue description</p>
+                </div>
+                <div class="hear-sample-summary-section">
+                  <p class="hear-sample-summary-label">Revo Action:</p>
+                  <ul class="hear-sample-summary-actions">
+                    <li>Greets professionally</li>
+                    <li>Shows empathy</li>
+                    <li>Collects job details</li>
+                    <li>Schedules service</li>
+                  </ul>
+                </div>
+                <div class="hear-sample-summary-section">
+                  <p class="hear-sample-summary-label">Why it matters:</p>
+                  <p class="hear-sample-summary-why">Revo handles urgent home service calls with clarity and confidence.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="hear-sample-audio-player">
+              <button class="hear-sample-play-button" type="button" aria-label="Play audio">
+                <img src="/images/icons/play.svg" alt="" class="hear-sample-play-icon" width="24" height="24" loading="lazy">
+              </button>
+              <div class="hear-sample-progress-container">
+                <span class="hear-sample-time">0:00</span>
+                <div class="hear-sample-progress-bar">
+                  <div class="hear-sample-progress-fill"></div>
+                  <div class="hear-sample-progress-handle"></div>
+                </div>
+                <span class="hear-sample-time">0:00</span>
+              </div>
+              <div class="hear-sample-volume-control">
+                <img src="/images/icons/volume_high.svg" alt="" class="hear-sample-volume-icon" width="24" height="24" loading="lazy">
+                <div class="hear-sample-volume-slider">
+                  <div class="hear-sample-volume-fill"></div>
+                  <div class="hear-sample-volume-handle"></div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -908,7 +1009,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </section>
 </main>
+</div>
 
+<div class="hv3-foot-pin">
 <footer class="hv3-foot">
   <div class="hv3-wrap">
     <div class="hv3-foot__top">
@@ -924,10 +1027,56 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="hv3-foot__legal"><a href="/privacy-policy">Privacy</a><a href="/terms-of-service">Terms</a><a href="tel:+18445231919">Support</a><a href="/privacy-choices">Your Privacy Choices</a></div>
     </div>
   </div>
-  <div class="hv3-foot__mark" aria-hidden="true"><img src="/images/home-v3/footer-revo-logo1.svg" alt="" loading="lazy"></div>
+  <!-- Mobbin-style stage; each letter is its own path set (same viewBox) so stagger has no clip seams -->
+  <div class="hv3-foot__stage" aria-hidden="true">
+    <div class="hv3-foot__space"></div>
+    <div class="hv3-foot__mark">
+      <div class="hv3-foot__letters">
+        <span class="hv3-foot__letter" data-letter="r">
+          <svg class="hv3-foot__mark-svg" viewBox="0 0 1440 415.385" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMax meet">
+            <g opacity="0.1">
+              <path d="M213.851 47.297C213.851 69.389 198.52 88.559 176.921 93.3844C119.806 106.153 82.2503 149.073 82.2503 208.438V372.566C82.2503 395.232 63.8428 413.598 41.1252 413.598C18.4077 413.598 0 395.216 0 372.566V208.438C0 96.191 61.9675 22.0871 156.276 1.14434C185.82 -5.42078 213.851 17.0976 213.851 47.297Z" fill="#F4F6F8"/>
+            </g>
+          </svg>
+        </span>
+        <span class="hv3-foot__letter" data-letter="e">
+          <svg class="hv3-foot__mark-svg" viewBox="0 0 1440 415.385" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMax meet">
+            <g opacity="0.1">
+              <path d="M313.717 275.506C325.281 295.447 341.04 312.648 359.925 323.76C383.416 337.596 411.578 343.717 438.672 340.041C449.825 338.531 460.731 335.462 471.111 331.129C498.286 319.755 518.391 301.619 530.843 279.625C539.908 263.607 559.611 256.943 576.674 263.902C597.595 272.453 606.185 297.729 594.323 316.932C565.634 363.347 518.469 398.52 458.313 410.518C383.054 425.535 305.426 395.484 259.399 334.214C178.563 226.629 216.53 81.8838 326.532 26.0313C431.121 -27.0641 558.988 21.7804 604.325 129.76C609.06 141.052 603.632 154.035 592.265 158.63C556.177 173.205 522.798 187.172 485.769 202.666C447.9 218.504 390.753 242.779 356.208 257.468C339.807 264.444 320.84 256.878 313.783 240.53C306.693 224.085 314.408 205.046 330.957 198.12L510.475 123.031C510.475 123.031 510.558 122.933 510.508 122.883C476.474 80.7351 424.59 67.4082 369.943 90.2709C328.572 107.57 294.257 146.748 292.315 192.802C291.147 220.277 299.043 250.115 313.75 275.49L313.717 275.506Z" fill="#F4F6F8"/>
+            </g>
+          </svg>
+        </span>
+        <span class="hv3-foot__letter" data-letter="v">
+          <svg class="hv3-foot__mark-svg" viewBox="0 0 1440 415.385" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMax meet">
+            <g opacity="0.1">
+              <path d="M816.595 330.858L702.48 31.5054C696.411 15.585 681.111 5.06442 664.038 5.06442H606.032L743.755 366.671C754.925 396.001 783.088 415.385 814.537 415.385C825.706 415.385 836.451 412.923 846.171 408.458L816.66 330.858H816.595Z" fill="#F4F6F8"/>
+              <path d="M971.622 5.06442C954.545 5.06442 939.245 15.585 933.175 31.5054L835.989 286.758C832.5 295.932 832.421 306.059 835.758 315.299L865.108 396.181C878.266 384.692 884.682 369.166 891.886 350.258L1023.04 5.06442H971.622Z" fill="#F4F6F8"/>
+            </g>
+          </svg>
+        </span>
+        <span class="hv3-foot__letter" data-letter="o">
+          <svg class="hv3-foot__mark-svg" viewBox="0 0 1440 415.385" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMax meet">
+            <g opacity="0.1">
+              <path d="M1293.23 208.152C1293.23 243.95 1263.93 273.228 1228.15 273.228C1192.37 273.228 1163.08 243.934 1163.08 208.152C1163.08 172.371 1192.37 143.077 1228.15 143.077C1263.93 143.077 1293.23 172.371 1293.23 208.152Z" fill="url(#hv3FootO0)"/>
+              <path d="M1436.25 218.749C1421.88 213.042 1408.86 204.157 1398.24 192.543L1391.96 185.661C1380.01 172.59 1365 162.978 1348.51 157.469C1353.59 172.955 1356.29 189.846 1356.29 207.631C1356.29 223.431 1354.19 238.47 1350.23 252.433C1359.38 268.945 1363.92 287.805 1363.05 306.964L1362.64 316.278C1361.98 331.201 1364.58 345.942 1370.09 359.525C1408.37 323.922 1433.28 274.123 1436.25 218.749Z" fill="url(#hv3FootO1)"/>
+              <path d="M1362.64 316.278L1363.05 306.964C1363.92 287.789 1359.38 268.945 1350.23 252.434C1334.8 306.964 1290.69 344.768 1228.95 344.768C1152.21 344.768 1099.98 285.175 1099.98 207.632C1099.98 130.088 1149.68 73.5069 1223.34 70.6283C1204.06 58.8983 1181.35 53.7365 1158.68 56.2015L1149.42 57.2105C1130.94 59.2126 1112.44 56.1683 1095.78 48.6406C1050.32 86.8085 1021.3 143.986 1021.3 207.632C1021.3 321.821 1114.72 415.263 1228.93 415.263C1283.31 415.263 1332.98 394.07 1370.09 359.542C1364.59 345.942 1361.98 331.218 1362.64 316.295V316.278Z" fill="#F4F6F8"/>
+              <path d="M1149.42 57.2105L1158.68 56.2011C1181.36 53.736 1204.06 58.8978 1223.34 70.6278C1225.19 70.5618 1227.06 70.4954 1228.94 70.4954C1288.52 70.4954 1331.67 106.165 1348.5 157.469C1364.99 162.978 1380 172.59 1391.94 185.661L1398.23 192.543C1408.85 204.157 1421.88 213.058 1436.23 218.749C1436.43 215.06 1436.53 211.354 1436.53 207.631C1436.54 93.426 1343.12 4.16832e-08 1228.93 4.16832e-08C1178.37 4.16832e-08 1131.9 18.3146 1095.78 48.6402C1112.42 56.1845 1130.94 59.2288 1149.42 57.2105Z" fill="url(#hv3FootO2)"/>
+            </g>
+            <defs>
+              <linearGradient id="hv3FootO0" x1="1193.06" y1="248.202" x2="1213" y2="158.526" gradientUnits="userSpaceOnUse"><stop stop-color="#0F328C"/><stop offset="1" stop-color="#0F5AD7"/></linearGradient>
+              <linearGradient id="hv3FootO1" x1="1377.69" y1="348.462" x2="1297.64" y2="304.584" gradientUnits="userSpaceOnUse"><stop stop-color="#0F328C"/><stop offset="1" stop-color="#0F5AD7"/></linearGradient>
+              <linearGradient id="hv3FootO2" x1="1375.38" y1="175.385" x2="1250.77" y2="2.08319e-05" gradientUnits="userSpaceOnUse"><stop stop-color="#0F328C"/><stop offset="1" stop-color="#0F5AD7"/></linearGradient>
+            </defs>
+          </svg>
+        </span>
+      </div>
+    </div>
+  </div>
 </footer>
+</div>
 
 <script src="/js/hear-sample-config.js" defer></script>
+<script src="/js/hear-sample.js" defer></script>
 <script src="/js/interactive-demo.js" defer></script>
 <script src="/js/home-v3.js" defer></script>
 <!-- AGENT-26 Revo web chat (opt-in widget) -->

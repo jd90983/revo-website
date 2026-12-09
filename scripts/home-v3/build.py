@@ -64,18 +64,18 @@ wave_off = [17, 14, 6, 9, 17, 20, 20, 16, 10, 3, 5, 5, 3, 8, 10]
 wave = ''.join(f'<i style="height:{h}px"></i>' for h in wave_on) + ''.join(f'<i class="off" style="height:{h}px"></i>' for h in wave_off)
 
 TRADES = [
-    # key, name, banner/photo, quote, steps  (copy from the Figma "Trade Showcase" variants)
-    ('flame', 'HVAC', 'hear-banner-hvac.webp', 'trade-hvac.webp', '“It’s 30 degrees out and our furnace just quit.”',
+    # key, name, audio slug, hear banner, showcase photo, quote, steps
+    ('flame', 'HVAC', 'hvac', 'hear-banner-hvac.webp', 'trade-hvac.webp', '“It’s 30 degrees out and our furnace just quit.”',
      ['Flags a no-heat emergency', 'Collects the address', 'Books the first open slot']),
-    ('droplet', 'Plumbing', 'trade-plumbing.webp', 'trade-plumbing.webp', '“There’s water coming through the kitchen ceiling.”',
+    ('droplet', 'Plumbing', 'plumbing', 'hear-banner-plumbing.webp', 'trade-plumbing.webp', '“There’s water coming through the kitchen ceiling.”',
      ['Treats it as an active leak', 'Gets the address', 'Sends it to your on-call plumber']),
-    ('key', 'Locksmith', 'trade-locksmith.webp', 'trade-locksmith.webp', '“I’m locked out of my house and it’s 11 PM.”',
+    ('key', 'Locksmith', 'locksmith', 'hear-banner-locksmith.webp', 'trade-locksmith.webp', '“I’m locked out of my house and it’s 11 PM.”',
      ['Confirms the address', 'Quotes your after-hours rate', 'Dispatches the closest tech']),
-    ('roof', 'Roofing', 'trade-roofing.webp', 'trade-roofing.webp', '“A storm took some shingles off. Can someone look?”',
+    ('roof', 'Roofing', 'roofing', 'hear-banner-roofing.webp', 'trade-roofing.webp', '“A storm took some shingles off. Can someone look?”',
      ['Collects the address', 'Collects the damage details', 'Books an inspection']),
-    ('leaf', 'Landscaping', 'trade-landscaping.webp', 'trade-landscaping.webp', '“Can I get a quote for weekly mowing and spring cleanup?”',
+    ('leaf', 'Landscaping', 'landscaping', 'hear-banner-landscaping.webp', 'trade-landscaping.webp', '“Can I get a quote for weekly mowing and spring cleanup?”',
      ['Qualifies the lead: lot size, services and timing', 'Books an on-site estimate']),
-    ('wind', 'Air Duct Cleaning', 'trade-air-duct-cleaning.webp', 'trade-air-duct-cleaning.webp', '“How much to clean the ducts in a 3-bedroom house?”',
+    ('wind', 'Air Duct Cleaning', 'air-duct-cleaning', 'hear-banner-air-duct-cleaning.webp', 'trade-air-duct-cleaning.webp', '“How much to clean the ducts in a 3-bedroom house?”',
      ['Shares your price range', 'Asks about vents and pets', 'Books the visit']),
 ]
 
@@ -85,15 +85,16 @@ def esc(s):
 
 
 hear_trades = ''.join(
-    f'<button class="hv3-trade-btn" type="button" aria-pressed="{"true" if i == 0 else "false"}" data-name="{n}" data-banner="{A}{banner}">'
+    f'<button class="hv3-trade-btn" type="button" aria-pressed="{"true" if i == 0 else "false"}" data-name="{n}" '
+    f'data-banner="{A}{banner}" data-revo="/audio/hear/revo-{slug}.mp3" data-robot="/audio/hear/robot-{slug}.mp3">'
     f'<span class="hv3-trade-btn__icon"><img class="off" src="{A}strip-icon-{k}.svg" alt=""><img class="on" src="{A}strip-icon-{k}.svg" alt=""></span>{n}</button>'
-    for i, (k, n, banner, _p, _q, _s) in enumerate(TRADES))
+    for i, (k, n, slug, banner, _p, _q, _s) in enumerate(TRADES))
 
 pick_trades = ''.join(
     f'<button class="hv3-pick__btn" type="button" aria-pressed="{"true" if i == 0 else "false"}" data-photo="{A}{p}" data-quote="{esc(q)}" data-steps="{esc(json.dumps(s, ensure_ascii=False))}">'
     f'<span class="ic"><img class="off" src="{A}strip-icon-{k}.svg" alt=""><img class="on" src="{A}strip-icon-{k}.svg" alt=""></span>'
     f'<span class="l">{n}</span><span class="go"><img src="{A}trades-icon-arrow.svg" alt=""></span></button>'
-    for i, (k, n, _b, p, q, s) in enumerate(TRADES))
+    for i, (k, n, _slug, _b, p, q, s) in enumerate(TRADES))
 # Selected state: the same trade icon in white (CSS filter), as in the Figma selected variant.
 
 
@@ -144,8 +145,10 @@ def page(head_meta, body_html):
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lexend+Deca:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/variables.css">
   <link rel="stylesheet" href="/css/interactive-demo.css">
   <link rel="stylesheet" href="/css/home-v3.css">
+  <link rel="stylesheet" href="/css/home-v3-legacy-blocks.css">
 
 {meta_pixel}
 
@@ -158,6 +161,7 @@ def page(head_meta, body_html):
 <!-- End Google Tag Manager (noscript) -->
 {body_html}
 <script src="/js/hear-sample-config.js" defer></script>
+<script src="/js/hear-sample.js" defer></script>
 <script src="/js/interactive-demo.js" defer></script>
 <script src="/js/home-v3.js" defer></script>
 <!-- AGENT-26 Revo web chat (opt-in widget) -->
