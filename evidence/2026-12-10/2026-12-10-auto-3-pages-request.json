@@ -1,0 +1,49 @@
+{
+  "batchId": "2026-12-10-auto-3-pages",
+  "date": "2026-12-10",
+  "approver": "Jorge Perez (owner)",
+  "slack": {
+    "keywordsTs": "n8n-exec-171883-keywords@2026-12-10T17:08:23.429Z",
+    "copyTs": "n8n-exec-171883-copy@2026-12-10T17:28:51.529Z"
+  },
+  "comments": {
+    "keywords": "",
+    "copy": ""
+  },
+  "pages": [
+    {
+      "op": "update",
+      "slug": "ai-phone-assistant",
+      "keyword": "ai phone assistant for business",
+      "title": "AI Phone Assistant for Business: The Home Service Advantage",
+      "description": "Learn how an AI phone assistant for business can handle calls, book appointments, and support your home service team with every customer interaction.",
+      "navigationLabel": "Benefits for Your Team",
+      "eyebrow": "Home Service Solutions",
+      "firstParagraph": "An AI phone assistant for business is built to answer every call your home service company receives, following your script and guidelines. It can schedule appointments, send follow-up texts, and log call summaries, so you never miss a lead. This guide shows how an AI phone assistant for business fits into your operations and supports your staff.",
+      "approvedSha256": "c6b01da0cac7cbc670184edb781d13ea5c8b2fd5ee8f31c31d05a5a13433c675"
+    },
+    {
+      "op": "update",
+      "slug": "answering-service-free-trial",
+      "keyword": "answering service free trial",
+      "title": "Answering service free trial: how to test before you commit",
+      "description": "Learn how to use an answering service free trial to see if it fits your business. Find out what’s included, what to look for, and how to decide.",
+      "navigationLabel": "How trials work",
+      "eyebrow": "For home service business owners",
+      "firstParagraph": "If you’re considering an answering service free trial, it’s important to know the difference between a demo, a limited-time trial, and a continuing free tier. This guide explains what each option means, what you can expect from them, and how to use a trial to decide if an answering service is right for your business.",
+      "approvedSha256": "082857c9d4c494bf1386dc91068279710fa38c86c04a19276f38350b216cd39e"
+    },
+    {
+      "op": "update",
+      "slug": "painter-answering-service",
+      "keyword": "painter answering service",
+      "title": "Painter Answering Service: Never Miss an Estimate Call",
+      "description": "Learn how a painter answering service can handle your calls and book estimate appointments while you're on the job, so you never miss new work.",
+      "navigationLabel": "Benefits for Painters",
+      "eyebrow": "For Busy Painting Contractors",
+      "firstParagraph": "If you run a painting business, you know it's easy to miss calls when you're on a ladder or working on a project. A painter answering service can answer those calls, gather the details from potential clients, and book estimate appointments for you, so you keep your schedule full without stepping away from the job.",
+      "approvedSha256": "e6ebb8338b4aa5e104fd3925e64c6e11396a545cba97020ae2ea2ee4f471fd0d"
+    }
+  ],
+  "copySha256": "6cb41b86b7801c44a4ce87a8809f06503b1af7b3a16ae5c96a793a1a7619d498"
+}
