@@ -1628,5 +1628,20 @@
       "updated painter-answering-service; back to draft until re-approved",
       "approved painter-answering-service"
     ]
+  },
+  {
+    "batchId": "2026-12-10-ctr-titles-zanus-pricing",
+    "batchHash": "sha256:35843e42a0fb7d9905afc8a2dcd08aa5f302407ae3196d8095f40cb2c0f2f65d",
+    "source": {
+      "kind": "owner-authorized-pr-preparation",
+      "reference": "Jorge Pérez approved the new titles and meta descriptions in chat on December 10, 2026 (\"ok, hazlo\"); only title, description and the article H1 change"
+    },
+    "appliedAt": "2026-12-10",
+    "changes": [
+      "updated zanus-ai-receptionist; back to draft until re-approved",
+      "approved zanus-ai-receptionist",
+      "updated virtual-receptionist-pricing; back to draft until re-approved",
+      "approved virtual-receptionist-pricing"
+    ]
   }
 ]

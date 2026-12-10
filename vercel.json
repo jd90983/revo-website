@@ -2550,6 +2550,46 @@
       "destination": "/home-draft.html"
     },
     {
+      "source": "/v3/pricing",
+      "destination": "/v3-pricing.html"
+    },
+    {
+      "source": "/v3/industries",
+      "destination": "/v3-industries.html"
+    },
+    {
+      "source": "/v3/industries/hvac",
+      "destination": "/v3-industries-hvac.html"
+    },
+    {
+      "source": "/v3/industries/plumbing",
+      "destination": "/v3-industries-plumbing.html"
+    },
+    {
+      "source": "/v3/industries/locksmith",
+      "destination": "/v3-industries-locksmith.html"
+    },
+    {
+      "source": "/v3/industries/roofing",
+      "destination": "/v3-industries-roofing.html"
+    },
+    {
+      "source": "/v3/industries/landscaping",
+      "destination": "/v3-industries-landscaping.html"
+    },
+    {
+      "source": "/v3/industries/air-duct-cleaning",
+      "destination": "/v3-industries-air-duct-cleaning.html"
+    },
+    {
+      "source": "/v3/industries/electrical",
+      "destination": "/v3-industries-electrical.html"
+    },
+    {
+      "source": "/v3/industries/pest-control",
+      "destination": "/v3-industries-pest-control.html"
+    },
+    {
       "source": "/industry_construction",
       "destination": "/industry_construction.html"
     },
