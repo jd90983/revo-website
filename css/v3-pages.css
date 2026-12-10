@@ -1,0 +1,174 @@
+/* Revo v3 inner pages (pricing, industries, trade pages). Builds on css/home-v3.css: same tokens, buttons,
+   nav, panels and footer. Test pages under /v3/, Dec 2026. */
+
+/* Page hero: the home hero card, shorter, with a centered or left headline */
+.v3-hero { padding: 16px 16px 0; }
+.v3-hero__card { position: relative; padding: 20px 48px 88px; border-radius: 40px; background: var(--dark); overflow: hidden; }
+.v3-hero__bg { position: absolute; inset: 0; overflow: hidden; }
+.v3-hero__bg img { position: absolute; inset: -40px; width: calc(100% + 80px); height: calc(100% + 80px); max-width: none; object-fit: cover; filter: blur(4px); }
+.v3-hero__bg::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(4, 10, 26, .55) 0%, rgba(4, 10, 26, .78) 100%), linear-gradient(90deg, rgba(5, 8, 15, .7) 0%, rgba(5, 8, 15, .2) 70%); }
+.v3-hero__inner { position: relative; max-width: 1312px; margin: 0 auto; }
+.v3-hero__copy { display: flex; flex-direction: column; align-items: flex-start; gap: 24px; padding-top: 88px; max-width: 760px; }
+.v3-hero__copy--center { align-items: center; text-align: center; margin: 0 auto; }
+.v3-hero__title { font-size: 72px; font-weight: 600; line-height: 1; letter-spacing: -.04em; color: #fff; }
+.v3-hero__sub { max-width: 620px; font-size: 20px; line-height: 1.55; color: rgba(255, 255, 255, .78); }
+.v3-hero .hv3-hero__ctas { margin-top: 6px; }
+.v3-crumbs { display: flex; gap: 8px; font-size: 13px; font-weight: 500; color: rgba(255, 255, 255, .6); }
+.v3-crumbs a:hover { color: #fff; }
+
+.v3-section { padding: 120px 0; }
+.v3-section--tight { padding: 88px 0; }
+.v3-head { display: flex; flex-direction: column; gap: 16px; max-width: 760px; margin-bottom: 48px; }
+.v3-head--center { align-items: center; text-align: center; margin-left: auto; margin-right: auto; }
+.v3-h2 { font-size: 52px; font-weight: 600; line-height: 1.06; letter-spacing: -.035em; color: var(--heading); }
+
+/* Pills on the dark hero */
+.v3-pills { display: flex; flex-wrap: wrap; gap: 10px; }
+.v3-pill { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px 8px 10px; border-radius: 100px; background: rgba(255, 255, 255, .1); border: 1px solid rgba(255, 255, 255, .2); color: #fff; font-size: 14px; font-weight: 500; }
+.v3-pill i { width: 20px; height: 20px; display: flex; align-items: center; justify-content: center; border-radius: 10px; background: #fff; }
+.v3-pill i img { width: 12px; height: 12px; }
+
+/* ---------- Pricing ---------- */
+.v3-plans { position: relative; z-index: 2; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: -40px; }
+.v3-plan { position: relative; display: flex; flex-direction: column; gap: 20px; padding: 32px; border-radius: 32px; background: #fff; border: 1px solid var(--line); box-shadow: 0 2px 4px rgba(5, 10, 26, .04), 0 24px 40px -18px rgba(5, 10, 26, .14); }
+.v3-plan--pop { background: var(--dark); border-color: var(--dark); color: #fff; box-shadow: 0 30px 50px -20px rgba(15, 89, 214, .45); }
+.v3-plan__top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.v3-plan__name { font-size: 26px; font-weight: 700; letter-spacing: -.02em; }
+.v3-plan__who { margin-top: 4px; font-size: 15px; color: var(--body); }
+.v3-plan--pop .v3-plan__who { color: rgba(255, 255, 255, .7); }
+.v3-badge-pop { padding: 6px 12px; border-radius: 100px; background: var(--orange); color: var(--dark); font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.v3-price { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.v3-price b { font-size: 56px; font-weight: 700; line-height: 1; letter-spacing: -.04em; }
+.v3-price span { font-size: 18px; font-weight: 600; color: var(--body); }
+.v3-price s { font-size: 18px; color: var(--muted); }
+.v3-plan--pop .v3-price span, .v3-plan--pop .v3-price s { color: rgba(255, 255, 255, .6); }
+.v3-price-note { font-size: 14px; line-height: 1.45; color: var(--body); }
+.v3-plan--pop .v3-price-note { color: rgba(255, 255, 255, .7); }
+.v3-minutes { display: flex; align-items: center; gap: 10px; padding: 12px 14px; border-radius: 16px; background: var(--panel); font-size: 15px; font-weight: 600; color: var(--heading); }
+.v3-plan--pop .v3-minutes { background: rgba(255, 255, 255, .08); color: #fff; }
+.v3-minutes small { font-weight: 500; color: var(--body); }
+.v3-plan--pop .v3-minutes small { color: rgba(255, 255, 255, .65); }
+.v3-plan .hv3-btn { width: 100%; }
+.v3-plan .hv3-btn--outline { color: var(--heading); background: #fff; border: 1px solid var(--line); font-size: 17px; padding: 18px 24px; }
+.v3-plan .hv3-btn--outline:hover { border-color: #b9c6db; }
+.v3-feats { list-style: none; margin: 0; padding: 20px 0 0; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 12px; }
+.v3-plan--pop .v3-feats { border-top-color: rgba(255, 255, 255, .14); }
+.v3-feats li { display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.4; color: var(--heading); }
+.v3-plan--pop .v3-feats li { color: rgba(255, 255, 255, .92); }
+.v3-feats li.off { color: #a3aab8; }
+.v3-plan--pop .v3-feats li.off { color: rgba(255, 255, 255, .38); }
+.v3-feats li::before { content: ''; flex: none; width: 20px; height: 20px; margin-top: -1px; border-radius: 10px; background: #e7f0ff url('/images/home-v3/pricing-icon-check1.svg') no-repeat center / 12px; }
+.v3-plan--pop .v3-feats li::before { background-color: rgba(255, 255, 255, .14); background-image: url('/images/home-v3/pricing-icon-check.svg'); }
+.v3-feats li.off::before { background: #f1f3f7; box-shadow: inset 0 0 0 1px #e1e5ec; }
+.v3-plan--pop .v3-feats li.off::before { background: rgba(255, 255, 255, .05); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .12); }
+.v3-feats li em { margin-left: 6px; padding: 2px 8px; border-radius: 100px; background: #e7f0ff; color: var(--blue); font-size: 11px; font-style: normal; font-weight: 700; letter-spacing: .03em; }
+.v3-plan--pop .v3-feats li em { background: rgba(115, 173, 255, .18); color: #9ec2ff; }
+
+.v3-assure { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 24px; }
+.v3-assure div { display: flex; flex-direction: column; gap: 6px; padding: 22px 24px; border-radius: 24px; background: var(--panel); }
+.v3-assure b { font-size: 17px; font-weight: 600; letter-spacing: -.01em; color: var(--heading); }
+.v3-assure span { font-size: 14px; line-height: 1.5; color: var(--body); }
+
+.v3-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.v3-step { position: relative; display: flex; flex-direction: column; gap: 12px; padding: 32px; border-radius: 28px; background: #fff; border: 1px solid var(--line); }
+.v3-step .hv3-step__num { width: 40px; height: 40px; font-size: 18px; color: #fff; }
+.v3-step h3 { font-size: 22px; font-weight: 600; letter-spacing: -.02em; color: var(--heading); }
+.v3-step p { font-size: 16px; line-height: 1.55; color: var(--body); }
+
+.v3-table-wrap { border-radius: 28px; border: 1px solid var(--line); overflow: hidden; overflow-x: auto; background: #fff; }
+.v3-table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 15px; }
+.v3-table th, .v3-table td { padding: 16px 20px; border-bottom: 1px solid var(--line); text-align: center; }
+.v3-table th:first-child, .v3-table td:first-child { text-align: left; color: var(--heading); font-weight: 500; }
+.v3-table thead th { position: sticky; top: 0; background: var(--panel); font-size: 16px; font-weight: 700; color: var(--heading); }
+.v3-table thead th small { display: block; margin-top: 2px; font-size: 13px; font-weight: 500; color: var(--body); }
+.v3-table tbody tr:last-child td { border-bottom: 0; }
+.v3-table td.col-pop { background: #f4f8ff; }
+.v3-yes { display: inline-block; width: 22px; height: 22px; border-radius: 11px; background: var(--blue) url('/images/home-v3/pricing-icon-check.svg') no-repeat center / 12px; vertical-align: middle; }
+.v3-no { display: inline-block; width: 14px; height: 2px; border-radius: 1px; background: #c4cad6; vertical-align: middle; }
+.v3-table .v3-group td { background: #fafbfd; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); text-align: left; }
+
+/* FAQ */
+.v3-faq { display: grid; grid-template-columns: 380px 1fr; gap: 56px; align-items: start; }
+.v3-faq__list { display: flex; flex-direction: column; gap: 12px; }
+.v3-faq details { border-radius: 22px; background: var(--panel); padding: 0 24px; }
+.v3-faq summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 22px 0; font-size: 18px; font-weight: 600; letter-spacing: -.01em; color: var(--heading); }
+.v3-faq summary::-webkit-details-marker { display: none; }
+.v3-faq summary::after { content: '+'; flex: none; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; border-radius: 16px; background: #fff; font-size: 20px; font-weight: 500; color: var(--blue); transition: transform .2s ease; }
+.v3-faq details[open] summary::after { transform: rotate(45deg); }
+.v3-faq details p { padding: 0 0 22px; font-size: 16px; line-height: 1.6; color: var(--body); }
+
+/* ---------- Industries ---------- */
+.v3-trade-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.v3-trade-card { position: relative; display: flex; flex-direction: column; justify-content: flex-end; gap: 12px; height: 420px; padding: 24px; border-radius: 28px; overflow: hidden; color: #fff; transition: transform .2s ease; }
+.v3-trade-card:hover { transform: translateY(-3px); }
+.v3-trade-card > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
+.v3-trade-card:hover > img { transform: scale(1.04); }
+.v3-trade-card::before { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5, 8, 15, 0) 30%, rgba(5, 8, 15, .6) 58%, rgba(5, 8, 15, .92) 100%); }
+.v3-trade-card > * { position: relative; }
+.v3-trade-card__icon { position: absolute; left: 24px; top: 24px; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; border-radius: 22px; background: #fff; }
+.v3-trade-card__icon img { width: 22px; height: 22px; }
+.v3-trade-card h3 { font-size: 30px; font-weight: 700; letter-spacing: -.03em; }
+.v3-trade-card p { font-size: 15px; line-height: 1.45; color: rgba(255, 255, 255, .85); }
+.v3-trade-card .go { display: inline-flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 600; color: #9ec2ff; }
+.v3-more { display: flex; flex-wrap: wrap; gap: 10px; }
+.v3-more a { padding: 12px 18px; border-radius: 100px; border: 1px solid var(--line); background: #fff; font-size: 15px; font-weight: 500; color: var(--heading); }
+.v3-more a:hover { border-color: var(--blue); color: var(--blue); }
+
+.v3-does { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.v3-does div { display: flex; flex-direction: column; gap: 10px; padding: 32px; border-radius: 28px; background: var(--panel); }
+.v3-does b { font-size: 22px; font-weight: 600; letter-spacing: -.02em; color: var(--heading); }
+.v3-does span { font-size: 16px; line-height: 1.55; color: var(--body); }
+.v3-does i { width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; border-radius: 15px; background: linear-gradient(135deg, #578ce3 0%, #0d47ab 71%); margin-bottom: 6px; }
+.v3-does i img { width: 22px; height: 22px; filter: brightness(0) invert(1); }
+
+/* ---------- Trade page ---------- */
+.v3-scenario { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.v3-scenario .hv3-showcase__photo { min-height: 460px; }
+.v3-calls { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.v3-call { display: flex; gap: 16px; align-items: flex-start; padding: 26px; border-radius: 24px; background: #fff; border: 1px solid var(--line); }
+.v3-call i { flex: none; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border-radius: 20px; background: #eef4fd; }
+.v3-call i img { width: 20px; height: 20px; }
+.v3-call b { display: block; margin-bottom: 6px; font-size: 18px; font-weight: 600; letter-spacing: -.01em; color: var(--heading); }
+.v3-call span { font-size: 15px; line-height: 1.55; color: var(--body); }
+.v3-why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.v3-why-grid .hv3-pillar { flex-direction: column; padding: 32px; height: auto; }
+.v3-why-grid .hv3-pillar__text { width: auto; }
+.v3-other-trades { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1200px) {
+  .v3-hero__title { font-size: 60px; }
+  .v3-h2 { font-size: 44px; }
+  .v3-plans { grid-template-columns: 1fr; max-width: 560px; margin-left: auto; margin-right: auto; }
+  .v3-assure { grid-template-columns: repeat(2, 1fr); }
+  .v3-faq { grid-template-columns: 1fr; gap: 24px; }
+  .v3-trade-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 1024px) {
+  .v3-hero__card { padding: 20px 28px 72px; }
+  .v3-steps, .v3-does, .v3-why-grid { grid-template-columns: 1fr; }
+  .v3-scenario { grid-template-columns: 1fr; }
+  .v3-calls { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .v3-hero { padding: 8px 8px 0; }
+  .v3-hero__card { padding: 12px 12px 56px; border-radius: 28px; }
+  .v3-hero__copy { padding: 48px 8px 0; gap: 18px; }
+  .v3-hero__title { font-size: 42px; letter-spacing: -.035em; }
+  .v3-hero__sub { font-size: 17px; }
+  .v3-section { padding: 72px 0; }
+  .v3-section--tight { padding: 56px 0; }
+  .v3-h2 { font-size: 34px; }
+  .v3-head { margin-bottom: 32px; }
+  .v3-plans { margin-top: -24px; }
+  .v3-plan { padding: 24px; border-radius: 26px; }
+  .v3-price b { font-size: 48px; }
+  .v3-assure { grid-template-columns: 1fr; }
+  .v3-trade-grid { grid-template-columns: 1fr; }
+  .v3-trade-card { height: 340px; }
+  .v3-faq summary { font-size: 16px; }
+  .v3-scenario .hv3-showcase__photo { min-height: 380px; }
+}
+
+/* Sample call on a trade page: one sample, no tab rail, so no notch in the photo */
+.v3-sample-solo .hv3-sample__photo { -webkit-mask: none; mask: none; border-radius: 24px; right: 0; }

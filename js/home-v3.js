@@ -97,7 +97,7 @@
       var c = cfg[key]; if (!c) return;
       stopS();
       titleEl.textContent = c.title;
-      photoEl.src = key === 'home' ? defaultPhoto : c.image;
+      photoEl.src = (key === 'home' || sample.hasAttribute('data-keep-photo')) ? defaultPhoto : c.image;
       list.innerHTML = '';
       msgs = c.messages.map(function (m) {
         var el = document.createElement('div');
@@ -138,7 +138,7 @@
         render(b.getAttribute('data-key'));
       });
     });
-    render('home');
+    render(sample.getAttribute('data-default') || 'home');
   }
 
   /* ---------- Info tips on the app cards (tap on touch screens) ---------- */
