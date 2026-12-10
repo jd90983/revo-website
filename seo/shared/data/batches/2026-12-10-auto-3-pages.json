@@ -1,0 +1,237 @@
+{
+  "batchId": "2026-12-10-auto-3-pages",
+  "source": {
+    "kind": "owner-approved-exact-copy",
+    "reference": "Owner-approved exact public copy; evidence/2026-12-10/2026-12-10-auto-3-pages-approved-public-copy.txt SHA256 6cb41b86b7801c44a4ce87a8809f06503b1af7b3a16ae5c96a793a1a7619d498; keywords approved by Jorge Perez (owner) in Slack (message n8n-exec-171883-keywords@2026-12-10T17:08:23.429Z) and copy approved in Slack (message n8n-exec-171883-copy@2026-12-10T17:28:51.529Z) on December 10, 2026; implementation by the Revo SEO automation"
+  },
+  "operations": [
+    {
+      "op": "update",
+      "record": {
+        "slug": "ai-phone-assistant",
+        "title": "AI Phone Assistant for Business: The Home Service Advantage",
+        "description": "Learn how an AI phone assistant for business can handle calls, book appointments, and support your home service team with every customer interaction.",
+        "navigationLabel": "Benefits for Your Team",
+        "eyebrow": "Home Service Solutions",
+        "lead": "An AI phone assistant for business is built to answer every call your home service company receives, following your script and guidelines. It can schedule appointments, send follow-up texts, and log call summaries, so you never miss a lead. This guide shows how an AI phone assistant for business fits into your operations and supports your staff.",
+        "intro": "An AI phone assistant for business is built to answer every call your home service company receives, following your script and guidelines. It can schedule appointments, send follow-up texts, and log call summaries, so you never miss a lead. This guide shows how an AI phone assistant for business fits into your operations and supports your staff.",
+        "sections": [
+          {
+            "title": "How Calls Are Answered and Managed",
+            "paragraphs": [
+              "When a customer calls your business, the ai phone assistant answers right away, using your preferred greeting and script. It can handle questions, gather information, and ensure every caller feels heard. All calls are logged, and summaries are created automatically, so you always know what happened on each call."
+            ],
+            "items": []
+          },
+          {
+            "title": "Booking Appointments and Following Up",
+            "paragraphs": [
+              "The ai phone assistant can book appointments directly into your calendar, following your rules for availability and service types. After the call, it sends a confirmation and follow-up message by SMS. This keeps customers informed and reduces no-shows, while freeing up your team from scheduling tasks."
+            ],
+            "items": []
+          },
+          {
+            "title": "Connecting Your Team and Staying Organized",
+            "paragraphs": [
+              "For businesses that need more, the ai phone assistant can transfer calls to your team, connect with field service software, and provide call recordings and transcripts. This helps your team stay organized, ensures nothing is missed, and makes it easier to manage customer relationships."
+            ],
+            "items": []
+          },
+          {
+            "title": "Where Revo fits",
+            "paragraphs": [
+              "Revo answers the calls you forward to it, 24/7, and follows your script and rules. It books appointments, sends SMS follow-up and logs a summary of every call. On Crew and Fleet it can transfer calls to your team and connect to your field service software. Solo is $175/month, and new accounts pay half price for the first 3 paid months ($87.50/month). You can start with your next 10 calls answered free, no card needed. [See Revo's plans](/pricing)"
+            ],
+            "items": []
+          },
+          {
+            "title": "Frequently asked questions",
+            "paragraphs": [
+              "### Can the ai phone assistant give quotes or prices to callers?\nNo, it does not provide quotes or prices. It follows your script and books appointments, but pricing is handled by your team.\n### Does the ai phone assistant assign technicians to jobs?\nNo, it does not assign technicians. It books appointments and logs call details, but scheduling specific staff is done by your team."
+            ],
+            "items": []
+          }
+        ],
+        "faqs": [],
+        "takeaway": "Review Revo’s current plans",
+        "sourcePaths": [
+          "https://www.revoapp.ai/pricing"
+        ],
+        "template": "workflow",
+        "pricingVariant": "full",
+        "editorialDate": "2026-12-10",
+        "markdownArticle": {
+          "content": "# AI Phone Assistant for Business: The Home Service Advantage\n\nAn AI phone assistant for business is built to answer every call your home service company receives, following your script and guidelines. It can schedule appointments, send follow-up texts, and log call summaries, so you never miss a lead. This guide shows how an AI phone assistant for business fits into your operations and supports your staff.\n\nPublished by Revo, which sells an AI receptionist for home service businesses. Reviewed November 19, 2026.\n\n## How Calls Are Answered and Managed\nWhen a customer calls your business, the ai phone assistant answers right away, using your preferred greeting and script. It can handle questions, gather information, and ensure every caller feels heard. All calls are logged, and summaries are created automatically, so you always know what happened on each call.\n\n## Booking Appointments and Following Up\nThe ai phone assistant can book appointments directly into your calendar, following your rules for availability and service types. After the call, it sends a confirmation and follow-up message by SMS. This keeps customers informed and reduces no-shows, while freeing up your team from scheduling tasks.\n\n## Connecting Your Team and Staying Organized\nFor businesses that need more, the ai phone assistant can transfer calls to your team, connect with field service software, and provide call recordings and transcripts. This helps your team stay organized, ensures nothing is missed, and makes it easier to manage customer relationships.\n\n## Where Revo fits\nRevo answers the calls you forward to it, 24/7, and follows your script and rules. It books appointments, sends SMS follow-up and logs a summary of every call. On Crew and Fleet it can transfer calls to your team and connect to your field service software. Solo is $175/month, and new accounts pay half price for the first 3 paid months ($87.50/month). You can start with your next 10 calls answered free, no card needed. [See Revo's plans](/pricing)\n\n## Frequently asked questions\n### Can the ai phone assistant give quotes or prices to callers?\nNo, it does not provide quotes or prices. It follows your script and books appointments, but pricing is handled by your team.\n### Does the ai phone assistant assign technicians to jobs?\nNo, it does not assign technicians. It books appointments and logs call details, but scheduling specific staff is done by your team.\n",
+          "sha256": "53ba5bb2de63c6cc81be6af8e731df0e19284904020855345238e66be7eab52a",
+          "assets": []
+        },
+        "related": []
+      }
+    },
+    {
+      "op": "update",
+      "record": {
+        "template": "workflow",
+        "pricingVariant": "full",
+        "slug": "answering-service-free-trial",
+        "title": "Answering service free trial: how to test before you commit",
+        "description": "Learn how to use an answering service free trial to see if it fits your business. Find out what’s included, what to look for, and how to decide.",
+        "navigationLabel": "How trials work",
+        "eyebrow": "For home service business owners",
+        "lead": "If you’re considering an answering service free trial, it’s important to know the difference between a demo, a limited-time trial, and a continuing free tier. This guide explains what each option means, what you can expect from them, and how to use a trial to decide if an answering service is right for your business.",
+        "intro": "If you’re considering an answering service free trial, it’s important to know the difference between a demo, a limited-time trial, and a continuing free tier. This guide explains what each option means, what you can expect from them, and how to use a trial to decide if an answering service is right for your business.",
+        "sections": [
+          {
+            "title": "Separate a demo, a trial and a continuing free tier",
+            "paragraphs": [
+              "A demo lets you inspect a sample. A trial gives temporary access under specific conditions. A continuing free tier can have a recurring allowance and charge for additional usage. Compare those offer types separately rather than treating every free button as the same arrangement.",
+              "Smith.ai’s published AI Free tier lists 25 calls monthly with charges above that allowance. PATLive advertises a free trial for its live service. These examples establish different offer structures, not an endorsement or a promise that they suit every workflow. Recheck the exact offer before signing up."
+            ],
+            "items": [],
+            "sources": [
+              {
+                "label": "Smith.ai current AI offer",
+                "href": "https://smith.ai/pricing/ai-receptionist"
+              },
+              {
+                "label": "PATLive current trial and plans",
+                "href": "https://www.patlive.com/pricing/"
+              }
+            ]
+          },
+          {
+            "title": "Set a pass condition before the first call",
+            "paragraphs": [
+              "Write a short acceptance list that reflects your office’s work. For a plumbing team, it might be a new service inquiry captured with a return number, an appointment change handled within the permitted rules and a request outside the service area left for review.",
+              "Test the same requests against every shortlisted service. Record what the caller heard and the resulting message or appointment. A pleasant voice is useful, but it does not by itself prove that the office received the correct task or that a booking was confirmed."
+            ],
+            "items": [
+              "Choose the tasks the agent may complete.",
+              "Record the expected result before testing.",
+              "Include a call that must reach a person or remain a callback request."
+            ]
+          },
+          {
+            "title": "Understand the first bill before connecting real calls",
+            "paragraphs": [
+              "Ask when evaluation access ends, what event starts billing, whether a payment method is required and how extra calls or minutes are charged. Check cancellation notice and the first paid allowance separately. Do not calculate an available daily price by dividing a monthly headline.",
+              "Revo’s Pricing page is the source for its current published plan scope. This guide does not establish a free Revo trial, free recurring tier or special refund. Confirm any current offer through Revo’s official purchase path before relying on it."
+            ],
+            "items": [
+              "Keep a copy of the selected offer and renewal date.",
+              "Decide who may authorize paid continuation.",
+              "Check whether test calls and unwanted calls consume the allowance."
+            ],
+            "sources": [
+              {
+                "label": "Revo current plans",
+                "href": "https://www.revoapp.ai/pricing.html"
+              }
+            ]
+          },
+          {
+            "title": "End with a go or stop decision",
+            "paragraphs": [
+              "Before the trial ends, compare observed results with the acceptance list and the full commitment. If the service passes, retain the approved script and confirm the paid setup. If it does not, restore and test the business phone route rather than assuming cancellation also removed forwarding.",
+              "Reconcile pending messages and appointments before switching. Give every outstanding customer request an owner, and check records access before closing an account. A trial ends cleanly only when both the provider relationship and the customer follow-up process have a clear next step."
+            ],
+            "items": []
+          }
+        ],
+        "faqs": [
+          {
+            "q": "Does a free trial mean the service stays free?",
+            "a": "No. A demo, a time-limited trial and a recurring free allowance are different offers. Check the ongoing charge and usage limits."
+          },
+          {
+            "q": "Does this page establish a free Revo offer?",
+            "a": "No. Use the current official Revo purchase path to verify any trial, cancellation or refund terms."
+          },
+          {
+            "q": "What should the trial demonstrate?",
+            "a": "The configured flow should produce the agreed result for realistic inquiries, appointment changes and exceptions, with usable records and clear follow-up ownership."
+          }
+        ],
+        "takeaway": "End with a go or stop decision. Use a representative call and current written terms to make the decision.",
+        "sourcePaths": [
+          "https://smith.ai/pricing/ai-receptionist",
+          "https://www.patlive.com/pricing/",
+          "https://www.revoapp.ai/pricing.html"
+        ],
+        "related": [
+          "choose-virtual-receptionist",
+          "turn-off-call-forwarding",
+          "answering-service-cost",
+          "appointment-booking"
+        ],
+        "editorialDate": "2026-12-10"
+      }
+    },
+    {
+      "op": "update",
+      "record": {
+        "slug": "painter-answering-service",
+        "title": "Painter Answering Service: Never Miss an Estimate Call",
+        "description": "Learn how a painter answering service can handle your calls and book estimate appointments while you're on the job, so you never miss new work.",
+        "navigationLabel": "Benefits for Painters",
+        "eyebrow": "For Busy Painting Contractors",
+        "lead": "If you run a painting business, you know it's easy to miss calls when you're on a ladder or working on a project. A painter answering service can answer those calls, gather the details from potential clients, and book estimate appointments for you, so you keep your schedule full without stepping away from the job.",
+        "intro": "If you run a painting business, you know it's easy to miss calls when you're on a ladder or working on a project. A painter answering service can answer those calls, gather the details from potential clients, and book estimate appointments for you, so you keep your schedule full without stepping away from the job.",
+        "sections": [
+          {
+            "title": "Calls a painting company gets",
+            "paragraphs": [
+              "Most calls fall into a few groups:\n\n- **Interior estimates**: rooms, ceilings, cabinets or trim.\n- **Exterior estimates**: siding, decks, fences or a full house.\n- **Current customers**: color questions, start dates or a touch-up after the job.\n- **Commercial or property managers**: units between tenants or common areas.\n\nEstimate requests get booked. Current customers get a message to the project lead."
+            ],
+            "items": []
+          },
+          {
+            "title": "What to capture on an estimate request",
+            "paragraphs": [
+              "Ask for the name, callback number and address, interior or exterior, rough size of the job and when they want it done. Ask whether they have colors picked out and whether anyone lives in the home during the work. Good notes let you show up ready to measure and price."
+            ],
+            "items": []
+          },
+          {
+            "title": "Set the right expectations",
+            "paragraphs": [
+              "The answering service should not quote a price on the phone. Painting prices depend on surface condition, prep work and paint choice. The safer script books the estimate visit and says who will follow up."
+            ],
+            "items": []
+          },
+          {
+            "title": "Where Revo fits",
+            "paragraphs": [
+              "Revo answers the calls you forward to it, 24/7, with your questions and rules. It can book estimate visits in the time slots you allow, send SMS follow-up and log a summary of every call. On Crew and Fleet it can transfer calls to your team and connect to your field service software. Plans start from $87.50/mo at launch. [See Revo's plans](/pricing)"
+            ],
+            "items": []
+          },
+          {
+            "title": "Frequently asked questions",
+            "paragraphs": [
+              "### Can an answering service give painting quotes?\nIt should not. It collects the job details and books the estimate. You set the price after you see the surfaces.\n### Can I use it only during busy season?\nYes, as long as you forward calls during the hours you choose. Check the plan terms before you start."
+            ],
+            "items": []
+          }
+        ],
+        "faqs": [],
+        "takeaway": "Review Revo’s current plans",
+        "sourcePaths": [
+          "https://www.revoapp.ai/pricing"
+        ],
+        "template": "workflow",
+        "pricingVariant": "full",
+        "editorialDate": "2026-12-10",
+        "markdownArticle": {
+          "content": "# Painter Answering Service: Never Miss an Estimate Call\n\nIf you run a painting business, you know it's easy to miss calls when you're on a ladder or working on a project. A painter answering service can answer those calls, gather the details from potential clients, and book estimate appointments for you, so you keep your schedule full without stepping away from the job.\n\nPublished by Revo, which sells an AI receptionist for home service businesses. Reviewed November 6, 2026.\n\n## Calls a painting company gets\nMost calls fall into a few groups:\n\n- **Interior estimates**: rooms, ceilings, cabinets or trim.\n- **Exterior estimates**: siding, decks, fences or a full house.\n- **Current customers**: color questions, start dates or a touch-up after the job.\n- **Commercial or property managers**: units between tenants or common areas.\n\nEstimate requests get booked. Current customers get a message to the project lead.\n\n## What to capture on an estimate request\nAsk for the name, callback number and address, interior or exterior, rough size of the job and when they want it done. Ask whether they have colors picked out and whether anyone lives in the home during the work. Good notes let you show up ready to measure and price.\n\n## Set the right expectations\nThe answering service should not quote a price on the phone. Painting prices depend on surface condition, prep work and paint choice. The safer script books the estimate visit and says who will follow up.\n\n## Where Revo fits\nRevo answers the calls you forward to it, 24/7, with your questions and rules. It can book estimate visits in the time slots you allow, send SMS follow-up and log a summary of every call. On Crew and Fleet it can transfer calls to your team and connect to your field service software. Plans start from $87.50/mo at launch. [See Revo's plans](/pricing)\n\n## Frequently asked questions\n### Can an answering service give painting quotes?\nIt should not. It collects the job details and books the estimate. You set the price after you see the surfaces.\n### Can I use it only during busy season?\nYes, as long as you forward calls during the hours you choose. Check the plan terms before you start.\n",
+          "sha256": "0b09e6ebbdc53ee81444aa0ae7b7b977cd3a28c9e579331f1690e0818ab715e0",
+          "assets": []
+        },
+        "related": [
+          "answering-service-for-contractors",
+          "remodeling-answering"
+        ]
+      }
+    }
+  ]
+}
