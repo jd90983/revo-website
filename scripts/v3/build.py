@@ -181,6 +181,10 @@ def nav(active):
             f'{link("Industries", "/v3/industries", "industries", f" <img src={chr(34)}{A}hero-frame.svg{chr(34)} alt={chr(34)}{chr(34)}>")}'
             f'{link("Pricing", "/v3/pricing", "pricing")}</div></div>'
             f'<div class="hv3-nav__right"><a class="hv3-nav__login" href="{LOGIN}">Log in</a>'
+            f'<a class="hv3-btn hv3-btn--primary hv3-btn--md" href="/start">Get started</a>'
+            f'<button class="v3-menu-btn" type="button" aria-expanded="false" aria-controls="v3-menu" aria-label="Open menu"><span></span><span></span><span></span></button></div>'
+            f'<div class="v3-menu" id="v3-menu" hidden><a href="/">Product</a><a href="/#how-it-works">How it works</a>'
+            f'<a href="/v3/industries">Industries</a><a href="/v3/pricing">Pricing</a><a href="{LOGIN}">Log in</a>'
             f'<a class="hv3-btn hv3-btn--primary hv3-btn--md" href="/start">Get started</a></div></nav>')
 
 
@@ -273,6 +277,7 @@ def page(path, title, desc, active, body, needs_sample=False):
         scripts += '<script src="/js/hear-sample-config.js" defer></script>\n'
     scripts += '<script src="/js/home-v3.js" defer></script>\n'
     scripts += '<script src="/js/v3-utm.js" defer></script>\n'
+    scripts += '<script src="/js/v3-nav.js" defer></script>\n'
     doc = f'''<!DOCTYPE html>
 <html lang="en" data-revo-chat-theme="v3">
 <head>
@@ -314,6 +319,11 @@ def page(path, title, desc, active, body, needs_sample=False):
 
 
 # ---------------------------------------------------------------- Pricing
+PLAN_SUMMARY = {
+    'Solo': '24/7 revenue agent, booking, SMS follow-up and a call dashboard.',
+    'Crew': 'Everything in Solo, plus transfers, WhatsApp, field service software, recordings and onboarding.',
+    'Fleet': 'Everything in Crew, plus training on your own calls, multiple locations and 24/7 support.',
+}
 PLANS = [
     dict(name='Solo', who='One tech', now='87.50', was='175', mins=100, pop=False,
          note='First 3 monthly payments after your 10 free calls; then $175/mo.'),
@@ -355,6 +365,8 @@ def plan_card(i, p):
             f'<p class="v3-price-note">{e(p["note"])}</p></div>'
             f'<div class="v3-minutes">{p["mins"]} minutes included <small>· 50% off launch</small></div>'
             f'<a class="{btn}" href="/start">Start with 10 free calls</a>'
+            f'<p class="v3-plan__sum">{e(PLAN_SUMMARY[p["name"]])}</p>'
+            f'<button class="v3-feats-toggle" type="button" aria-expanded="false">See all features</button>'
             f'<ul class="v3-feats">{feats}</ul></article>')
 
 
