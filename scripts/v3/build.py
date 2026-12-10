@@ -122,15 +122,37 @@ TRADES = [
                 ('Allergy and air quality concerns', 'Takes the details and books the inspection your team offers.')],
          faq=('Can Revo share my prices on the call?',
               'Yes. You set your price ranges and Revo shares them on every call, then books the visit.')),
+    dict(slug='electrical', name='Electrical', icon='bolt', start='electrical', sample=None, photo='trade-electrical.webp',
+         noun='electrical contractor', crew='electricians',
+         quote='“Half the outlets in my kitchen just stopped working.”',
+         steps=['Asks if anything is sparking or smells burnt', 'Collects the address', 'Books the first open slot'],
+         card='Power problems, panel upgrades, EV chargers and repairs.',
+         calls=[('Power out or sparking', 'Asks your safety questions and handles it as urgent the way you say: book the first slot or text you right away.'),
+                ('Panel upgrades and EV chargers', 'Qualifies the job: home age, panel size, timing. Then books the estimate.'),
+                ('Lights, outlets and ceiling fans', 'Books the repair or install on your calendar, inside your service area.'),
+                ('Existing jobs', 'Takes reschedules and arrival-time questions so your electricians stay on the job.')],
+         faq=('Can Revo ask my safety questions?',
+              'Yes. You set the questions, like whether anything is sparking or smells burnt, and Revo asks them on every call and follows your rules for urgent calls.')),
+    dict(slug='pest-control', name='Pest Control', icon='bug', start='pest-control', sample=None, photo='trade-pest-control.webp',
+         noun='pest control company', crew='techs',
+         quote='“We keep seeing mice in the garage. Can someone come out?”',
+         steps=['Asks what pests and where', 'Collects the address', 'Books the inspection'],
+         card='One-time treatments, recurring plans and termite inspections.',
+         calls=[('Rodents and insects', 'Asks what the caller is seeing and where, then books the treatment or inspection.'),
+                ('Recurring service plans', 'Explains the plans and prices you set and books the first visit.'),
+                ('Termite inspections', 'Collects the property details and books the inspection, including for home sales.'),
+                ('Existing customers', 'Handles reschedules and re-treatment requests by your rules.')],
+         faq=('Can Revo sell my recurring plans?',
+              'Revo explains the plans and prices you set, answers common questions and books the first visit, so the lead doesn’t go to the next company on the list.')),
 ]
 
-NIGHTS = {'hvac': [('9:42 PM', 'AC not cooling, upstairs is 85°', 'Booked first slot tomorrow, 8 AM'), ('11:58 PM', 'No heat, elderly parent at home', 'Flagged urgent and texted you'), ('6:15 AM', 'Spring tune-up for two units', 'Booked Thursday, 10 AM'), ('7:05 AM', 'Quote to replace a 15-year-old system', 'Estimate booked Friday')], 'plumbing': [('10:20 PM', 'Water coming through the kitchen ceiling', 'Flagged urgent, sent to on-call plumber'), ('11:45 PM', 'Toilet clogged, only one bathroom', 'Booked first slot, 7 AM'), ('6:30 AM', 'Water heater making noise', 'Booked today, 1 PM'), ('7:40 AM', 'Quote to repipe an older house', 'Estimate booked Monday')], 'locksmith': [('11:02 PM', 'Locked out of the house', 'Rate quoted, tech dispatched'), ('1:30 AM', 'Key broke in the car door', 'Rate quoted, tech dispatched'), ('7:10 AM', 'Rekey after moving in', 'Booked today, 11 AM'), ('8:20 AM', 'Office needs new locks', 'Visit booked Wednesday')], 'roofing': [('9:15 PM', 'Storm took off shingles', 'Inspection booked tomorrow, 9 AM'), ('10:40 PM', 'Leak over the bedroom', 'Flagged urgent and texted you'), ('6:50 AM', 'Quote for a full replacement', 'Estimate booked Thursday'), ('7:30 AM', 'Question about an insurance claim', 'Details taken, summary sent to you')], 'landscaping': [('8:30 PM', 'Weekly mowing for a corner lot', 'Lead qualified, estimate booked'), ('9:45 PM', 'Spring cleanup before a party', 'Booked Saturday morning'), ('6:40 AM', 'Sprinkler head broken', 'Repair visit booked today'), ('7:15 AM', 'Backyard redesign', 'On-site estimate booked Friday')], 'air-duct-cleaning': [('8:10 PM', 'Price for a 3-bedroom house', 'Price range shared, visit booked'), ('9:55 PM', 'Dryer takes two cycles to dry', 'Dryer vent cleaning booked'), ('6:45 AM', 'Allergies, new baby at home', 'Inspection booked Tuesday'), ('7:25 AM', 'Moving in, wants ducts cleaned first', 'Visit booked before move-in')]}
+NIGHTS = {'electrical': [('9:30 PM', 'Half the house lost power', 'Flagged urgent and texted you'), ('11:10 PM', 'Outlet sparked when plugging in', 'Flagged urgent, sent to on-call electrician'), ('6:45 AM', 'Quote for an EV charger', 'Estimate booked Thursday'), ('7:30 AM', 'Ceiling fan install', 'Booked Saturday, 9 AM')], 'pest-control': [('8:20 PM', 'Wasp nest by the front door', 'Treatment booked tomorrow'), ('9:40 PM', 'Mice in the garage', 'Inspection booked Tuesday'), ('6:30 AM', 'Quarterly service for a new home', 'Plans explained, first visit booked'), ('7:50 AM', 'Termite inspection for a home sale', 'Inspection booked Thursday')], 'hvac': [('9:42 PM', 'AC not cooling, upstairs is 85°', 'Booked first slot tomorrow, 8 AM'), ('11:58 PM', 'No heat, elderly parent at home', 'Flagged urgent and texted you'), ('6:15 AM', 'Spring tune-up for two units', 'Booked Thursday, 10 AM'), ('7:05 AM', 'Quote to replace a 15-year-old system', 'Estimate booked Friday')], 'plumbing': [('10:20 PM', 'Water coming through the kitchen ceiling', 'Flagged urgent, sent to on-call plumber'), ('11:45 PM', 'Toilet clogged, only one bathroom', 'Booked first slot, 7 AM'), ('6:30 AM', 'Water heater making noise', 'Booked today, 1 PM'), ('7:40 AM', 'Quote to repipe an older house', 'Estimate booked Monday')], 'locksmith': [('11:02 PM', 'Locked out of the house', 'Rate quoted, tech dispatched'), ('1:30 AM', 'Key broke in the car door', 'Rate quoted, tech dispatched'), ('7:10 AM', 'Rekey after moving in', 'Booked today, 11 AM'), ('8:20 AM', 'Office needs new locks', 'Visit booked Wednesday')], 'roofing': [('9:15 PM', 'Storm took off shingles', 'Inspection booked tomorrow, 9 AM'), ('10:40 PM', 'Leak over the bedroom', 'Flagged urgent and texted you'), ('6:50 AM', 'Quote for a full replacement', 'Estimate booked Thursday'), ('7:30 AM', 'Question about an insurance claim', 'Details taken, summary sent to you')], 'landscaping': [('8:30 PM', 'Weekly mowing for a corner lot', 'Lead qualified, estimate booked'), ('9:45 PM', 'Spring cleanup before a party', 'Booked Saturday morning'), ('6:40 AM', 'Sprinkler head broken', 'Repair visit booked today'), ('7:15 AM', 'Backyard redesign', 'On-site estimate booked Friday')], 'air-duct-cleaning': [('8:10 PM', 'Price for a 3-bedroom house', 'Price range shared, visit booked'), ('9:55 PM', 'Dryer takes two cycles to dry', 'Dryer vent cleaning booked'), ('6:45 AM', 'Allergies, new baby at home', 'Inspection booked Tuesday'), ('7:25 AM', 'Moving in, wants ducts cleaned first', 'Visit booked before move-in')]}
 
 DEMO_TEL = '+16195540987'
 DEMO_TEL_TXT = '(619) 554-0987'
 
 MORE_INDUSTRIES = [  # existing industry pages for other home-service trades
-    ('Electrical', 'industry_electrical'), ('Garage Door', 'industry_garage_door'), ('Pest Control', 'industry_pest_control'),
+    ('Garage Door', 'industry_garage_door'),
     ('Pressure Washing', 'industry_pressure_washing'), ('Painting', 'industry_painting'), ('Handyman', 'industry_handyman'),
     ('Appliance Repair', 'industry_appliance_repair'), ('Chimney Sweep', 'industry_chimney_sweep'), ('Lawn Care', 'industry_lawn_care'),
     ('Pool Services', 'industry_pool_services'), ('Restoration', 'industry_restoration'), ('Junk Removal', 'industry_junk_removal'),
@@ -204,8 +226,10 @@ def hear_block(t):
     s = home_section('hv3-hear')
     s = s.replace('aria-pressed="true" data-name=', 'aria-pressed="false" data-name=')
     m = re.search(r'aria-pressed="false" data-name="' + re.escape(t['name']) + r'" data-banner="([^"]+)"', s)
-    s = s.replace(m.group(0), m.group(0).replace('aria-pressed="false"', 'aria-pressed="true"'))
-    s = s.replace(f'src="{A}hear-banner-hvac.webp" alt="" loading="lazy">', f'src="{m.group(1)}" alt="" loading="lazy">', 1)
+    if m:
+        s = s.replace(m.group(0), m.group(0).replace('aria-pressed="false"', 'aria-pressed="true"'))
+    banner = m.group(1) if m else A + t['photo']
+    s = s.replace(f'src="{A}hear-banner-hvac.webp" alt="" loading="lazy">', f'src="{banner}" alt="" loading="lazy">', 1)
     s = s.replace('<p class="hv3-voice__title">HVAC</p>', f'<p class="hv3-voice__title">{t["name"]}</p>', 1)
     return s
 
@@ -215,8 +239,10 @@ def footer():
     f = f.replace('{{BADGES}}', BADGES)
     for t in TRADES:
         old = {'hvac': '/industry_hvac', 'plumbing': '/industry_plumbing', 'locksmith': '/industry_locksmith', 'roofing': '/industry_roofing',
-               'landscaping': '/industry_landscape', 'air-duct-cleaning': '/industry_air_duct_cleaning'}[t['slug']]
-        f = f.replace(f'href="{old}"', f'href="/v3/industries/{t["slug"]}"')
+               'landscaping': '/industry_landscape', 'air-duct-cleaning': '/industry_air_duct_cleaning'}.get(t['slug'])
+        if old:
+            f = f.replace(f'href="{old}"', f'href="/v3/industries/{t["slug"]}"')
+    f = f.replace('<a href="/v3/industries/air-duct-cleaning">Air Duct Cleaning</a>', '<a href="/v3/industries/air-duct-cleaning">Air Duct Cleaning</a><a href="/v3/industries/electrical">Electrical</a><a href="/v3/industries/pest-control">Pest Control</a>')
     f = f.replace('<a href="/industries">Industries</a>', '<a href="/v3/industries">Industries</a>')
     f = f.replace('<a href="/pricing">Pricing</a>', '<a href="/v3/pricing">Pricing</a>')
     f = f.replace('<a href="#how-it-works">How it works</a>', '<a href="/#how-it-works">How it works</a>')
@@ -246,6 +272,7 @@ def page(path, title, desc, active, body, needs_sample=False):
     if needs_sample:
         scripts += '<script src="/js/hear-sample-config.js" defer></script>\n'
     scripts += '<script src="/js/home-v3.js" defer></script>\n'
+    scripts += '<script src="/js/v3-utm.js" defer></script>\n'
     doc = f'''<!DOCTYPE html>
 <html lang="en" data-revo-chat-theme="v3">
 <head>
@@ -402,7 +429,7 @@ def build_industries():
     cards = ''.join(
         f'<a class="v3-trade-card" href="/v3/industries/{t["slug"]}"><img src="{A}{t["photo"]}" alt="" loading="lazy">'
         f'<span class="v3-trade-card__icon"><img src="{A}strip-icon-{t["icon"]}.svg" alt=""></span>'
-        f'<h3>{t["name"]}</h3><p>{e(t["card"])}</p><span class="go">See how Revo answers {t["name"]} calls →</span></a>' for t in TRADES)
+        f'<h3>{t["name"]}</h3><p>{e(t["card"])}</p><span class="go">See how it works →</span></a>' for t in TRADES)
     more = ''.join(f'<a href="/{slug}">{e(n)}</a>' for n, slug in MORE_INDUSTRIES)
     does = ''.join(f'<div><i><img src="{A}{ic}" alt=""></i><b>{a}</b><span>{b}</span></div>' for ic, a, b in [
         ('support-icon-phone.svg', 'Answers every call', 'Day, night and weekends, in a natural voice that sounds like your front desk. Never voicemail.'),

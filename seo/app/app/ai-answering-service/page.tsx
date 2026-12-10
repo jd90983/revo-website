@@ -6,8 +6,8 @@ import {REVIEW_PAGES, reviewPath} from '@/lib/review-cohort';
 // outgrows the homepage navigation (site.config.json navigationLimit).
 
 const canonical = 'https://www.revoapp.ai/ai-answering-service';
-const title = 'Call handling guides';
-const description = 'Practical guides for home service businesses on after-hours calls, missed calls and how AI answering compares to the alternatives.';
+const title = 'AI Answering Service Guides for Home Services';
+const description = 'Free guides for home service owners: after-hours and missed calls, answering service pricing, and AI answering vs. voicemail and call centers.';
 
 export const metadata: Metadata = {
   title: {absolute: title + ' | Revo'},

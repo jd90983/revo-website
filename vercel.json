@@ -2582,6 +2582,14 @@
       "destination": "/v3-industries-air-duct-cleaning.html"
     },
     {
+      "source": "/v3/industries/electrical",
+      "destination": "/v3-industries-electrical.html"
+    },
+    {
+      "source": "/v3/industries/pest-control",
+      "destination": "/v3-industries-pest-control.html"
+    },
+    {
       "source": "/industry_construction",
       "destination": "/industry_construction.html"
     },
