@@ -301,6 +301,14 @@ def page(path, title, desc, active, body, needs_sample=False):
 
   <title>{e(title)}</title>
   <link rel="canonical" href="https://www.revoapp.ai{canonical}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.revoapp.ai{canonical}">
+  <meta property="og:title" content="{e(title)}">
+  <meta property="og:description" content="{e(desc)}">
+  <meta property="og:image" content="https://www.revoapp.ai/images/revo_dashboard_3D_isometric.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{e(title)}">
+  <meta name="twitter:description" content="{e(desc)}">
   <meta name="description" content="{e(desc)}">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">

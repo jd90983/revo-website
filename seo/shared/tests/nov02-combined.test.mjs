@@ -69,8 +69,16 @@ test('only the three selected guides switch to a demo hero; new guides retain th
   if(p.reviewedCtas){const label=renderToStaticMarkup(React.createElement('span',null,p.reviewedCtas.primary.label)).slice(6,-7);assert.ok(html.includes(label));assert.ok(html.includes('href="/hear-a-sample-call"'));}
  }
 });
-test('the two static pages retain their canonicals and expose the same tracked demo destination',()=>{
- for(const path of ['pricing','industry_small_business']){
+// 2026-12-10: Jorge Pérez approved the new self-serve /pricing (Figma "Revo Web v3 · Para aprobación"),
+// which drops the hero demo button. /pricing keeps its canonical and matching social descriptions.
+test('pricing keeps its canonical and matching social descriptions after the approved self-serve redesign',()=>{
+ const html=read('pricing.html');
+ assert.ok(html.includes('rel="canonical" href="https://www.revoapp.ai/pricing"'));
+ const description=html.match(/<meta name="description" content="([^"]+)"/)[1];
+ for(const name of ['og:description','twitter:description'])assert.ok(html.includes((name.startsWith('og')?'property':'name')+'="'+name+'" content="'+description+'"'));
+});
+test('the static small-business page retains its canonical and exposes the tracked demo destination',()=>{
+ for(const path of ['industry_small_business']){
   const html=read(path+'.html');
   assert.equal((html.match(/data-seo-demo-cta="hero"/g)||[]).length,1);
   assert.ok(html.includes('href="/ai-receptionist-demo#book-demo" data-seo-demo-cta="hero"'));
