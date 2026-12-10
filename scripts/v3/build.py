@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Builds the v3 test pages (new Revo branding), served under /v3/ by rewrites in vercel.json:
+"""Builds the Revo pages in the new branding (approved in Figma "Revo Web v3 · Para aprobación",
+Dec 10, 2026) at their existing URLs, so rankings carry over:
 
-  v3-pricing.html (/v3/pricing), v3-industries.html (/v3/industries),
-  v3-industries-<trade>.html (/v3/industries/<trade>)
+  pricing.html (/pricing), industries.html (/industries), industry_<trade>.html (/industry_<trade>)
 
-Files live at the repo root because the site build only publishes root HTML files.
+The old /v3/ test URLs 301 to these (vercel.json). Files live at the repo root because the
+site build only publishes root HTML files.
 
 Head tracking (opt-out guard, GTM, Meta pixel, TikTok definition) is copied from index.html, and the
 shared sections (why Revo, how it works, sample call, pricing teaser, support, CTA, footer) are taken from
@@ -271,7 +272,20 @@ def faq_block(title, items, lead=''):
             f'<script type="application/ld+json">{schema}</script></section>')
 
 
+LIVE_URL = {'hvac': '/industry_hvac', 'plumbing': '/industry_plumbing', 'locksmith': '/industry_locksmith',
+            'roofing': '/industry_roofing', 'landscaping': '/industry_landscape',
+            'air-duct-cleaning': '/industry_air_duct_cleaning', 'electrical': '/industry_electrical',
+            'pest-control': '/industry_pest_control'}
+
+
+def live_links(doc):
+    for slug, url in LIVE_URL.items():
+        doc = doc.replace(f'"/v3/industries/{slug}"', f'"{url}"')
+    return doc.replace('"/v3/industries"', '"/industries"').replace('"/v3/pricing"', '"/pricing"')
+
+
 def page(path, title, desc, active, body, needs_sample=False):
+    canonical = '/' + path[:-5] if path != 'index.html' else '/'
     scripts = ''
     if needs_sample:
         scripts += '<script src="/js/hear-sample-config.js" defer></script>\n'
@@ -286,7 +300,7 @@ def page(path, title, desc, active, body, needs_sample=False):
 {HEAD_TOP}
 
   <title>{e(title)}</title>
-  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://www.revoapp.ai{canonical}">
   <meta name="description" content="{e(desc)}">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
@@ -304,7 +318,6 @@ def page(path, title, desc, active, body, needs_sample=False):
 <!-- Google Tag Manager (noscript) -->
 {GTM_NOSCRIPT}
 <!-- End Google Tag Manager (noscript) -->
-<div class="hv3-draft" aria-hidden="true">Test v3 · for review</div>
 {body}
 {footer()}
 {scripts}<!-- AGENT-26 Revo web chat (opt-in widget) -->
@@ -312,7 +325,7 @@ def page(path, title, desc, active, body, needs_sample=False):
 </body>
 </html>
 '''
-    doc = doc.replace('{{BADGES}}', BADGES)
+    doc = live_links(doc.replace('{{BADGES}}', BADGES))
     out = ROOT / path
     out.write_text(doc)
     return path
@@ -425,7 +438,7 @@ def build_pricing():
             + faq_block('Pricing questions, answered.', faqs)
             + cta('Your next call', 'could be your next job.', 'Start with 10 free calls. No credit card.')
             + '</main>')
-    return page('v3-pricing.html', 'Revo Pricing: AI Answering Service Plans (v3 test)',
+    return page('pricing.html', 'AI Receptionist Pricing: Compare Revo Plans',
                 'Revo AI answering service plans for home service businesses: Solo, Crew and Fleet. Start with 10 free calls, no credit card.',
                 'pricing', body)
 
@@ -464,7 +477,7 @@ def build_industries():
             + home_section('hv3-pricing hv3-band').replace('href="/pricing"', 'href="/v3/pricing"')
             + cta()
             + '</main>')
-    return page('v3-industries.html', 'Industries: AI Answering Service for Home Services | Revo (v3 test)',
+    return page('industries.html', 'Industries: AI Answering Service for Home Services | Revo',
                 'Revo is the AI answering service for home service businesses: HVAC, plumbing, locksmith, roofing, landscaping, air duct cleaning and more.',
                 'industries', body)
 
@@ -523,7 +536,7 @@ def build_trade(t):
             f'<div class="v3-other-trades v3-more">{others}<a href="/v3/industries">All industries</a></div></div></section>'
             + cta(f'Every {name} call answered.', 'Every job on the books.', 'Start with 10 free calls. No credit card.', start_url(t['start']))
             + '</main>')
-    return page(f'v3-industries-{slug}.html', f'AI Answering Service for {name} | Revo (v3 test)',
+    return page(LIVE_URL[slug][1:] + '.html', f'AI Answering Service for {name} | Revo',
                 f'Revo answers your {name} calls 24/7, qualifies the job and books it on your calendar. Start with 10 free calls, no credit card.',
                 'industries', body, needs_sample=bool(t['sample']))
 

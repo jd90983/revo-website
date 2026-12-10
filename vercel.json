@@ -2,6 +2,56 @@
   "outputDirectory": ".seo-dist",
   "redirects": [
     {
+      "source": "/v3/pricing",
+      "destination": "/pricing",
+      "permanent": true
+    },
+    {
+      "source": "/v3/industries",
+      "destination": "/industries",
+      "permanent": true
+    },
+    {
+      "source": "/v3/industries/hvac",
+      "destination": "/industry_hvac",
+      "permanent": true
+    },
+    {
+      "source": "/v3/industries/plumbing",
+      "destination": "/industry_plumbing",
+      "permanent": true
+    },
+    {
+      "source": "/v3/industries/locksmith",
+      "destination": "/industry_locksmith",
+      "permanent": true
+    },
+    {
+      "source": "/v3/industries/roofing",
+      "destination": "/industry_roofing",
+      "permanent": true
+    },
+    {
+      "source": "/v3/industries/landscaping",
+      "destination": "/industry_landscape",
+      "permanent": true
+    },
+    {
+      "source": "/v3/industries/air-duct-cleaning",
+      "destination": "/industry_air_duct_cleaning",
+      "permanent": true
+    },
+    {
+      "source": "/v3/industries/electrical",
+      "destination": "/industry_electrical",
+      "permanent": true
+    },
+    {
+      "source": "/v3/industries/pest-control",
+      "destination": "/industry_pest_control",
+      "permanent": true
+    },
+    {
       "source": "/ai-answering-service/after-hours.html",
       "destination": "https://www.revoapp.ai/ai-answering-service/after-hours",
       "permanent": true
@@ -2548,46 +2598,6 @@
     {
       "source": "/home-draft",
       "destination": "/home-draft.html"
-    },
-    {
-      "source": "/v3/pricing",
-      "destination": "/v3-pricing.html"
-    },
-    {
-      "source": "/v3/industries",
-      "destination": "/v3-industries.html"
-    },
-    {
-      "source": "/v3/industries/hvac",
-      "destination": "/v3-industries-hvac.html"
-    },
-    {
-      "source": "/v3/industries/plumbing",
-      "destination": "/v3-industries-plumbing.html"
-    },
-    {
-      "source": "/v3/industries/locksmith",
-      "destination": "/v3-industries-locksmith.html"
-    },
-    {
-      "source": "/v3/industries/roofing",
-      "destination": "/v3-industries-roofing.html"
-    },
-    {
-      "source": "/v3/industries/landscaping",
-      "destination": "/v3-industries-landscaping.html"
-    },
-    {
-      "source": "/v3/industries/air-duct-cleaning",
-      "destination": "/v3-industries-air-duct-cleaning.html"
-    },
-    {
-      "source": "/v3/industries/electrical",
-      "destination": "/v3-industries-electrical.html"
-    },
-    {
-      "source": "/v3/industries/pest-control",
-      "destination": "/v3-industries-pest-control.html"
     },
     {
       "source": "/industry_construction",
