@@ -99,7 +99,7 @@ TRADES = [
                 ('Replacement estimates', 'Qualifies the lead: roof type, age and timing, then books the estimate.'),
                 ('Insurance calls', 'Takes down the details your team needs before calling the homeowner back.')],
          faq=('Can Revo handle the rush after a storm?',
-              'Yes. Revo answers every call at the same time, 24/7, so storm days don’t turn into voicemail. Each caller gets a booked inspection or a clear next step.')),
+              'Yes. Revo answers 24/7, so storm days don’t turn into voicemail. Each caller gets a booked inspection or a clear next step.')),
     dict(slug='landscaping', name='Landscaping', icon='leaf', start=None, sample=None, photo='trade-landscaping.webp',
          noun='landscaping company', crew='crews',
          quote='“Can I get a quote for weekly mowing and spring cleanup?”',
@@ -123,6 +123,11 @@ TRADES = [
          faq=('Can Revo share my prices on the call?',
               'Yes. You set your price ranges and Revo shares them on every call, then books the visit.')),
 ]
+
+NIGHTS = {'hvac': [('9:42 PM', 'AC not cooling, upstairs is 85°', 'Booked first slot tomorrow, 8 AM'), ('11:58 PM', 'No heat, elderly parent at home', 'Flagged urgent and texted you'), ('6:15 AM', 'Spring tune-up for two units', 'Booked Thursday, 10 AM'), ('7:05 AM', 'Quote to replace a 15-year-old system', 'Estimate booked Friday')], 'plumbing': [('10:20 PM', 'Water coming through the kitchen ceiling', 'Flagged urgent, sent to on-call plumber'), ('11:45 PM', 'Toilet clogged, only one bathroom', 'Booked first slot, 7 AM'), ('6:30 AM', 'Water heater making noise', 'Booked today, 1 PM'), ('7:40 AM', 'Quote to repipe an older house', 'Estimate booked Monday')], 'locksmith': [('11:02 PM', 'Locked out of the house', 'Rate quoted, tech dispatched'), ('1:30 AM', 'Key broke in the car door', 'Rate quoted, tech dispatched'), ('7:10 AM', 'Rekey after moving in', 'Booked today, 11 AM'), ('8:20 AM', 'Office needs new locks', 'Visit booked Wednesday')], 'roofing': [('9:15 PM', 'Storm took off shingles', 'Inspection booked tomorrow, 9 AM'), ('10:40 PM', 'Leak over the bedroom', 'Flagged urgent and texted you'), ('6:50 AM', 'Quote for a full replacement', 'Estimate booked Thursday'), ('7:30 AM', 'Question about an insurance claim', 'Details taken, summary sent to you')], 'landscaping': [('8:30 PM', 'Weekly mowing for a corner lot', 'Lead qualified, estimate booked'), ('9:45 PM', 'Spring cleanup before a party', 'Booked Saturday morning'), ('6:40 AM', 'Sprinkler head broken', 'Repair visit booked today'), ('7:15 AM', 'Backyard redesign', 'On-site estimate booked Friday')], 'air-duct-cleaning': [('8:10 PM', 'Price for a 3-bedroom house', 'Price range shared, visit booked'), ('9:55 PM', 'Dryer takes two cycles to dry', 'Dryer vent cleaning booked'), ('6:45 AM', 'Allergies, new baby at home', 'Inspection booked Tuesday'), ('7:25 AM', 'Moving in, wants ducts cleaned first', 'Visit booked before move-in')]}
+
+DEMO_TEL = '+16195540987'
+DEMO_TEL_TXT = '(619) 554-0987'
 
 MORE_INDUSTRIES = [  # existing industry pages for other home-service trades
     ('Electrical', 'industry_electrical'), ('Garage Door', 'industry_garage_door'), ('Pest Control', 'industry_pest_control'),
@@ -160,6 +165,49 @@ def nav(active):
 def hero(active, bg, inner, center=False):
     return (f'<header class="v3-hero"><div class="v3-hero__card"><div class="v3-hero__bg" aria-hidden="true"><img src="{A}{bg}" alt="" fetchpriority="high"></div>'
             f'<div class="v3-hero__inner">{nav(active)}<div class="v3-hero__copy{" v3-hero__copy--center" if center else ""}">{inner}</div></div></div></header>')
+
+
+def call_now():
+    return (f'<p class="v3-callnow"><img src="{A}support-icon-phone.svg" alt="">Hear it live: call Revo at '
+            f'<a href="tel:{DEMO_TEL}">{DEMO_TEL_TXT}</a></p>')
+
+
+VS_ROWS = [
+    ('Answers nights, weekends and holidays', 'Yes, 24/7', 'Takes a message', 'Often extra after hours'),
+    ('Books the job on your calendar', 'Yes', 'No', 'Usually takes a message'),
+    ('Knows home-service calls', 'Trained on 20M+ real calls', 'No', 'Depends on the operator'),
+    ('Follows your script, hours and rules', 'Yes, you set them', 'No', 'Script set by the service'),
+    ('Texts the caller after the call', 'Yes', 'No', 'Varies'),
+]
+
+
+def vs_block(title='Revo vs. voicemail vs. a live answering service', lead=''):
+    rows = ''.join(f'<tr><td>{e(a)}</td><td class="col-pop"><span class="v3-yes" aria-hidden="true"></span>{e(b)}</td>'
+                   f'<td><span class="v3-no" aria-hidden="true"></span>{e(c)}</td><td>{e(d)}</td></tr>' for a, b, c, d in VS_ROWS)
+    return (f'<section class="v3-section" aria-labelledby="vs-title"><div class="hv3-wrap"><div class="v3-head"><p class="hv3-label">Compare</p>'
+            f'<h2 class="v3-h2" id="vs-title">{title}</h2>{f"<p class={chr(34)}hv3-lead{chr(34)}>{lead}</p>" if lead else ""}</div>'
+            f'<div class="v3-table-wrap"><table class="v3-table v3-vs"><thead><tr><th></th><th>Revo</th><th>Voicemail</th><th>Live answering service</th></tr></thead>'
+            f'<tbody>{rows}</tbody></table></div></div></section>')
+
+
+def night_block(t):
+    items = ''.join(f'<li><time>{e(a)}</time><div><b>{e(b)}</b><span>{e(c)}</span></div></li>' for a, b, c in NIGHTS[t['slug']])
+    return (f'<section class="v3-section v3-night-wrap" aria-labelledby="night-title"><div class="hv3-wrap"><div class="v3-night">'
+            f'<div class="v3-head" style="margin:0"><p class="hv3-label hv3-label--dark">After hours</p>'
+            f'<h2 class="v3-h2" id="night-title">One night of {t["name"] if t["name"] == "HVAC" else t["name"].lower()} calls, <span class="hv3-grad-dark">handled your way.</span></h2>'
+            f'<p class="hv3-lead">You set the rules once: what counts as urgent, when to book and when to text you. Revo follows them on every call.</p>'
+            f'<p class="v3-night__note">Example night. Your calls and rules will differ.</p></div>'
+            f'<ol class="v3-night__list">{items}</ol></div></div></section>')
+
+
+def hear_block(t):
+    s = home_section('hv3-hear')
+    s = s.replace('aria-pressed="true" data-name=', 'aria-pressed="false" data-name=')
+    m = re.search(r'aria-pressed="false" data-name="' + re.escape(t['name']) + r'" data-banner="([^"]+)"', s)
+    s = s.replace(m.group(0), m.group(0).replace('aria-pressed="false"', 'aria-pressed="true"'))
+    s = s.replace(f'src="{A}hear-banner-hvac.webp" alt="" loading="lazy">', f'src="{m.group(1)}" alt="" loading="lazy">', 1)
+    s = s.replace('<p class="hv3-voice__title">HVAC</p>', f'<p class="hv3-voice__title">{t["name"]}</p>', 1)
+    return s
 
 
 def footer():
@@ -325,13 +373,15 @@ def build_pricing():
         ('Do you connect to my field service software?', 'Crew and Fleet connect to your field service software so bookings and call details sync with how you already work. Solo covers answering and booking.'),
         ('Do I need a new phone number?', 'No. Keep your business number and forward calls to Revo when you’re busy, after hours or all the time.'),
     ]
+    hero_inner += call_now()
     body = (hero('pricing', 'cta-cta-band.webp', hero_inner)
             + f'<main><section class="hv3-band"><div class="hv3-wrap"><div class="v3-plans">{plans}</div>'
             f'<div class="v3-assure">{assure}</div></div></section>'
             f'<section class="v3-section" aria-labelledby="start-title"><div class="hv3-wrap"><div class="v3-head v3-head--center"><p class="hv3-label">How to start</p>'
             f'<h2 class="v3-h2" id="start-title">Hear it on your own calls <span class="hv3-grad-light">before you pay.</span></h2></div>'
             f'<div class="v3-steps">{steps}</div></div></section>'
-            f'<section class="v3-section--tight" aria-labelledby="compare-title" style="padding-top:0"><div class="hv3-wrap"><div class="v3-head"><p class="hv3-label">Compare</p>'
+            + vs_block('Why pay for Revo instead of voicemail or a call center?', 'Voicemail loses the caller. A live answering service takes a message. Revo books the job.').replace('class="v3-section"', 'class="v3-section" style="padding-top:0"', 1)
+            + f'<section class="v3-section--tight" aria-labelledby="compare-title" style="padding-top:0"><div class="hv3-wrap"><div class="v3-head"><p class="hv3-label">Compare</p>'
             f'<h2 class="v3-h2" id="compare-title">Everything in each plan.</h2></div>{table}</div></section>'
             + faq_block('Pricing questions, answered.', faqs)
             + cta('Your next call', 'could be your next job.', 'Start with 10 free calls. No credit card.')
@@ -348,7 +398,7 @@ def build_industries():
                   f'<h1 class="v3-hero__title">Built for the trades <span class="hv3-grad-dark">that can’t miss a call.</span></h1>'
                   f'<p class="v3-hero__sub">Revo knows the calls your trade gets. It asks the right questions, handles urgent calls the way you say and books the right kind of visit, 24/7.</p>'
                   f'<div class="hv3-hero__ctas"><a class="hv3-btn hv3-btn--primary hv3-btn--lg" href="/start">Get started <img src="{A}icon-send-white.svg" alt=""></a>'
-                  f'<a class="hv3-btn hv3-btn--glass" href="#trades">Find your trade</a></div>')
+                  f'<a class="hv3-btn hv3-btn--glass" href="#trades">Find your trade</a></div>' + call_now())
     cards = ''.join(
         f'<a class="v3-trade-card" href="/v3/industries/{t["slug"]}"><img src="{A}{t["photo"]}" alt="" loading="lazy">'
         f'<span class="v3-trade-card__icon"><img src="{A}strip-icon-{t["icon"]}.svg" alt=""></span>'
@@ -390,7 +440,7 @@ def build_trade(t):
                   f'<p class="v3-hero__sub">Revo answers your {name.lower() if name != "HVAC" else "HVAC"} calls 24/7, asks the questions your {t["crew"]} would ask and books the job, following your script, hours and rules.</p>'
                   f'<div class="hv3-hero__ctas"><a class="hv3-btn hv3-btn--primary hv3-btn--lg" href="{start_url(t["start"])}">Start with 10 free calls <img src="{A}icon-send-white.svg" alt=""></a>'
                   + (f'<a class="hv3-btn hv3-btn--glass" href="#sample">Hear a sample call</a>' if t['sample'] else f'<a class="hv3-btn hv3-btn--glass" href="/v3/pricing">See pricing</a>')
-                  + '</div><ul class="hv3-proof" aria-label="Revo at a glance"><li><b>20M+</b><span>real calls trained on</span></li>'
+                  + '</div>' + call_now() + '<ul class="hv3-proof" aria-label="Revo at a glance"><li><b>20M+</b><span>real calls trained on</span></li>'
                   '<li><b>10 years</b><span>in home services</span></li><li><b>24/7</b><span>every call answered</span></li></ul>')
     steps = ''.join(f'<li><b>{n + 1}</b>{e(s)}</li>' for n, s in enumerate(t['steps']))
     scenario = (f'<section class="v3-section" aria-labelledby="scenario-title"><div class="hv3-wrap">'
@@ -427,7 +477,7 @@ def build_trade(t):
         ('What does it cost?', 'Plans start at $87.50/mo for your first 3 monthly payments, then $175/mo. You start with 10 free calls within 14 days, no credit card, and there’s no contract.'),
     ]
     body = (hero('industries', t['photo'], hero_inner)
-            + '<main>' + scenario + calls_sec + why + sample + how
+            + '<main>' + scenario + night_block(t) + calls_sec + hear_block(t) + vs_block().replace('class="v3-section"', 'class="v3-section" style="padding-top:0"', 1) + why + sample + how
             + home_section('hv3-pricing hv3-band').replace('href="/pricing"', 'href="/v3/pricing"')
             + faq_block(f'{name} questions, answered.', faqs)
             + f'<section class="v3-section--tight" aria-label="Other trades" style="padding-top:0"><div class="hv3-wrap"><div class="v3-head v3-head--center" style="margin-bottom:20px"><p class="hv3-label">Other trades</p></div>'

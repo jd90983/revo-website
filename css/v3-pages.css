@@ -172,3 +172,29 @@
 
 /* Sample call on a trade page: one sample, no tab rail, so no notch in the photo */
 .v3-sample-solo .hv3-sample__photo { -webkit-mask: none; mask: none; border-radius: 24px; right: 0; }
+
+/* Call Revo now (live demo line) */
+.v3-callnow { display: flex; align-items: center; gap: 8px; margin: 14px 0 0; font-size: 15px; color: rgba(255, 255, 255, .8); }
+.v3-callnow img { width: 18px; height: 18px; filter: brightness(0) invert(1); opacity: .8; }
+.v3-callnow a { color: #fff; font-weight: 600; white-space: nowrap; text-decoration: underline; text-underline-offset: 3px; }
+
+/* Revo vs. voicemail vs. answering service */
+.v3-vs td:first-child { font-weight: 600; color: var(--heading, #0b1220); }
+.v3-vs td { vertical-align: middle; }
+.v3-vs .v3-yes, .v3-vs .v3-no { margin-right: 8px; vertical-align: -4px; }
+
+/* One night of calls (Avoca-style timeline) */
+.v3-night { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 48px; align-items: center; padding: 56px; border-radius: 32px; background: #060b18 url('/images/home-v3/cta-cta-band.webp') center / cover; color: #fff; position: relative; overflow: hidden; }
+.v3-night::before { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(4, 8, 20, .94) 35%, rgba(4, 8, 20, .72)); }
+.v3-night > * { position: relative; }
+.v3-night .v3-h2 { color: #fff; }
+.v3-night .hv3-lead { color: rgba(255, 255, 255, .78); }
+.v3-night__note { margin-top: 16px; font-size: 13px; color: rgba(255, 255, 255, .55); }
+.v3-night__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.v3-night__list li { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 16px; align-items: center; padding: 14px 18px; border-radius: 18px; background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .14); backdrop-filter: blur(8px); }
+.v3-night__list time { font-weight: 700; font-size: 15px; white-space: nowrap; color: #9cc3ff; }
+.v3-night__list b { display: block; font-weight: 600; font-size: 15px; }
+.v3-night__list span { display: block; font-size: 14px; color: #7ee2a8; }
+@media (max-width: 1024px) { .v3-night { grid-template-columns: 1fr; gap: 28px; padding: 36px; } }
+@media (max-width: 640px) { .v3-night { padding: 24px 18px; border-radius: 24px; } .v3-night__list li { grid-template-columns: 1fr; gap: 4px; padding: 12px 14px; } .v3-vs { font-size: 14px; } }
+.v3-night-wrap { padding-top: 0; }
