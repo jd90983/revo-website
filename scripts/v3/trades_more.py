@@ -133,7 +133,7 @@ MORE = [
    [('Tenant requests', 'Gets the property and unit and handles it by your rules.'), ('Turnovers', 'Books cleanings and repairs.'), ('Recurring maintenance', 'Books visits on your calendar.'), EXISTING],
    ('Can Revo take tenant calls?', 'Yes. Revo gets the property and unit, follows your rules for urgent issues and books the visit.'),
    [('9:10 PM', 'AC out in a unit', 'Flagged urgent and texted you'), ('10:40 PM', 'Leaking toilet', 'Booked 8 AM'), ('7:00 AM', 'Turnover clean', 'Booked this week')]),
- T('tile', 'Tile', '/industry_tilling', None, 'tile contractor', 'installers',
+ T('tile', 'Tiling', '/industry_tilling', None, 'tile contractor', 'installers',
    '“How much to retile a bathroom floor?”', ['Asks room size and material', 'Shares your price ranges', 'Books the estimate'],
    'Floors, backsplashes, showers and repairs.',
    [('Floors and showers', 'Asks room size and material and shares your price ranges.'), ('Backsplashes', 'Books the estimate.'), ('Cracked tile repairs', 'Books the repair visit.'), EXISTING],
