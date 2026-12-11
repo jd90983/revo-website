@@ -166,7 +166,8 @@ def page(head_meta, body_html):
 </html>
 '''
 draft = page(DRAFT_META, draft_out)
-live = page(prod_meta, live_out)
+VERIFICATION_META = '  <meta name="business-profile-verification" content="bkLKOAC_4ayn6za9CBhfA9eOhxmGOaXfmdS_5sBnkus">'
+live = page(prod_meta + '\n' + VERIFICATION_META, live_out)
 (ROOT / 'home-draft.html').write_text(draft)
 (ROOT / 'index.html').write_text(live)
 print('wrote home-draft.html', len(draft), 'and index.html', len(live))
