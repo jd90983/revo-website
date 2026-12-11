@@ -284,14 +284,17 @@ def live_links(doc):
     return doc.replace('"/v3/industries"', '"/industries"').replace('"/v3/pricing"', '"/pricing"')
 
 
-def page(path, title, desc, active, body, needs_sample=False):
+def page(path, title, desc, active, body, needs_sample=False, robots=None, extra_head='', extra_scripts=''):
     canonical = '/' + path[:-5] if path != 'index.html' else '/'
+    robots_tag = f'\n  <meta name="robots" content="{robots}">' if robots else ''
+    extra_head_tag = '\n' + extra_head if extra_head else ''
     scripts = ''
     if needs_sample:
         scripts += '<script src="/js/hear-sample-config.js" defer></script>\n'
     scripts += '<script src="/js/home-v3.js" defer></script>\n'
     scripts += '<script src="/js/v3-utm.js" defer></script>\n'
     scripts += '<script src="/js/v3-nav.js" defer></script>\n'
+    scripts += extra_scripts
     doc = f'''<!DOCTYPE html>
 <html lang="en" data-revo-chat-theme="v3">
 <head>
@@ -309,7 +312,7 @@ def page(path, title, desc, active, body, needs_sample=False):
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{e(title)}">
   <meta name="twitter:description" content="{e(desc)}">
-  <meta name="description" content="{e(desc)}">
+  <meta name="description" content="{e(desc)}">{robots_tag}
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -320,7 +323,7 @@ def page(path, title, desc, active, body, needs_sample=False):
 
 {META_PIXEL}
 
-{TIKTOK}
+{TIKTOK}{extra_head_tag}
 </head>
 <body class="hv3">
 <!-- Google Tag Manager (noscript) -->
@@ -549,8 +552,90 @@ def build_trade(t):
                 'industries', body, needs_sample=bool(t['sample']))
 
 
+# ---------------------------------------------------------------- Sign-up flow pages (Figma block 5)
+def sample_section(default='home'):
+    s = home_section('hv3-sample')
+    for key in ('hammer', 'shield'):  # home services only on these pages
+        s = re.sub(r'\s*<button class="hv3-sample__tab"[^>]*data-key="%s"[^>]*>.*?</button>' % key, '', s, flags=re.S)
+    return s.replace('<section class="hv3-sample"', f'<section class="hv3-sample" id="sample" data-default="{default}"', 1)
+
+
+def steps3(items):
+    return ''.join(f'<div class="v3-step"><span class="hv3-step__num">{i + 1}</span><h3>{e(a)}</h3><p>{e(b)}</p></div>' for i, (a, b) in enumerate(items))
+
+
+def build_thank_you():
+    hero_inner = (f'<p class="hv3-label hv3-label--dark">Thank you</p>'
+                  f'<h1 class="v3-hero__title">You’re in. <span class="hv3-grad-dark">Let’s get Revo answering your calls.</span></h1>'
+                  f'<p class="v3-hero__sub">Finish setup in the Revo app: pick your Revo number, set your greeting and rules, then forward your calls. Most businesses are set up in about 10 minutes.</p>'
+                  f'<div class="hv3-hero__ctas"><a class="hv3-btn hv3-btn--primary hv3-btn--lg" href="{LOGIN}">Continue on the web <img src="{A}icon-send-white.svg" alt=""></a></div>'
+                  f'<div style="margin-top:20px">{BADGES}</div>')
+    body = (hero('', 'cta-cta-band.webp', hero_inner) + '<main>'
+            + f'<section class="v3-section" aria-labelledby="next-title"><div class="hv3-wrap"><div class="v3-head"><p class="hv3-label">What happens next</p>'
+            f'<h2 class="v3-h2" id="next-title">Three steps to <span class="hv3-grad-light">your first answered call.</span></h2></div>'
+            f'<div class="v3-steps">' + steps3([('Pick your Revo number', 'Choose the number Revo answers on. Keep your business number and forward to it.'),
+                                               ('Set your script and rules', 'Services, service area, hours and what counts as urgent.'),
+                                               ('Forward your calls', 'Revo answers your next 10 calls free, within 14 days.')]) + '</div>'
+            f'<div class="v3-help"><b>Questions about setup? Call support: <a href="tel:+18445231919">(844) 523-1919</a></b>'
+            f'<a class="hv3-btn hv3-btn--outline" href="tel:+18445231919">Call support</a></div></div></section></main>')
+    return page('thank-you.html', 'Thank You | Revo', 'You’re in. Finish setting up Revo in the app: pick your Revo number, set your rules and forward your calls.',
+                '', body, robots='noindex', extra_head="<script>if (window.fbq) fbq('track', 'Lead');</script>")
+
+
+def build_hear_sample():
+    hero_inner = (f'<p class="hv3-label hv3-label--dark">Hear a sample call</p>'
+                  f'<h1 class="v3-hero__title">Hear how Revo <span class="hv3-grad-dark">answers your customers.</span></h1>'
+                  f'<p class="v3-hero__sub">Pick a sample and listen. Acted example with a simulated caller.</p>'
+                  f'<div class="hv3-hero__ctas"><a class="hv3-btn hv3-btn--primary hv3-btn--lg" href="/start">Get started <img src="{A}icon-send-white.svg" alt=""></a>'
+                  f'<a class="hv3-btn hv3-btn--glass" href="#sample">Listen now</a></div>' + call_now())
+    body = (hero('product', 'hero-photo-blur.webp', hero_inner) + '<main>' + sample_section()
+            + home_section('hv3-hear') + cta('Hear it on', 'your own calls.') + '</main>')
+    return page('hear-a-sample-call.html', 'Hear a Sample Call | Revo - AI Receptionist',
+                'Hear an example call with Revo’s AI receptionist: an acted scenario that shows its clarity, professionalism, and natural tone.',
+                'product', body, needs_sample=True)
+
+
+def build_demo():
+    hero_inner = (f'<p class="hv3-label hv3-label--dark">AI receptionist · Home services</p>'
+                  f'<h1 class="v3-hero__title">AI receptionist for <span class="hv3-grad-dark">home service businesses.</span></h1>'
+                  f'<p class="v3-hero__sub">Revo answers customer calls while your crew is in the field. It collects the service request and job details, then sends you a clear call summary.</p>'
+                  f'<div class="hv3-hero__ctas"><a class="hv3-btn hv3-btn--primary hv3-btn--lg" href="#book-demo">Book a demo ↗</a>'
+                  f'<a class="hv3-btn hv3-btn--glass" href="#sample">Hear a sample ↓</a></div>')
+    book = ('<section id="book-demo" class="v3-section" aria-labelledby="book-title"><div class="hv3-wrap"><div class="v3-book">'
+            '<div class="v3-book__copy"><p class="hv3-label hv3-label--dark">Let’s talk about your calls</p>'
+            '<h2 class="v3-h2" id="book-title">See where Revo <span class="hv3-grad-dark">fits your home service business.</span></h2>'
+            '<p>Book a 10-minute session with Jorge. Discuss your trade, service requests and how your crew handles calls on-site or after hours.</p>'
+            '<ul><li>Your trade’s greeting and service intake needs</li><li>How your team handles the next step</li><li>The plan and setup your workflow requires</li></ul>'
+            '<p class="v3-book__note">Want to review plans first? <a href="/pricing">See current pricing and terms.</a></p></div>'
+            '<div class="v3-book__card"><div id="calendar-intro"><h3>Choose a time that works for you.</h3><p>Open Revo’s booking calendar to view availability and select a session.</p>'
+            '<a class="hv3-btn hv3-btn--primary hv3-btn--lg" id="load-calendar" href="https://api.leadconnectorhq.com/widget/bookings/revo-free-calls-10-minutes">Open booking calendar</a>'
+            '<p class="v3-book__note">The calendar is provided by LeadConnector. It loads when you choose to open it.</p></div>'
+            '<div id="calendar-holder"></div>'
+            '<a class="rd-calendar-fallback" href="https://api.leadconnectorhq.com/widget/bookings/revo-free-calls-10-minutes" target="_blank" rel="noopener noreferrer">Open calendar in a new tab ↗</a></div>'
+            '</div></div></section>')
+    how = (f'<section class="v3-section" aria-labelledby="clarity-title"><div class="hv3-wrap"><div class="v3-head"><p class="hv3-label">Less phone tag. More clarity.</p>'
+           f'<h2 class="v3-h2" id="clarity-title">A useful conversation. <span class="hv3-grad-light">A clearer next step.</span></h2></div><div class="v3-steps">'
+           + steps3([('Answer with your business in mind', 'Set the greeting, intake questions, hours and handling rules your customers should hear.'),
+                     ('Collect the details that matter', 'Capture the service request and callback details while your team is on-site.'),
+                     ('Make follow-up easier', 'Review the call summary and next steps. Appointment booking and team transfers depend on your plan and configuration.')])
+           + '</div></div></section>')
+    faqs = [('What does an AI receptionist do?', 'Revo answers calls and collects customer requests using your script, hours and rules. Call summaries help your team review the request and plan follow-up.'),
+            ('Will it work for my home service business?', 'Start with the questions and next steps your business needs. Use the demo to confirm the supported setup for your trade.')]
+    body = (hero('product', 'trade-hvac.webp', hero_inner) + '<main>' + how + sample_section() + book
+            + faq_block('A few things to know.', faqs) + '</main>')
+    return page('ai-receptionist-demo.html', 'AI Receptionist for Home Service Businesses | Book a Revo Demo',
+                'Revo answers calls for home service businesses while crews focus on the job. Capture service requests and job details. Book a demo.',
+                'product', body, needs_sample=True, robots='noindex, follow', extra_scripts='<script src="/js/revo-demo.js" defer></script>\n')
+
+
 if __name__ == '__main__':
-    made = [build_pricing(), build_industries()] + [build_trade(t) for t in TRADES]
+    import sys
+    sys.path.insert(0, str(Path(__file__).parent))
+    from trades_more import MORE
+    for t in MORE:
+        LIVE_URL[t['slug']] = t['live']
+        NIGHTS[t['slug']] = t['night']
+    made = [build_thank_you(), build_hear_sample(), build_demo(), build_pricing(), build_industries()] + [build_trade(t) for t in TRADES] + [build_trade(t) for t in MORE]
     for m in made:
         assert '{{' not in (ROOT / m).read_text(), m
         print('wrote', m)

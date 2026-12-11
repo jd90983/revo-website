@@ -225,3 +225,21 @@
   .v3-plan--pop .v3-feats-toggle { color: #9ec2ff; }
   .v3-plan:not(.is-open) .v3-feats { display: none; }
 }
+
+/* Sign-up flow pages (approved Figma block 5, Dec 11 2026) */
+.v3-help { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-top: 24px; padding: 24px 28px; border: 1px solid var(--line); border-radius: 20px; font-size: 17px; }
+.v3-help a:not(.hv3-btn) { color: var(--blue); }
+.v3-book { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 440px); gap: 48px; align-items: center; padding: 64px; border-radius: 40px; background: #040a1a; color: #fff; }
+.v3-book .v3-h2 { color: #fff; }
+.v3-book__copy p, .v3-book__copy li { color: rgba(255, 255, 255, .8); font-size: 17px; line-height: 1.55; }
+.v3-book__copy ul { margin: 16px 0; padding-left: 20px; }
+.v3-book__copy a, .v3-book__note a { color: #9ec2ff; }
+.v3-book__card { padding: 28px; border-radius: 24px; background: #fff; color: var(--heading); text-align: center; }
+.v3-book__card h3 { margin: 0 0 8px; font-size: 20px; }
+.v3-book__card p { color: var(--body); }
+.v3-book__card .hv3-btn { width: 100%; justify-content: center; margin: 12px 0; }
+.v3-book__note { font-size: 13px; color: var(--muted); }
+.v3-book__copy .v3-book__note { color: rgba(255, 255, 255, .6); }
+#calendar-holder iframe { display: block; width: 100%; height: 720px; border: 0; border-radius: 16px; }
+.rd-calendar-fallback { display: inline-block; margin-top: 8px; font-size: 14px; color: var(--blue); }
+@media (max-width: 1024px) { .v3-book { grid-template-columns: 1fr; padding: 32px 20px; border-radius: 28px; } }
