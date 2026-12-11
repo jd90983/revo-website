@@ -67,7 +67,7 @@ export function tradeSlug(value) {
 // Landing path: a site-relative path only, never a full URL.
 export function safeLandingPath(value) {
   const v = String(value || '').trim();
-  return /^\/[a-z0-9\-\/]{0,80}$/.test(v) ? v : '';
+  return /^\/[a-z0-9_\-\/]{0,80}$/.test(v) ? v : '';
 }
 
 export function isUsZip(value) {
