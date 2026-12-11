@@ -53,6 +53,10 @@ if (window.revoAdOptOut && !window.fbq) { window.fbq = window._fbq = function ()
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="stylesheet" href="/css/app-flow.css?v=8caca9f5d4">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/start-v3.css">
 <!-- Meta Pixel Code (stub; fbevents.js is loaded by revoLoadTags above) -->
 <script>
 if (!window.revoAdOptOut) {
@@ -65,8 +69,18 @@ fbq('track', 'PageView');
 </script>
 <!-- End Meta Pixel Code -->
 </head>
-<body class="af-on-step" data-progress="66">
+<body class="af-on-step sv3" data-progress="66">
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PFJBFLVF" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<aside class="sv3-brand" aria-label="Revo">
+  <div class="sv3-brand__bg" aria-hidden="true"><img src="/images/home-v3/cta-cta-band.webp" alt=""></div>
+  <div class="sv3-top"><a class="sv3-logo" href="/" aria-label="Revo home"><img src="/images/home-v3/hero-revo-logo.svg" alt="Revo"></a><a class="sv3-login" href="https://web.revoapp.ai/">Already have an account? <b>Log in</b></a></div>
+  <div>
+    <p class="sv3-label">Start free</p>
+    <p class="sv3-title">Your next 10 <span>calls are on us.</span></p>
+    <p class="sv3-sub"><span class="sv3-long">Revo answers, books the job and texts the caller, 24/7. Try it on your real calls before you pay.</span><span class="sv3-short">No credit card · About 10 minutes · No contract</span></p>
+    <ul class="sv3-list"><li>10 free calls within 14 days, no credit card</li><li>Set up in about 10 minutes</li><li>Keep your business number</li><li>No contract</li></ul>
+  </div>
+</aside>
 <div class="af-shell">
   <header class="af-rail"><div class="af-col">
     <div class="af-navrow af-brand-row"></div>
@@ -74,6 +88,7 @@ fbq('track', 'PageView');
   </div></header>
   <main class="af-main"><div class="af-col af-main">
     <form class="af-step af-step-dock" id="app-start-form" novalidate>
+      <ol class="sv3-steps" aria-label="Sign-up steps"><li class="is-on"><b>1</b>Business</li><li><b>2</b>Login</li><li><b>3</b>Revo number</li></ol>
       <span class="af-qico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.5-5h15L21 9"/><path d="M4 9v11h16V9"/><path d="M9 20v-6h6v6"/></svg></span>
       <h1 class="af-q">Tell us about your business</h1>
       <p class="af-lede">10 free calls. No credit card. Next, you’ll create your login and pick your Revo number.</p>

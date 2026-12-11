@@ -1,0 +1,48 @@
+/* /start in the new Revo branding (approved in Figma "Revo Web v3 · Para aprobación", Dec 11, 2026).
+   Only layout and skin: the form, its fields, ids and js/app-flow.js are unchanged. Loaded after app-flow.css on /start only. */
+:root { --af-font: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; --sv3-dark: #040a1a; --sv3-blue: #0f5ad7; }
+body.sv3 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 620px); min-height: 100vh; min-height: 100dvh; padding: 16px; gap: 0; }
+.sv3-brand { position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 48px; min-height: calc(100vh - 32px); padding: 28px 64px 64px; border-radius: 40px; overflow: hidden; color: #fff; background: var(--sv3-dark); }
+.sv3-brand__bg { position: absolute; inset: 0; z-index: 0; }
+.sv3-brand__bg img { width: 100%; height: 100%; object-fit: cover; }
+.sv3-brand__bg::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(4, 10, 26, .94) 30%, rgba(4, 10, 26, .7)); }
+.sv3-brand > *:not(.sv3-brand__bg) { position: relative; z-index: 1; }
+.sv3-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.sv3-logo img { display: block; width: 92px; height: auto; }
+.sv3-login { color: rgba(255, 255, 255, .8); font-size: 15px; font-weight: 500; text-decoration: none; }
+.sv3-login b { color: #fff; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.sv3-label { margin: 0 0 18px; font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: rgba(255, 255, 255, .7); }
+.sv3-title { margin: 0; max-width: 11em; font-size: clamp(40px, 4.6vw, 64px); line-height: 1.04; font-weight: 600; letter-spacing: -.03em; text-wrap: balance; }
+.sv3-title span { color: #7fa9ff; }
+.sv3-sub { margin: 20px 0 0; max-width: 32em; font-size: 19px; line-height: 1.5; color: rgba(255, 255, 255, .8); }
+.sv3-list { display: grid; gap: 14px; margin: 28px 0 0; padding: 0; list-style: none; }
+.sv3-list li { display: flex; align-items: center; gap: 12px; font-size: 16px; font-weight: 500; }
+.sv3-list li::before { content: '✓'; display: grid; place-items: center; flex: none; width: 24px; height: 24px; border-radius: 50%; background: rgba(255, 255, 255, .12); color: #9ec2ff; font-size: 12px; font-weight: 700; }
+/* form column */
+.sv3 .af-shell { min-height: 0; justify-content: center; padding: 24px 0; }
+.sv3 .af-rail { background: transparent; }
+.sv3 .af-main { flex: 0 0 auto; }
+.sv3 .af-main > .af-col { max-width: 560px; }
+.sv3 .af-step-dock { padding: 36px 40px 28px; border: 1px solid #dee5ee; border-radius: 28px; background: #fff; box-shadow: 0 24px 40px -18px rgba(5, 10, 26, .18); }
+.sv3 .af-dock { position: static; padding: 16px 0 0; border-top: 0; }
+.sv3 .af-cta { border-radius: 100px; min-height: 58px; background: linear-gradient(90deg, #3ba1ff, #0f59d6 55%, #0c48ac); }
+.sv3 .af-field input, .sv3 .af-field select { border-radius: 14px; }
+.sv3-steps { display: flex; align-items: center; gap: 10px; margin: 0 0 18px; padding: 0; list-style: none; font-size: 13px; font-weight: 500; color: #848a99; }
+.sv3-steps li { display: flex; align-items: center; gap: 8px; }
+.sv3-steps li + li::before { content: '—'; color: #c4cad6; margin-right: 2px; }
+.sv3-steps b { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: #f5f7fa; color: #4b5468; font-size: 12px; }
+.sv3-steps .is-on { color: #040a1a; font-weight: 600; }
+.sv3-steps .is-on b { background: var(--sv3-blue); color: #fff; }
+@media (max-width: 1023px) {
+  body.sv3 { display: block; padding: 0; }
+  .sv3-brand { min-height: 0; gap: 18px; padding: 16px 20px 28px; border-radius: 0; }
+  .sv3-label, .sv3-list { display: none; }
+  .sv3-title { font-size: 32px; }
+  .sv3-sub { margin-top: 12px; font-size: 14px; }
+  .sv3-sub .sv3-long { display: none; }
+  .sv3 .af-shell { padding: 0; }
+  .sv3 .af-step-dock { padding: 20px 0 0; border: 0; box-shadow: none; }
+  .sv3 .af-dock { position: sticky; padding: 12px 0 calc(12px + env(safe-area-inset-bottom)); border-top: 1px solid var(--af-line); }
+}
+.sv3-short { display: none; }
+@media (max-width: 1023px) { .sv3-short { display: inline; } }
