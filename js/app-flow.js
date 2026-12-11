@@ -32,7 +32,7 @@
       if (ok) out[k] = all[0];
     });
     var lp = params.get('lp');
-    if (lp && /^\/[a-z0-9\-\/]{0,80}$/.test(lp)) out.lp = lp;
+    if (lp && /^\/[a-z0-9_\-\/]{0,80}$/.test(lp)) out.lp = lp;
     return out;
   }
 
