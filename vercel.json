@@ -2,6 +2,76 @@
   "outputDirectory": ".seo-dist",
   "redirects": [
     {
+      "source": "/industry_home_service",
+      "destination": "/industries",
+      "permanent": true
+    },
+    {
+      "source": "/industry_building_construction_trades",
+      "destination": "/industry_construction",
+      "permanent": true
+    },
+    {
+      "source": "/industry_small_business",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/industry_computer_repair",
+      "destination": "/industries",
+      "permanent": true
+    },
+    {
+      "source": "/industry_corporate_government",
+      "destination": "/industries",
+      "permanent": true
+    },
+    {
+      "source": "/industry_financial_service",
+      "destination": "/industries",
+      "permanent": true
+    },
+    {
+      "source": "/industry_healthcare_medical",
+      "destination": "/industries",
+      "permanent": true
+    },
+    {
+      "source": "/industry_it_technology_communications",
+      "destination": "/industries",
+      "permanent": true
+    },
+    {
+      "source": "/industry_legal",
+      "destination": "/industries",
+      "permanent": true
+    },
+    {
+      "source": "/industry_retail_ecommerce",
+      "destination": "/industries",
+      "permanent": true
+    },
+    {
+      "source": "/industry_tourism_travel_hospitality",
+      "destination": "/industries",
+      "permanent": true
+    },
+    {
+      "source": "/industry_franchises",
+      "destination": "/industries",
+      "permanent": true
+    },
+    {
+      "source": "/industry_marketing_media_advertising",
+      "destination": "/industries",
+      "permanent": true
+    },
+    {
+      "source": "/industry_real_estate_property_management",
+      "destination": "/industries",
+      "permanent": true
+    },
+    {
       "source": "/ai-answering-service/after-hours.html",
       "destination": "https://www.revoapp.ai/ai-answering-service/after-hours",
       "permanent": true
@@ -2163,7 +2233,7 @@
     },
     {
       "source": "/industry_home_service.html",
-      "destination": "https://www.revoapp.ai/industry_home_service",
+      "destination": "/industries",
       "permanent": true
     },
     {
@@ -2173,7 +2243,7 @@
     },
     {
       "source": "/industry_it_technology_communications.html",
-      "destination": "https://www.revoapp.ai/industry_it_technology_communications",
+      "destination": "/industries",
       "permanent": true
     },
     {
@@ -2208,7 +2278,7 @@
     },
     {
       "source": "/industry_small_business.html",
-      "destination": "https://www.revoapp.ai/industry_small_business",
+      "destination": "/",
       "permanent": true
     },
     {
@@ -2248,7 +2318,7 @@
     },
     {
       "source": "/industry_retail_ecommerce.html",
-      "destination": "https://www.revoapp.ai/industry_retail_ecommerce",
+      "destination": "/industries",
       "permanent": true
     },
     {
@@ -2278,7 +2348,7 @@
     },
     {
       "source": "/industry_tourism_travel_hospitality.html",
-      "destination": "https://www.revoapp.ai/industry_tourism_travel_hospitality",
+      "destination": "/industries",
       "permanent": true
     },
     {
@@ -2313,12 +2383,12 @@
     },
     {
       "source": "/industry_computer_repair.html",
-      "destination": "https://www.revoapp.ai/industry_computer_repair",
+      "destination": "/industries",
       "permanent": true
     },
     {
       "source": "/industry_marketing_media_advertising.html",
-      "destination": "https://www.revoapp.ai/industry_marketing_media_advertising",
+      "destination": "/industries",
       "permanent": true
     },
     {
@@ -2333,7 +2403,7 @@
     },
     {
       "source": "/industry_franchises.html",
-      "destination": "https://www.revoapp.ai/industry_franchises",
+      "destination": "/industries",
       "permanent": true
     },
     {
@@ -2343,7 +2413,7 @@
     },
     {
       "source": "/industry_healthcare_medical.html",
-      "destination": "https://www.revoapp.ai/industry_healthcare_medical",
+      "destination": "/industries",
       "permanent": true
     },
     {
@@ -2358,7 +2428,7 @@
     },
     {
       "source": "/industry_corporate_government.html",
-      "destination": "https://www.revoapp.ai/industry_corporate_government",
+      "destination": "/industries",
       "permanent": true
     },
     {
@@ -2368,7 +2438,7 @@
     },
     {
       "source": "/industry_building_construction_trades.html",
-      "destination": "https://www.revoapp.ai/industry_building_construction_trades",
+      "destination": "/industry_construction",
       "permanent": true
     },
     {
@@ -2388,7 +2458,7 @@
     },
     {
       "source": "/industry_legal.html",
-      "destination": "https://www.revoapp.ai/industry_legal",
+      "destination": "/industries",
       "permanent": true
     },
     {
@@ -2413,7 +2483,7 @@
     },
     {
       "source": "/industry_financial_service.html",
-      "destination": "https://www.revoapp.ai/industry_financial_service",
+      "destination": "/industries",
       "permanent": true
     },
     {
@@ -2433,7 +2503,7 @@
     },
     {
       "source": "/industry_real_estate_property_management.html",
-      "destination": "https://www.revoapp.ai/industry_real_estate_property_management",
+      "destination": "/industries",
       "permanent": true
     },
     {
@@ -2592,16 +2662,8 @@
       "destination": "/industry_pest_control.html"
     },
     {
-      "source": "/industry_home_service",
-      "destination": "/industry_home_service.html"
-    },
-    {
       "source": "/industry_towing",
       "destination": "/industry_towing.html"
-    },
-    {
-      "source": "/industry_it_technology_communications",
-      "destination": "/industry_it_technology_communications.html"
     },
     {
       "source": "/industries",
@@ -2622,10 +2684,6 @@
     {
       "source": "/industry_chimney_sweep",
       "destination": "/industry_chimney_sweep.html"
-    },
-    {
-      "source": "/industry_small_business",
-      "destination": "/industry_small_business.html"
     },
     {
       "source": "/privacy-policy",
@@ -2660,10 +2718,6 @@
       "destination": "/industry_appliance_repair.html"
     },
     {
-      "source": "/industry_retail_ecommerce",
-      "destination": "/industry_retail_ecommerce.html"
-    },
-    {
       "source": "/industry_lawn_care",
       "destination": "/industry_lawn_care.html"
     },
@@ -2682,10 +2736,6 @@
     {
       "source": "/industry_landscape",
       "destination": "/industry_landscape.html"
-    },
-    {
-      "source": "/industry_tourism_travel_hospitality",
-      "destination": "/industry_tourism_travel_hospitality.html"
     },
     {
       "source": "/industry_carpet_cleaning",
@@ -2712,14 +2762,6 @@
       "destination": "/industry_solar_installation.html"
     },
     {
-      "source": "/industry_computer_repair",
-      "destination": "/industry_computer_repair.html"
-    },
-    {
-      "source": "/industry_marketing_media_advertising",
-      "destination": "/industry_marketing_media_advertising.html"
-    },
-    {
       "source": "/industry_tilling",
       "destination": "/industry_tilling.html"
     },
@@ -2728,16 +2770,8 @@
       "destination": "/industry_roofing.html"
     },
     {
-      "source": "/industry_franchises",
-      "destination": "/industry_franchises.html"
-    },
-    {
       "source": "/industry_alarm_security",
       "destination": "/industry_alarm_security.html"
-    },
-    {
-      "source": "/industry_healthcare_medical",
-      "destination": "/industry_healthcare_medical.html"
     },
     {
       "source": "/terms-of-service",
@@ -2752,16 +2786,8 @@
       "destination": "/industry_plumbing.html"
     },
     {
-      "source": "/industry_corporate_government",
-      "destination": "/industry_corporate_government.html"
-    },
-    {
       "source": "/download",
       "destination": "/download.html"
-    },
-    {
-      "source": "/industry_building_construction_trades",
-      "destination": "/industry_building_construction_trades.html"
     },
     {
       "source": "/industry_handyman",
@@ -2774,10 +2800,6 @@
     {
       "source": "/revo-landing-page-campaign-1",
       "destination": "/revo-landing-page-campaign-1.html"
-    },
-    {
-      "source": "/industry_legal",
-      "destination": "/industry_legal.html"
     },
     {
       "source": "/industry_restoration",
@@ -2796,10 +2818,6 @@
       "destination": "/industry_snow_removal.html"
     },
     {
-      "source": "/industry_financial_service",
-      "destination": "/industry_financial_service.html"
-    },
-    {
       "source": "/download-copy",
       "destination": "/download-copy.html"
     },
@@ -2810,10 +2828,6 @@
     {
       "source": "/industry_property_maintenance",
       "destination": "/industry_property_maintenance.html"
-    },
-    {
-      "source": "/industry_real_estate_property_management",
-      "destination": "/industry_real_estate_property_management.html"
     },
     {
       "source": "/industry_painting",

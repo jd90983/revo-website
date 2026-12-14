@@ -77,16 +77,11 @@ test('pricing keeps its canonical and matching social descriptions after the app
  const description=html.match(/<meta name="description" content="([^"]+)"/)[1];
  for(const name of ['og:description','twitter:description'])assert.ok(html.includes((name.startsWith('og')?'property':'name')+'="'+name+'" content="'+description+'"'));
 });
-test('the static small-business page retains its canonical and exposes the tracked demo destination',()=>{
- for(const path of ['industry_small_business']){
-  const html=read(path+'.html');
-  assert.equal((html.match(/data-seo-demo-cta="hero"/g)||[]).length,1);
-  assert.ok(html.includes('href="/ai-receptionist-demo#book-demo" data-seo-demo-cta="hero"'));
-  assert.ok(html.includes('rel="canonical" href="https://www.revoapp.ai/'+path+'"'));
-  assert.equal((html.match(/src="\/js\/seo-demo-cta.js"/g)||[]).length,1);
-  const description=html.match(/<meta name="description" content="([^"]+)"/)[1];
-  for(const name of ['og:description','twitter:description'])assert.ok(html.includes('property="'+name+'" content="'+description+'"'));
- }
+test('legacy small-business page now 301s home (SEO/AEO report, Jorge 2026-12-14)',()=>{
+ const v=JSON.parse(read('vercel.json'));
+ const r=v.redirects.find(x=>x.source==='/industry_small_business');
+ assert.ok(r&&r.destination==='/'&&r.permanent===true);
+ assert.ok(!read('sitemap.xml').includes('<loc>https://www.revoapp.ai/industry_small_business</loc>'));
 });
 test('approved v0 copy, titles, descriptions and article paragraphs are retained',()=>{
  const source=read('evidence/2026-11-02/approved-copy-v0.txt');
@@ -122,7 +117,9 @@ test('demo clicks require consent, are deduplicated, and never replace campaigns
 test('sitemap additions exclude the five noindex destinations and includes factually corrected industry pages',()=>{
  const sitemap=read('sitemap.xml');
  for(const path of ['ai-receptionist-demo','download','download-copy','revo-landing-page-campaign-1','thank-you'])assert.ok(!sitemap.includes('<loc>https://www.revoapp.ai/'+path+'</loc>'));
- for(const path of ['industry_tilling','industry_alarm_security','industry_window_cleaning','industry_construction','industry_building_construction_trades','industry_general_contracting','industry_franchises','industry_marketing_media_advertising','industry_real_estate_property_management'])assert.ok(sitemap.includes('<loc>https://www.revoapp.ai/'+path+'</loc>'));
+ for(const path of ['industry_tilling','industry_alarm_security','industry_window_cleaning','industry_construction','industry_general_contracting'])assert.ok(sitemap.includes('<loc>https://www.revoapp.ai/'+path+'</loc>'));
+ // Legacy industry pages redirect since 2026-12-14 (SEO/AEO report): not in the sitemap.
+ for(const path of ['industry_building_construction_trades','industry_franchises','industry_marketing_media_advertising','industry_real_estate_property_management'])assert.ok(!sitemap.includes('<loc>https://www.revoapp.ai/'+path+'</loc>'));
  const tile=read('industry_tilling.html');assert.ok(tile.includes('Tiling'));assert.ok(!tile.includes('Tilling'));assert.ok(!tile.includes('home-service-testimonial-quote'));assert.ok(!tile.includes('data-target='));
  assert.equal(JSON.parse(read('seo/app/site.config.json')).acquisitionEnabled,false);
 });
