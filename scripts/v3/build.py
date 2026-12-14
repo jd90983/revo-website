@@ -634,10 +634,11 @@ if __name__ == '__main__':
     sys.path.insert(0, str(Path(__file__).parent))
     from trades_more import MORE
     import locksmith
+    import hvac
     for t in MORE:
         LIVE_URL[t['slug']] = t['live']
         NIGHTS[t['slug']] = t['night']
-    made = [build_thank_you(), build_hear_sample(), build_demo(), build_pricing(), build_industries()] + [locksmith.build(t, sys.modules[__name__]) if t['slug'] == 'locksmith' else build_trade(t) for t in TRADES] + [build_trade(t) for t in MORE]
+    made = [build_thank_you(), build_hear_sample(), build_demo(), build_pricing(), build_industries()] + [locksmith.build(t, sys.modules[__name__]) if t['slug'] == 'locksmith' else hvac.build(t, sys.modules[__name__]) if t['slug'] == 'hvac' else build_trade(t) for t in TRADES] + [build_trade(t) for t in MORE]
     for m in made:
         assert '{{' not in (ROOT / m).read_text(), m
         print('wrote', m)
