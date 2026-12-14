@@ -40,7 +40,7 @@ FAQS = [
      'In our example call, Revo asks what service the caller needs, the service address, their first name and the best callback number. '
      'It reads the address and phone number back to confirm them. You set the script, so you can adjust what Revo asks.'),
     ('What does my business receive after the call?',
-     'A call summary in the Revo app with who called, their callback number, the address and what they need, plus the call recording. '
+     'A call summary in the Revo app with who called, their callback number, the address and what they need. On Crew and Fleet plans, the call recording is there too. '
      'You have everything you need to call back without listening to a voicemail.'),
     ('What happens after the call?',
      'Revo tells the caller to keep their line open for a call back from your team. Your team calls back, confirms the price and arrival time, '
@@ -81,7 +81,7 @@ def build(t, h):
         ('What Revo asks', 'Revo confirms the caller needs a locksmith, then asks for:',
          ['The service they need (here, unlocking the front door)', 'The service address, read back to confirm it',
           'Their first name, confirmed', 'The best callback number, read back to confirm it']),
-        ('What you get', 'A call summary in the Revo app with who called, their callback number, the address and what they need. The call recording is there too.', None),
+        ('What you get', 'A call summary in the Revo app with who called, their callback number, the address and what they need. On Crew and Fleet, the call recording is there too.', None),
         ('Who takes the next step', 'You do. Revo tells the caller to keep their line open for a call back from your team. '
          'You confirm the price and arrival time, and you decide whether to take the job.', None),
     ]
@@ -106,7 +106,7 @@ def build(t, h):
            f'<p class="hv3-lead">Most businesses are set up in about 10 minutes.</p></div><div class="v3-steps">'
            + h.steps3([('Set your script', 'Tell Revo your services, service area, hours and what counts as urgent.'),
                        ('Forward your calls', 'Keep your business number. Forward it to Revo when you’re busy, after hours or all the time.'),
-                       ('Call back from the summary', 'Every call lands in the Revo app with the caller’s details and the recording.')])
+                       ('Call back from the summary', 'Every call lands in the Revo app with the caller’s details and what they need.')])
            + '</div></div></section>')
 
     calls = ''.join(f'<div class="v3-call"><i><img src="{A}strip-icon-key.svg" alt=""></i><div><b>{e(a)}</b><span>{e(b)}</span></div></div>' for a, b in CALLS)
