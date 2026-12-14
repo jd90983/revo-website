@@ -86,6 +86,11 @@ export function registryErrors(pages, options = {}) {
       const ctas = page.reviewedCtas;
       if (!ctas || !nonEmpty(ctas.primary?.label) || ctas.primary?.href !== '/pricing' || !nonEmpty(ctas.secondary?.label) || ctas.secondary?.href !== '/hear-a-sample-call') fail('reviewedCtas must use the reviewed pricing and sample destinations');
     }
+    if (page.seoTitle !== undefined && (!isText(page.seoTitle, [10, 70]) || !page.seoTitle.endsWith(' | Revo'))) fail('seoTitle must be 10-70 characters and end with " | Revo"');
+    if (page.tradeLink !== undefined) {
+      const link = page.tradeLink;
+      if (!link || !isText(link.text, [3, 120]) || !isText(link.label, [3, 60]) || typeof link.href !== 'string' || !/^\/industry_[a-z_]+$/.test(link.href)) fail('tradeLink needs text, label and an /industry_<trade> href');
+    }
     if (!PRICING_VARIANTS.includes(page.pricingVariant)) fail(`pricingVariant must be one of ${PRICING_VARIANTS.join(', ')}`);
     if (!isText(page.title, LIMITS.title)) fail(`title must be ${LIMITS.title[0]}-${LIMITS.title[1]} characters, without outer spaces`);
     // Preserve the owner's exact November 2 v0 wording (161 characters), without
