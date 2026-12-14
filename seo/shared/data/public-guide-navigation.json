@@ -1296,7 +1296,7 @@
   },
   {
     "slug": "free-scheduling-software-small-business",
-    "label": "Service-business operating guide",
+    "label": "Choosing free tools",
     "template": "workflow"
   },
   {
@@ -1496,7 +1496,7 @@
   },
   {
     "slug": "3cx-ai-receptionist",
-    "label": "Reception buying decisions",
+    "label": "Reception Setup Decisions",
     "template": "workflow"
   },
   {
@@ -1661,7 +1661,7 @@
   },
   {
     "slug": "answer-kc",
-    "label": "Home-service buying guide",
+    "label": "For Service Business Owners",
     "template": "workflow"
   },
   {
@@ -2047,6 +2047,46 @@
   {
     "slug": "ai-voice-agent-for-customer-support",
     "label": "Customers needing quick answers",
+    "template": "workflow"
+  },
+  {
+    "slug": "ai-phone-assistant-github",
+    "label": "Too many calls to answer",
+    "template": "workflow"
+  },
+  {
+    "slug": "best-ai-phone-assistant-app",
+    "label": "Never miss a call again",
+    "template": "workflow"
+  },
+  {
+    "slug": "out-of-hours-call-handling-service",
+    "label": "Calls when the office is closed",
+    "template": "workflow"
+  },
+  {
+    "slug": "call-handling-service-uk",
+    "label": "Busy days and constant phone calls",
+    "template": "workflow"
+  },
+  {
+    "slug": "voice-ai-agent-building-tutorial",
+    "label": "Missed calls from new clients",
+    "template": "workflow"
+  },
+  {
+    "slug": "x-ai-voice-agent-builder",
+    "label": "Too many calls to handle",
+    "template": "workflow"
+  },
+  {
+    "slug": "salesforce-ai-voice-agent",
+    "label": "After-hours inquiries",
+    "template": "workflow"
+  },
+  {
+    "slug": "google-ai-voice-agent",
+    "label": "Customers want fast answers",
     "template": "workflow"
   }
 ]
