@@ -466,7 +466,7 @@ def build_industries():
     cards = ''.join(
         f'<a class="v3-trade-card" href="/v3/industries/{t["slug"]}"><img src="{A}{t["photo"]}" alt="" loading="lazy">'
         f'<span class="v3-trade-card__icon"><img src="{A}strip-icon-{t["icon"]}.svg" alt=""></span>'
-        f'<h3>{t["name"]}</h3><p>{e(t["card"])}</p><span class="go">See how it works →</span></a>' for t in TRADES)
+        f'<h3>{t["name"]}</h3><p>{e(t["card"])}</p><span class="go">{"HVAC answering service" if t["name"]=="HVAC" else "See how it works"} →</span></a>' for t in TRADES)
     more = ''.join(f'<a href="/{slug}">{e(n)}</a>' for n, slug in MORE_INDUSTRIES)
     does = ''.join(f'<div><i><img src="{A}{ic}" alt=""></i><b>{a}</b><span>{b}</span></div>' for ic, a, b in [
         ('support-icon-phone.svg', 'Answers every call', 'Day, night and weekends, in a natural voice that sounds like your front desk. Never voicemail.'),

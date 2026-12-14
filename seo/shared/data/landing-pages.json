@@ -6833,7 +6833,7 @@
     "template": "workflow",
     "pricingVariant": "full",
     "slug": "hvac-after-hours-answering",
-    "title": "HVAC Answering Service for After-Hours and On-Call Calls",
+    "title": "After-Hours HVAC Answering for No-Heat and No-Cool Calls",
     "description": "An HVAC answering service for calls after your office closes: capture no-heat and no-cooling calls, maintenance requests and callbacks under your on-call rules.",
     "navigationLabel": "HVAC answering service",
     "eyebrow": "HVAC calls after hours",
@@ -6930,13 +6930,19 @@
       "kind": "owner-approved-exact-copy",
       "reference": "Owner-approved exact public copy; evidence/2026-11-06/mixed-batch-approved-public-copy.txt SHA256 c00505bdde4985a1da9565636df4e2752e9d7f4181530e7555e6af812d18fd32; keywords and copy approved by Jorge Perez in chat on November 6, 2026; implementation by Claude"
     },
-    "editorialDate": "2026-11-06",
+    "editorialDate": "2026-12-14",
     "publicationStatus": "approved",
     "review": {
       "reviewer": "Jorge Perez (owner)",
-      "reviewedAt": "2026-11-06",
-      "contentHash": "sha256:15048f12ff083ec9008bae61abaa87b9262217a998d21e579b99c88d59cbb732",
-      "note": "Jorge Perez (owner) approved keywords and exact copy in chat November 6, 2026; implemented by Claude"
+      "reviewedAt": "2026-12-14",
+      "contentHash": "sha256:ee0e651969087cbfd1f9b1c90b54c2471c994b62e7fb1b156c067b1f9d15eb7d",
+      "note": "Jorge Perez (owner) supplied the /industry_hvac copy brief (guide title, H1 and HVAC answering service links) and asked for this PR in chat December 14, 2026; implemented by Claude"
+    },
+    "seoTitle": "After-Hours HVAC Answering: No-Heat & No-Cool Calls | Revo",
+    "tradeLink": {
+      "text": "For plans, pricing and an example HVAC call, see our",
+      "label": "HVAC answering service",
+      "href": "/industry_hvac"
     }
   },
   {
@@ -8354,11 +8360,17 @@
     },
     "publicationStatus": "approved",
     "review": {
-      "reviewer": "Jorge — explicit approval to review and publish this 20-page batch",
-      "reviewedAt": "2026-10-16",
-      "contentHash": "sha256:cdf59a90b2e2bfddc67ea67b5aeecc1f5168a3cb534fd9f477836e8a1ed8ae96",
-      "note": "User-authorized publication following final visual review. Official HTTPS source paths populate the template references; source links also sit beside operating limits."
-    }
+      "reviewer": "Jorge Perez (owner)",
+      "reviewedAt": "2026-12-14",
+      "contentHash": "sha256:c45d157ff285410cbcde50ce460df5e7df7592d83a084f63d91c7fa509f34d6f",
+      "note": "Jorge Perez (owner) supplied the /industry_hvac copy brief (guide title, H1 and HVAC answering service links) and asked for this PR in chat December 14, 2026; implemented by Claude"
+    },
+    "tradeLink": {
+      "text": "For after-hours coverage, pricing and an example call, see our",
+      "label": "HVAC answering service",
+      "href": "/industry_hvac"
+    },
+    "editorialDate": "2026-12-14"
   },
   {
     "template": "workflow",
@@ -21781,17 +21793,22 @@
       "https://heyrosie.com/pricing"
     ],
     "takeaway": "Choose against permitted job actions and the resulting record, then verify the exception path.",
-    "editorialDate": "2026-10-23",
+    "editorialDate": "2026-12-14",
     "source": {
       "kind": "manual",
       "reference": "Factual table correction verified against ServiceTitan Basic Phones/Phones Pro FAQ: reschedule permission governs confirmation; cancellation separate. No approval recorded. (batch 2026-10-23-servicetitan-confirm-permission)"
     },
     "publicationStatus": "approved",
     "review": {
-      "reviewer": "Jorge",
-      "reviewedAt": "2026-10-23",
-      "contentHash": "sha256:8d0b212ce147ce4c7190af3c6bfca68073a82f23f49be7d2292244bc75a20426",
-      "note": "Human editorial approval by Jorge on 2026-10-23, recorded by Codex as operator. Exact reviewed cohort: Library PDF version1 and JSON version4; source content commit41ce8046859ec535fa665a0852fd437c97dd6e03. Publication remains conditional on CI and visual QA."
+      "reviewer": "Jorge Perez (owner)",
+      "reviewedAt": "2026-12-14",
+      "contentHash": "sha256:adaeeb16bdfa5357e181c9e1b8b131bc57495c54cc6d6d4fb0d5b78e3960020c",
+      "note": "Jorge Perez (owner) supplied the /industry_hvac copy brief (guide title, H1 and HVAC answering service links) and asked for this PR in chat December 14, 2026; implemented by Claude"
+    },
+    "tradeLink": {
+      "text": "To see how Revo itself handles HVAC calls, see our",
+      "label": "HVAC answering service",
+      "href": "/industry_hvac"
     }
   },
   {
@@ -35257,7 +35274,7 @@
     ],
     "template": "workflow",
     "pricingVariant": "full",
-    "editorialDate": "2026-11-05",
+    "editorialDate": "2026-12-14",
     "markdownArticle": {
       "content": "# AI for HVAC Business: Where It Helps and Where It Does Not\n\nAI for an HVAC business is most useful on the phone. Peak season brings more calls than the office can answer, and the calls that matter most often come at night. The work that needs a technician still needs a technician.\n\nPublished by Revo, which sells an AI receptionist for home service businesses. Reviewed November 5, 2026.\n\n## Peak season calls and maintenance booking\nOn the first hot or cold week, the phones ring while every tech is out and the office is already busy. An AI receptionist can answer each call, collect the address and the problem, and book into your open slots so callers are not left on hold or sent to voicemail.\n\nMaintenance and tune-up calls are routine and easy to standardize. Set the questions once, such as system type, last service and preferred days, and let the AI book them into the windows you choose, so your dispatcher keeps time for urgent work.\n\n## After-hours no-heat and no-cool calls\nA no-heat call in winter or a no-cool call in summer should not wait until morning by default. Decide your rules ahead of time: which situations go to the on-call tech, which get booked for first thing, and what the caller hears either way.\n\n## What not to automate\nKeep diagnosis and pricing human. An AI receptionist should not guess what is wrong with a system or quote a repair or replacement over the phone. It should capture the details clearly so the technician arrives prepared.\n\n## Where Revo fits\nRevo covers the phone part: it answers 24/7, books with your hours and rules, sends SMS follow-up and logs a summary of each call. On Crew and Fleet it can transfer urgent calls to your team and connect to your field service software. Plans start from $87.50/mo at launch. [See Revo's plans](/pricing)\n\n## Frequently asked questions\n### Can Revo send a no-heat call to my on-call tech?\nYes, on Crew and Fleet, using the transfer rules you set.\n### Will Revo quote prices to callers?\nOnly what you put in your script. Most HVAC owners keep quotes for the technician.\n",
       "sha256": "ac76012ca0ff5e8cb4323c163807a917c3c8e3d6f6dc66777169ecab46b550e3",
@@ -35274,9 +35291,14 @@
     "publicationStatus": "approved",
     "review": {
       "reviewer": "Jorge Perez (owner)",
-      "reviewedAt": "2026-11-05",
-      "contentHash": "sha256:b341e8a5ed2775f9fdbc31787f53779236169d43096e0a72e9bbfa2a696080f1",
-      "note": "Jorge Perez (owner) approved keywords and exact copy in chat November 5, 2026; implemented by Claude"
+      "reviewedAt": "2026-12-14",
+      "contentHash": "sha256:8202f096de9114e48f848b381d2a599fc0aa3acf3ca4cf94ae65ff0b091b1513",
+      "note": "Jorge Perez (owner) supplied the /industry_hvac copy brief (guide title, H1 and HVAC answering service links) and asked for this PR in chat December 14, 2026; implemented by Claude"
+    },
+    "tradeLink": {
+      "text": "For the full HVAC setup, plans and pricing, see our",
+      "label": "HVAC answering service",
+      "href": "/industry_hvac"
     }
   },
   {
@@ -35634,7 +35656,7 @@
     ],
     "template": "workflow",
     "pricingVariant": "full",
-    "editorialDate": "2026-11-05",
+    "editorialDate": "2026-12-14",
     "markdownArticle": {
       "content": "# HVAC Call Center Alternative: When AI Answering Fits\n\nMany HVAC contractors look at an outsourced call center when the phone gets busier than the office can handle. An AI receptionist is an alternative for the calls that follow a clear pattern: new service requests, maintenance visits and questions about hours or service area.\n\nPublished by Revo, which sells an AI receptionist for home service businesses. Reviewed November 5, 2026.\n\n## What an HVAC call center usually does\nAn outsourced call center gives you a team of people who answer with your company name. Depending on the contract, they take messages, book into your schedule, and follow scripts for urgent calls. You set the rules; their staff follows them.\n\n## Where an AI receptionist is an alternative\nAn AI receptionist handles the same first step on every call:\n\n- **No heat or no cooling**: collects the address, the system and what is happening, then follows your urgent rule.\n- **Tune-ups and maintenance**: books into the time slots you allow.\n- **Quotes for new systems**: captures the details and books an estimate visit or a callback.\n- **Existing customers**: takes the message and logs a summary for your office.\n\nIt answers every call at the same time, so a hot day does not create a queue.\n\n## When a call center may still fit better\nIf most of your calls need a person to negotiate, sell a replacement system on the phone or handle complex billing questions, a team of people may fit better. Some contractors use both: AI for routine calls and a person for the rest.\n\n## Questions to ask before you switch\nAsk how each option handles calls after hours, how urgent calls reach your on-call technician, what you pay for short or transferred calls, and how call notes reach your team.\n\n## Where Revo fits\nRevo answers the calls you forward to it, 24/7, with your script and rules. It books appointments, sends SMS follow-up and logs a summary of every call. On Crew and Fleet it can transfer calls to your team and connect to your field service software. Revo does not dispatch technicians. Plans start from $87.50/mo at launch. [See Revo's plans](/pricing)\n\n## Frequently asked questions\n### Is an AI receptionist cheaper than an HVAC call center?\nIt depends on your call volume and how each provider bills. Compare the same month of your calls under each option.\n### Can I keep my call center and add AI?\nYes. You can forward overflow or after-hours calls to an AI receptionist and keep people for the rest.\n",
       "sha256": "4770481f6173bf098cac97f3822f4bb39e7b316d1c0d609b9aac0e6d09f76c87",
@@ -35651,9 +35673,14 @@
     "publicationStatus": "approved",
     "review": {
       "reviewer": "Jorge Perez (owner)",
-      "reviewedAt": "2026-11-05",
-      "contentHash": "sha256:6209e54e688445d487b3c1bb4720af052ac5a29bd446075901eb14752c1cf6b5",
-      "note": "Jorge Perez (owner) approved keywords and publication as alternative pages in chat November 5, 2026; implemented by Claude"
+      "reviewedAt": "2026-12-14",
+      "contentHash": "sha256:f0eb509c0a708a60704b7d83b230bd3ce903020f9c62d2362ed4bc1d25f21165",
+      "note": "Jorge Perez (owner) supplied the /industry_hvac copy brief (guide title, H1 and HVAC answering service links) and asked for this PR in chat December 14, 2026; implemented by Claude"
+    },
+    "tradeLink": {
+      "text": "To see how Revo handles HVAC calls end to end, see our",
+      "label": "HVAC answering service",
+      "href": "/industry_hvac"
     }
   },
   {
