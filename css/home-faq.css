@@ -1,0 +1,15 @@
+/* Home FAQ (AEO-01, Dec 14, 2026). Same look as the v3 page FAQ. */
+.hv3-faq-sec { padding: 120px 0; }
+.hv3-faq { display: grid; grid-template-columns: 380px 1fr; gap: 56px; align-items: start; }
+.hv3-faq__head { display: flex; flex-direction: column; gap: 16px; }
+.hv3-faq__head h2 { font-size: 52px; font-weight: 600; line-height: 1.06; letter-spacing: -.035em; color: var(--heading); }
+.hv3-faq__list { display: flex; flex-direction: column; gap: 12px; }
+.hv3-faq details { border-radius: 22px; background: var(--panel, #f4f6f8); padding: 0 24px; }
+.hv3-faq summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 22px 0; font-size: 18px; font-weight: 600; letter-spacing: -.01em; color: var(--heading); }
+.hv3-faq summary::-webkit-details-marker { display: none; }
+.hv3-faq summary::after { content: '+'; flex: none; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; border-radius: 16px; background: #fff; font-size: 20px; font-weight: 500; color: var(--blue, #1f6feb); transition: transform .2s ease; }
+.hv3-faq details[open] summary::after { transform: rotate(45deg); }
+.hv3-faq details p { padding: 0 0 22px; font-size: 16px; line-height: 1.6; color: var(--body); }
+.hv3-faq details a { color: var(--blue, #1f6feb); text-decoration: underline; }
+@media (max-width: 1024px) { .hv3-faq { grid-template-columns: 1fr; gap: 24px; } .hv3-faq__head h2 { font-size: 40px; } .hv3-faq-sec { padding: 88px 0; } }
+@media (max-width: 720px) { .hv3-faq summary { font-size: 16px; } .hv3-faq__head h2 { font-size: 34px; } }
