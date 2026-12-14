@@ -413,12 +413,12 @@ def build_pricing():
     plans = ''.join(plan_card(i, p) for i, p in enumerate(PLANS))
     assure = ''.join(f'<div><b>{a}</b><span>{b}</span></div>' for a, b in [
         ('No contract', 'Stay because it books you jobs, not because a contract says so.'),
-        ('Try it on real calls', '10 free calls within 14 days, before you pay anything.'),
+        ('Try it on real calls', '10 free calls before you pay anything. No credit card required.'),
         ('Keep your number', 'Forward your business line to Revo when you’re busy, after hours or all the time.'),
         ('Change plans anytime', 'Move between Solo, Crew and Fleet as your call volume grows.')])
     steps = ''.join(f'<div class="v3-step"><span class="hv3-step__num">{n}</span><h3>{t}</h3><p>{d}</p></div>' for n, t, d in [
         (1, 'Create your account', 'Tell Revo your services, service area, hours and rules. Most businesses are set up in about 10 minutes.'),
-        (2, 'Forward your calls', 'Keep your business number. Revo answers your next 10 calls free, within 14 days.'),
+        (2, 'Forward your calls', 'Keep your business number. Revo answers your next 10 calls free.'),
         (3, 'Pick your plan', 'Like what you hear? Choose Solo, Crew or Fleet at 50% off for your first 3 monthly payments.')])
     rows = ''
     groups = {0: 'Every plan', 7: 'Crew and Fleet', 12: 'Fleet'}
@@ -435,7 +435,7 @@ def build_pricing():
              f'<th>Solo<small>One tech</small></th><th>Crew<small>One crew</small></th><th>Fleet<small>Multiple crews</small></th></tr></thead>'
              f'<tbody>{rows}</tbody></table></div>')
     faqs = [
-        ('How does the free trial work?', 'You get 10 free calls within 14 days, whichever comes first. No credit card is needed to start. Revo answers real calls from your customers so you can judge it on your own jobs.'),
+        ('How does the free trial work?', 'You get 10 free calls. No credit card is needed to start. Revo answers real calls from your customers so you can judge it on your own jobs.'),
         ('How does the 50% off launch pricing work?', 'Launch rates apply to your first three monthly payments after your 10 free calls: Solo at $87.50/mo, Crew at $175/mo and Fleet at $350/mo. After that, regular rates apply: Solo $175/mo, Crew $350/mo and Fleet $700/mo.'),
         ('Is there a contract?', 'No. Revo is month to month, with no contract.'),
         ('What happens if I use all my minutes?', 'Your plan includes a set number of minutes each month. If you need more, you can move to the next plan or talk with our team about adding minutes, so you never miss a call.'),
@@ -473,7 +473,7 @@ def build_industries():
     cards = ''.join(
         f'<a class="v3-trade-card" href="/v3/industries/{t["slug"]}"><img src="{A}{t["photo"]}" alt="" loading="lazy">'
         f'<span class="v3-trade-card__icon"><img src="{A}strip-icon-{t["icon"]}.svg" alt=""></span>'
-        f'<h3>{t["name"]}</h3><p>{e(t["card"])}</p><span class="go">See how it works →</span></a>' for t in TRADES)
+        f'<h3>{t["name"]}</h3><p>{e(t["card"])}</p><span class="go">{"HVAC answering service" if t["name"]=="HVAC" else "See how it works"} →</span></a>' for t in TRADES)
     more = ''.join(f'<a href="/{slug}">{e(n)}</a>' for n, slug in MORE_INDUSTRIES)
     does = ''.join(f'<div><i><img src="{A}{ic}" alt=""></i><b>{a}</b><span>{b}</span></div>' for ic, a, b in [
         ('support-icon-phone.svg', 'Answers every call', 'Day, night and weekends, in a natural voice that sounds like your front desk. Never voicemail.'),
@@ -545,7 +545,7 @@ def build_trade(t):
         t['faq'],
         ('Do I need a new phone number?', 'No. Keep your business number and forward calls to Revo when you’re busy, after hours or all the time.'),
         ('How long does setup take?', 'About 10 minutes for most businesses. Tell Revo your services, service area, hours and rules, then forward your calls.'),
-        ('What does it cost?', 'Plans start at $87.50/mo for your first 3 monthly payments, then $175/mo. You start with 10 free calls within 14 days, no credit card, and there’s no contract.'),
+        ('What does it cost?', 'Plans start at $87.50/mo for your first 3 monthly payments, then $175/mo. You start with 10 free calls, no credit card, and there’s no contract.'),
     ]
     body = (hero('industries', t['photo'], hero_inner)
             + '<main>' + scenario + night_block(t) + calls_sec + hear_block(t) + vs_block().replace('class="v3-section"', 'class="v3-section" style="padding-top:0"', 1) + why + sample + how
@@ -583,7 +583,7 @@ def build_thank_you():
             f'<h2 class="v3-h2" id="next-title">Three steps to <span class="hv3-grad-light">your first answered call.</span></h2></div>'
             f'<div class="v3-steps">' + steps3([('Pick your Revo number', 'Choose the number Revo answers on. Keep your business number and forward to it.'),
                                                ('Set your script and rules', 'Services, service area, hours and what counts as urgent.'),
-                                               ('Forward your calls', 'Revo answers your next 10 calls free, within 14 days.')]) + '</div>'
+                                               ('Forward your calls', 'Revo answers your next 10 calls free.')]) + '</div>'
             f'<div class="v3-help"><b>Questions about setup? Call support: <a href="tel:+18445231919">(844) 523-1919</a></b>'
             f'<a class="hv3-btn hv3-btn--outline" href="tel:+18445231919">Call support</a></div></div></section></main>')
     return page('thank-you.html', 'Thank You | Revo', 'You’re in. Finish setting up Revo in the app: pick your Revo number, set your rules and forward your calls.',
@@ -641,10 +641,11 @@ if __name__ == '__main__':
     sys.path.insert(0, str(Path(__file__).parent))
     from trades_more import MORE
     import locksmith
+    import hvac
     for t in MORE:
         LIVE_URL[t['slug']] = t['live']
         NIGHTS[t['slug']] = t['night']
-    made = [build_thank_you(), build_hear_sample(), build_demo(), build_pricing(), build_industries()] + [locksmith.build(t, sys.modules[__name__]) if t['slug'] == 'locksmith' else build_trade(t) for t in TRADES] + [build_trade(t) for t in MORE]
+    made = [build_thank_you(), build_hear_sample(), build_demo(), build_pricing(), build_industries()] + [locksmith.build(t, sys.modules[__name__]) if t['slug'] == 'locksmith' else hvac.build(t, sys.modules[__name__]) if t['slug'] == 'hvac' else build_trade(t) for t in TRADES] + [build_trade(t) for t in MORE]
     for m in made:
         assert '{{' not in (ROOT / m).read_text(), m
         print('wrote', m)

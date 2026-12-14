@@ -35,12 +35,6 @@
 
   <!-- Industrias: servicios a domicilio -->
   <url>
-    <loc>https://www.revoapp.ai/industry_home_service</loc>
-    <lastmod>2026-09-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.revoapp.ai/industry_hvac</loc>
     <lastmod>2026-10-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -102,54 +96,6 @@
   </url>
 
   <!-- Industrias: negocios profesionales -->
-  <url>
-    <loc>https://www.revoapp.ai/industry_small_business</loc>
-    <lastmod>2026-11-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.revoapp.ai/industry_healthcare_medical</loc>
-    <lastmod>2026-09-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.revoapp.ai/industry_legal</loc>
-    <lastmod>2026-09-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.revoapp.ai/industry_it_technology_communications</loc>
-    <lastmod>2026-09-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.revoapp.ai/industry_corporate_government</loc>
-    <lastmod>2026-09-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.revoapp.ai/industry_financial_service</loc>
-    <lastmod>2026-09-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.revoapp.ai/industry_retail_ecommerce</loc>
-    <lastmod>2026-09-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.revoapp.ai/industry_tourism_travel_hospitality</loc>
-    <lastmod>2026-09-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
 
   <!-- Legales -->
   <url>
@@ -180,7 +126,6 @@
   <url><loc>https://www.revoapp.ai/industry_alarm_security</loc><lastmod>2026-11-02</lastmod></url>
   <url><loc>https://www.revoapp.ai/industry_carpet_cleaning</loc><lastmod>2026-11-02</lastmod></url>
   <url><loc>https://www.revoapp.ai/industry_chimney_sweep</loc><lastmod>2026-11-02</lastmod></url>
-  <url><loc>https://www.revoapp.ai/industry_computer_repair</loc><lastmod>2026-11-02</lastmod></url>
   <url><loc>https://www.revoapp.ai/industry_junk_removal</loc><lastmod>2026-11-02</lastmod></url>
   <url><loc>https://www.revoapp.ai/industry_lawn_care</loc><lastmod>2026-11-02</lastmod></url>
   <url><loc>https://www.revoapp.ai/industry_maid_cleaning</loc><lastmod>2026-11-02</lastmod></url>
@@ -190,10 +135,6 @@
   <url><loc>https://www.revoapp.ai/industry_solar_installation</loc><lastmod>2026-11-02</lastmod></url>
   <url><loc>https://www.revoapp.ai/industry_window_cleaning</loc><lastmod>2026-11-02</lastmod></url>
   <url><loc>https://www.revoapp.ai/industry_tilling</loc><lastmod>2026-11-02</lastmod></url>
-  <url><loc>https://www.revoapp.ai/industry_building_construction_trades</loc><lastmod>2026-11-02</lastmod></url>
   <url><loc>https://www.revoapp.ai/industry_construction</loc><lastmod>2026-11-02</lastmod></url>
   <url><loc>https://www.revoapp.ai/industry_general_contracting</loc><lastmod>2026-11-02</lastmod></url>
-  <url><loc>https://www.revoapp.ai/industry_franchises</loc><lastmod>2026-11-02</lastmod></url>
-  <url><loc>https://www.revoapp.ai/industry_marketing_media_advertising</loc><lastmod>2026-11-02</lastmod></url>
-  <url><loc>https://www.revoapp.ai/industry_real_estate_property_management</loc><lastmod>2026-11-02</lastmod></url>
 </urlset>

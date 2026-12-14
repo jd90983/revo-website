@@ -33,6 +33,26 @@ meta_pixel = between(index, '<!-- Meta Pixel Code -->', '<!-- End Meta Pixel Cod
 tiktok = between(index, '<!-- TikTok Pixel', '<!-- End TikTok Pixel -->')
 prod_meta = between(index, '<!-- Primary Meta Tags -->', '<!-- Favicon -->', include_end=False).rstrip()
 jsonld = between(index, '<script type="application/ld+json">', '</script>')
+
+
+def _enrich_jsonld(block):
+    # SEO/AEO report (AEO-01, 2026-12-14): Google Play in sameAs, app platforms and the published Solo price.
+    import json as _json
+    start = block.index('>') + 1
+    data = _json.loads(block[start:block.rindex('</script>')])
+    for node in data['@graph']:
+        if node['@type'] == 'Organization' and GOOGLE_PLAY not in node['sameAs']:
+            node['sameAs'].insert(1, GOOGLE_PLAY)
+        if node['@type'] == 'SoftwareApplication':
+            node['description'] = 'AI receptionist for home service businesses. Answers calls 24/7, follows your script and rules, books appointments and sends a summary of every call.'
+            node['operatingSystem'] = 'iOS, Android'
+            node['offers'] = {'@type': 'Offer', 'price': '175.00', 'priceCurrency': 'USD',
+                              'description': 'Solo plan, $175/month. New accounts pay $87.50/month for the first 3 paid months. Start with 10 free calls, no credit card required.',
+                              'url': 'https://www.revoapp.ai/pricing'}
+    return block[:start] + '\n' + _json.dumps(data, indent=2, ensure_ascii=False) + '\n  ' + '</script>'
+
+
+jsonld = _enrich_jsonld(jsonld)
 gtm_noscript = between(index, '<noscript><iframe src="https://www.googletagmanager.com/ns.html', '</noscript>')
 
 # Interactive app demo (phone + app UI) from the live home page, without its "Try the demo" callout
@@ -40,7 +60,8 @@ demo = between(index, '<div class="rv-phone-stage">', '<div class="rv-demo__afte
 demo = demo.rstrip()
 assert demo.endswith('</div>')
 demo = demo[: demo.rfind('</div>')].rstrip()  # drop the closing tag of .rv-phone-wrap
-demo_phone = ('<div class="rv-phone-wrap hv3-explore__phone">' + demo +
+# data-nosnippet: the demo's sample names and numbers stay out of search snippets (SEO/AEO report, SEO-02, 2026-12-14).
+demo_phone = ('<div class="rv-phone-wrap hv3-explore__phone" data-nosnippet>' + demo +
               f'\n<img class="hv3-demo-frame" src="{A}phone-frame.webp" alt="" aria-hidden="true">\n</div>')
 
 

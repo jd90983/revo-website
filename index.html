@@ -165,6 +165,7 @@ document.addEventListener('click', function (e) {
       "logo": "https://www.revoapp.ai/images/logo.png",
       "sameAs": [
         "https://apps.apple.com/us/app/revo-ai-receptionist/id6768915591",
+        "https://play.google.com/store/apps/details?id=com.yahlli.revoAi",
         "https://www.instagram.com/revoapp.ai/",
         "https://www.facebook.com/people/Revo-AI/61577485884527/",
         "https://x.com/Revo_app_ai",
@@ -186,9 +187,17 @@ document.addEventListener('click', function (e) {
       "name": "Revo",
       "url": "https://www.revoapp.ai/",
       "applicationCategory": "BusinessApplication",
-      "description": "AI receptionist for service businesses",
+      "description": "AI receptionist for home service businesses. Answers calls 24/7, follows your script and rules, books appointments and sends a summary of every call.",
       "publisher": {
         "@id": "https://www.revoapp.ai/#organization"
+      },
+      "operatingSystem": "iOS, Android",
+      "offers": {
+        "@type": "Offer",
+        "price": "175.00",
+        "priceCurrency": "USD",
+        "description": "Solo plan, $175/month. New accounts pay $87.50/month for the first 3 paid months. Start with 10 free calls, no credit card required.",
+        "url": "https://www.revoapp.ai/pricing"
       }
     }
   ]
@@ -420,7 +429,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="hv3-wrap">
       <div class="hv3-explore__box">
         <div class="hv3-explore__bg" aria-hidden="true"><img src="/images/home-v3/explore-editing.webp" alt="" loading="lazy"></div>
-        <div class="rv-phone-wrap hv3-explore__phone"><div class="rv-phone-stage">
+        <div class="rv-phone-wrap hv3-explore__phone" data-nosnippet><div class="rv-phone-stage">
             <div class="rv-phone" aria-hidden="true">
               <span class="rv-phone__btn rv-phone__btn--a"></span>
               <span class="rv-phone__btn rv-phone__btn--b"></span>
@@ -1003,6 +1012,26 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </div>
     </div>
+  </section>
+
+  <section class="hv3-faq-sec" id="faq" aria-labelledby="hv3-faq-title">
+    <link rel="stylesheet" href="/css/home-faq.css">
+    <div class="hv3-wrap hv3-faq">
+      <div class="hv3-faq__head">
+        <p class="hv3-label">FAQ</p>
+        <h2 id="hv3-faq-title">Questions, <span class="hv3-grad-light">answered.</span></h2>
+      </div>
+      <div class="hv3-faq__list">
+          <details><summary>How does Revo work?</summary><p>Revo answers the calls you forward to it, 24/7. It follows your script, hours and rules, asks the questions your team would ask, books appointments on your calendar and sends you a summary of every call in the Revo app.</p></details>
+          <details><summary>How much does Revo cost?</summary><p>Solo is $175/month, and new accounts pay half price for the first 3 paid months ($87.50/month). Crew and Fleet add call transfers, call recordings and a connection to your field service software. Start with 10 free calls, no credit card required. There’s no contract. <a href="/pricing">See pricing</a>.</p></details>
+          <details><summary>Do I need a new phone number?</summary><p>No. Keep your business number and forward calls to Revo when you’re busy, after hours or all the time. Most businesses are set up in about 10 minutes.</p></details>
+          <details><summary>How does Revo handle emergency calls?</summary><p>You decide what counts as urgent. Revo flags those calls and handles them the way you say: book the first open slot, text you right away or, on Crew and Fleet, transfer the call to your team. Revo doesn’t send a technician or promise an arrival time on its own.</p></details>
+          <details><summary>What happens after the call?</summary><p>Revo texts the caller after the call and puts the summary in your Revo app: who called, what they need and what got booked. Your team takes it from there.</p></details>
+          <details><summary>Which businesses is Revo for?</summary><p>Home service businesses in the United States: HVAC, plumbing, electrical, roofing, locksmith, pest control, landscaping, cleaning and many other trades. <a href="/industries">See all industries</a>.</p></details>
+          <details><summary>Are my call recordings and customer details private?</summary><p>Yes. Call recordings and customer details are encrypted and only visible to your team.</p></details>
+      </div>
+    </div>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How does Revo work?", "acceptedAnswer": {"@type": "Answer", "text": "Revo answers the calls you forward to it, 24/7. It follows your script, hours and rules, asks the questions your team would ask, books appointments on your calendar and sends you a summary of every call in the Revo app."}}, {"@type": "Question", "name": "How much does Revo cost?", "acceptedAnswer": {"@type": "Answer", "text": "Solo is $175/month, and new accounts pay half price for the first 3 paid months ($87.50/month). Crew and Fleet add call transfers, call recordings and a connection to your field service software. Start with 10 free calls, no credit card required. There’s no contract."}}, {"@type": "Question", "name": "Do I need a new phone number?", "acceptedAnswer": {"@type": "Answer", "text": "No. Keep your business number and forward calls to Revo when you’re busy, after hours or all the time. Most businesses are set up in about 10 minutes."}}, {"@type": "Question", "name": "How does Revo handle emergency calls?", "acceptedAnswer": {"@type": "Answer", "text": "You decide what counts as urgent. Revo flags those calls and handles them the way you say: book the first open slot, text you right away or, on Crew and Fleet, transfer the call to your team. Revo doesn’t send a technician or promise an arrival time on its own."}}, {"@type": "Question", "name": "What happens after the call?", "acceptedAnswer": {"@type": "Answer", "text": "Revo texts the caller after the call and puts the summary in your Revo app: who called, what they need and what got booked. Your team takes it from there."}}, {"@type": "Question", "name": "Which businesses is Revo for?", "acceptedAnswer": {"@type": "Answer", "text": "Home service businesses in the United States: HVAC, plumbing, electrical, roofing, locksmith, pest control, landscaping, cleaning and many other trades."}}, {"@type": "Question", "name": "Are my call recordings and customer details private?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Call recordings and customer details are encrypted and only visible to your team."}}]}</script>
   </section>
 
   <section class="hv3-cta" aria-labelledby="hv3-cta-title">
