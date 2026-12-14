@@ -40,7 +40,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <link rel="stylesheet" href="/css/variables.css">
   <link rel="stylesheet" href="/css/interactive-demo.css">
   <link rel="stylesheet" href="/css/home-v3.css">
-  <link rel="stylesheet" href="/css/home-v3-legacy-blocks.css">
 
 <!-- Meta Pixel Code -->
 <script>
@@ -373,7 +372,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </section>
 
-  <section class="hv3-hear" aria-labelledby="hv3-hear-title" hidden>
+  <section class="hv3-hear" aria-labelledby="hv3-hear-title">
     <div class="hv3-wrap">
       <div class="hv3-hear__head">
         <p class="hv3-label">Hear the difference</p>
@@ -801,7 +800,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="hv3-how__left">
         <p class="hv3-label">How it works</p>
         <h2 id="hv3-how-title">Live in an afternoon. <span class="hv3-grad-light">No new phone number.</span></h2>
-        <p class="hv3-lead">Most businesses are set up in about 30 minutes.</p>
+        <p class="hv3-lead">Most businesses are set up in about 10 minutes.</p>
         <a class="hv3-btn hv3-btn--primary hv3-btn--lg" href="/start">Get started <img src="/images/home-v3/icon-send-white.svg" alt=""></a>
       </div>
       <ol class="hv3-steps" style="list-style:none;margin:0;padding:0">
@@ -891,85 +890,34 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </section>
 
-  <!-- Legacy Hear a Sample card (from previous home) -->
-  <section class="hear-sample-section animate-in" id="hear-sample" aria-labelledby="hear-sample-title">
-    <div class="hear-sample-container">
-      <div class="hear-sample-header">
-        <p class="hear-sample-tagline">Hear a Sample Call</p>
-        <h2 class="hear-sample-title" id="hear-sample-title">Listen to a Real Conversation <span class="hear-sample-title-highlight">Powered by Revo</span></h2>
-        <div class="hear-sample-description">
-          <p>Experience how natural and human-like Revo’s AI sounds in real home-service calls. See how Revo handles tone, urgency, and customer needs with effortless, professional responses. Choose a sample to hear it in action.</p>
-        </div>
+  <section class="hv3-sample" aria-labelledby="hv3-sample-title">
+    <div class="hv3-wrap">
+      <div class="hv3-sample__head">
+        <p class="hv3-kicker">HEAR A SAMPLE CALL</p>
+        <h2 id="hv3-sample-title">Listen to a Sample Call <span class="hv3-blue">Powered by Revo</span></h2>
+        <p class="hv3-lead">Hear how natural Revo sounds on a home-service call.<br>Acted examples with simulated callers show how Revo handles tone, urgency and customer needs. Choose a sample to hear it in action.</p>
       </div>
-
-      <div class="hear-sample-card">
-        <div class="hear-sample-mobile-icons">
-          <button class="hear-sample-icon-btn hear-sample-icon-btn-active" type="button" aria-label="Home Services" data-sample="home">
-            <img src="/images/icons/fa7-solid_home-lg.svg" alt="" class="hear-sample-icon-img" width="24" height="24" loading="lazy">
-          </button>
-          <button class="hear-sample-icon-btn" type="button" aria-label="Locksmith" data-sample="key">
-            <img src="/images/icons/fa7-solid_key.svg" alt="" class="hear-sample-icon-img" width="24" height="24" loading="lazy">
-          </button>
-        </div>
-        <div class="hear-sample-card-content">
-          <div class="hear-sample-left-panel">
-            <div class="hear-sample-image-container">
-              <img src="/images/hear-a-sample-call/home_service_pros_sample_call.webp" alt="Home Services Pros" class="hear-sample-professional-image" loading="lazy" width="400" height="600">
-              <div class="hear-sample-service-icons-menu">
-                <button class="hear-sample-icon-btn hear-sample-icon-btn-active" type="button" aria-label="Home Services">
-                  <img src="/images/icons/fa7-solid_home-lg.svg" alt="" class="hear-sample-icon-img" width="24" height="24" loading="lazy">
-                </button>
-                <button class="hear-sample-icon-btn" type="button" aria-label="Locksmith">
-                  <img src="/images/icons/fa7-solid_key.svg" alt="" class="hear-sample-icon-img" width="24" height="24" loading="lazy">
-                </button>
-              </div>
-            </div>
+      <div class="hv3-sample__card">
+        <div class="hv3-sample__media">
+          <div class="hv3-sample__photo"><img src="/images/home-v3/sample-plumber.webp" alt="" loading="lazy"></div>
+          <div class="hv3-sample__tabs" role="tablist" aria-label="Sample calls">
+            <button class="hv3-sample__tab" role="tab" aria-selected="true" data-key="home" aria-label="Home services"><img src="/images/home-v3/sample-fa7-solid-home-lg.svg" alt=""></button>
+            <button class="hv3-sample__tab" role="tab" aria-selected="false" data-key="wrench" aria-label="Plumbing"><img src="/images/home-v3/sample-fa7-solid-wrench.svg" alt=""></button>
+            <button class="hv3-sample__tab" role="tab" aria-selected="false" data-key="hammer" aria-label="Legal services"><img src="/images/home-v3/sample-fa7-solid-legal.svg" alt=""></button>
+            <button class="hv3-sample__tab" role="tab" aria-selected="false" data-key="key" aria-label="Locksmith"><img src="/images/home-v3/sample-fa7-solid-key.svg" alt=""></button>
+            <button class="hv3-sample__tab" role="tab" aria-selected="false" data-key="shield" aria-label="Cybersecurity"><img src="/images/home-v3/sample-fa7-solid-shield-alt.svg" alt=""></button>
           </div>
-
-          <div class="hear-sample-right-panel">
-            <h3 class="hear-sample-professional-label">Home Services Pros</h3>
-            <div class="hear-sample-chat">
-              <div class="hear-sample-summary-card">
-                <div class="hear-sample-summary-section">
-                  <p class="hear-sample-summary-label">Customer Issue:</p>
-                  <p class="hear-sample-summary-issue">Customer issue description</p>
-                </div>
-                <div class="hear-sample-summary-section">
-                  <p class="hear-sample-summary-label">Revo Action:</p>
-                  <ul class="hear-sample-summary-actions">
-                    <li>Greets professionally</li>
-                    <li>Shows empathy</li>
-                    <li>Collects job details</li>
-                    <li>Schedules service</li>
-                  </ul>
-                </div>
-                <div class="hear-sample-summary-section">
-                  <p class="hear-sample-summary-label">Why it matters:</p>
-                  <p class="hear-sample-summary-why">Revo handles urgent home service calls with clarity and confidence.</p>
-                </div>
-              </div>
+        </div>
+        <div class="hv3-sample__chat">
+          <h3 data-title>Home Services Pros</h3>
+          <div class="hv3-transcript" aria-live="polite"></div>
+          <div>
+            <div class="hv3-player">
+              <button class="hv3-player__play" type="button" aria-label="Play sample call"><img src="/images/home-v3/sample-fa7-solid-circle-play.svg" alt=""><span class="pause"><span></span><span></span></span></button>
+              <div class="hv3-player__bar"><span class="cur">0:00</span><span class="hv3-player__track"><i></i></span><span class="dur">0:00</span></div>
+              <label class="hv3-player__vol"><img src="/images/home-v3/sample-fa7-solid-volume-high.svg" alt=""><input type="range" min="0" max="1" step="0.05" value="0.7" aria-label="Volume"></label>
             </div>
-
-            <div class="hear-sample-audio-player">
-              <button class="hear-sample-play-button" type="button" aria-label="Play audio">
-                <img src="/images/icons/play.svg" alt="" class="hear-sample-play-icon" width="24" height="24" loading="lazy">
-              </button>
-              <div class="hear-sample-progress-container">
-                <span class="hear-sample-time">0:00</span>
-                <div class="hear-sample-progress-bar">
-                  <div class="hear-sample-progress-fill"></div>
-                  <div class="hear-sample-progress-handle"></div>
-                </div>
-                <span class="hear-sample-time">0:00</span>
-              </div>
-              <div class="hear-sample-volume-control">
-                <img src="/images/icons/volume_high.svg" alt="" class="hear-sample-volume-icon" width="24" height="24" loading="lazy">
-                <div class="hear-sample-volume-slider">
-                  <div class="hear-sample-volume-fill"></div>
-                  <div class="hear-sample-volume-handle"></div>
-                </div>
-              </div>
-            </div>
+            <p class="hv3-sample__note">Example scenario. Acted example with a simulated caller.</p>
           </div>
         </div>
       </div>
@@ -1100,7 +1048,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </div>
 
 <script src="/js/hear-sample-config.js" defer></script>
-<script src="/js/hear-sample.js" defer></script>
 <script src="/js/interactive-demo.js" defer></script>
 <script src="/js/home-v3.js" defer></script>
 <!-- AGENT-26 Revo web chat (opt-in widget) -->

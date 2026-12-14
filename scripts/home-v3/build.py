@@ -169,7 +169,6 @@ def page(head_meta, body_html):
   <link rel="stylesheet" href="/css/variables.css">
   <link rel="stylesheet" href="/css/interactive-demo.css">
   <link rel="stylesheet" href="/css/home-v3.css">
-  <link rel="stylesheet" href="/css/home-v3-legacy-blocks.css">
 
 {meta_pixel}
 
@@ -182,7 +181,6 @@ def page(head_meta, body_html):
 <!-- End Google Tag Manager (noscript) -->
 {body_html}
 <script src="/js/hear-sample-config.js" defer></script>
-<script src="/js/hear-sample.js" defer></script>
 <script src="/js/interactive-demo.js" defer></script>
 <script src="/js/home-v3.js" defer></script>
 <!-- AGENT-26 Revo web chat (opt-in widget) -->
