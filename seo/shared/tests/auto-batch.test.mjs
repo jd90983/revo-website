@@ -25,7 +25,7 @@ ${'Ask for the address, the problem, how urgent it is and the best number to cal
 ${'A caller who reaches nobody often calls the next company in the search results. '.repeat(5)}
 
 ## Where Revo fits
-Revo answers the calls you forward to it, 24/7, and follows your script and rules. Solo is $175/month, and new accounts pay half price for the first 3 paid months ($87.50/month) after the 14-day free trial. [See Revo's plans](/pricing)
+Revo answers the calls you forward to it, 24/7, and follows your script and rules. Solo is $175/month, and new accounts pay half price for the first 3 paid months ($87.50/month). Start with 10 free calls, no credit card required. [See Revo's plans](/pricing)
 
 ## Frequently asked questions
 ### Can it dispatch a technician?
@@ -60,5 +60,5 @@ test('a second price or a missing disclaimer is caught', () => {
 test('only the approved price sentence may carry a price', () => {
   assert.ok(copyProblems({ ...page, markdown: page.markdown.replace('Solo is $175/month', 'Solo is $150/month') }, date).length > 0);
   assert.ok(copyProblems({ ...page, markdown: page.markdown.replace('24/7,', '24/7 from $175,') }, date).length > 0);
-  assert.ok(copyProblems({ ...page, markdown: page.markdown.replace(' Solo is $175/month, and new accounts pay half price for the first 3 paid months ($87.50/month) after the 14-day free trial.', ' Plans start from $87.50/mo at launch.') }, date).length > 0);
+  assert.ok(copyProblems({ ...page, markdown: page.markdown.replace(' Solo is $175/month, and new accounts pay half price for the first 3 paid months ($87.50/month). Start with 10 free calls, no credit card required.', ' Plans start from $87.50/mo at launch.') }, date).length > 0);
 });

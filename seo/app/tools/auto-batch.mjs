@@ -41,9 +41,9 @@ const longDate = iso => { const [y, m, d] = iso.split('-').map(Number); return `
 
 export const REVIEWER = 'Jorge Perez (owner)';
 export const DISCLAIMER = date => `Published by Revo, which sells an AI receptionist for home service businesses. Reviewed ${longDate(date)}.`;
-// Approved pricing wording (ledger, 2026-11-12). It is the only place a price may appear;
+// Approved pricing wording (ledger, 2026-11-12; trial wording updated 2026-12-14: #41 bans "14 days"). It is the only place a price may appear;
 // the old "$87.50/mo at launch" line was retired because the claims review (#41) blocks it.
-export const APPROVED_PRICE_SENTENCE = 'Solo is $175/month, and new accounts pay half price for the first 3 paid months ($87.50/month) after the 14-day free trial.';
+export const APPROVED_PRICE_SENTENCE = 'Solo is $175/month, and new accounts pay half price for the first 3 paid months ($87.50/month). Start with 10 free calls, no credit card required.';
 const PLANS_LINK = "[See Revo's plans](/pricing)";
 const BANNED = [/four million/i, /4,?000,?000/, /\b4M\b/];
 
