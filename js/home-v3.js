@@ -632,18 +632,50 @@
   });
 })();
 
-/* Explainer video: swap the poster for a privacy-enhanced YouTube player on click. */
+/* Explainer video: one click to play.
+   The privacy-enhanced YouTube player is preloaded behind the poster when the section
+   gets close to the viewport, so the visitor's click starts it directly (browsers such as
+   Brave and iOS Safari block a player that is only created after the click from autoplaying).
+   Visitors who opted out of ad tracking (GPC / revo_ad_optout) get the player only on click. */
 (function () {
   var btn = document.querySelector('.hv3-video__poster');
   if (!btn) return;
+  var frame = btn.parentNode;
+  var id = btn.getAttribute('data-yt');
+  var iframe = null, ready = false, wantPlay = false;
+  var base = 'https://www.youtube-nocookie.com/embed/' + id + '?enablejsapi=1&rel=0&modestbranding=1&playsinline=1&origin=' + encodeURIComponent(location.origin);
+
+  function send(func) {
+    if (iframe && iframe.contentWindow) iframe.contentWindow.postMessage(JSON.stringify({ event: 'command', func: func, args: [] }), '*');
+  }
+  function build(autoplay) {
+    if (iframe) return;
+    iframe = document.createElement('iframe');
+    iframe.src = base + (autoplay ? '&autoplay=1' : '');
+    iframe.title = 'Meet Revo: the AI revenue agent that answers when you can’t';
+    iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    iframe.allowFullscreen = true;
+    iframe.addEventListener('load', function () {
+      ready = true;
+      /* Subscribe to player events so YouTube answers our commands. */
+      iframe.contentWindow.postMessage(JSON.stringify({ event: 'listening', id: 'hv3-explainer' }), '*');
+      if (wantPlay) setTimeout(function () { send('playVideo'); }, 150);
+    });
+    frame.insertBefore(iframe, btn);
+  }
+
+  if (!window.revoAdOptOut && 'IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      if (entries.some(function (e) { return e.isIntersecting; })) { io.disconnect(); build(false); }
+    }, { rootMargin: '800px 0px' });
+    io.observe(frame);
+  }
+
   btn.addEventListener('click', function () {
-    var id = btn.getAttribute('data-yt');
-    var f = document.createElement('iframe');
-    f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&modestbranding=1&playsinline=1';
-    f.title = 'Meet Revo: the AI revenue agent that answers when you can’t';
-    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
-    f.allowFullscreen = true;
-    btn.parentNode.replaceChild(f, btn);
+    wantPlay = true;
+    if (!iframe) build(true);
+    else if (ready) send('playVideo');
+    btn.remove();
     try { (window.dataLayer = window.dataLayer || []).push({ event: 'video_play', video_id: id, video_location: 'home_explainer' }); } catch (e) {}
   });
 })();
