@@ -2,76 +2,6 @@
   "outputDirectory": ".seo-dist",
   "redirects": [
     {
-      "source": "/industry_home_service",
-      "destination": "/industries",
-      "permanent": true
-    },
-    {
-      "source": "/industry_building_construction_trades",
-      "destination": "/industry_construction",
-      "permanent": true
-    },
-    {
-      "source": "/industry_small_business",
-      "destination": "/",
-      "permanent": true
-    },
-    {
-      "source": "/industry_computer_repair",
-      "destination": "/industries",
-      "permanent": true
-    },
-    {
-      "source": "/industry_corporate_government",
-      "destination": "/industries",
-      "permanent": true
-    },
-    {
-      "source": "/industry_financial_service",
-      "destination": "/industries",
-      "permanent": true
-    },
-    {
-      "source": "/industry_healthcare_medical",
-      "destination": "/industries",
-      "permanent": true
-    },
-    {
-      "source": "/industry_it_technology_communications",
-      "destination": "/industries",
-      "permanent": true
-    },
-    {
-      "source": "/industry_legal",
-      "destination": "/industries",
-      "permanent": true
-    },
-    {
-      "source": "/industry_retail_ecommerce",
-      "destination": "/industries",
-      "permanent": true
-    },
-    {
-      "source": "/industry_tourism_travel_hospitality",
-      "destination": "/industries",
-      "permanent": true
-    },
-    {
-      "source": "/industry_franchises",
-      "destination": "/industries",
-      "permanent": true
-    },
-    {
-      "source": "/industry_marketing_media_advertising",
-      "destination": "/industries",
-      "permanent": true
-    },
-    {
-      "source": "/industry_real_estate_property_management",
-      "destination": "/industries",
-      "permanent": true
-    },
-    {
       "source": "/ai-answering-service/after-hours.html",
       "destination": "https://www.revoapp.ai/ai-answering-service/after-hours",
       "permanent": true
@@ -2162,8 +2092,113 @@
       "permanent": true
     },
     {
+      "source": "/ai-answering-service/open-source-voice-ai-agent.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/open-source-voice-ai-agent",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/ai-voice-agent-prompt-generator.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/ai-voice-agent-prompt-generator",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/ai-voice-agent-crypto.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/ai-voice-agent-crypto",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/ai-voice-agent-cold-calling.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/ai-voice-agent-cold-calling",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/best-ai-voice-agent-for-sms-and-email.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/best-ai-voice-agent-for-sms-and-email",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/sesame-ai-voice-agent.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/sesame-ai-voice-agent",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/eleven-labs-ai-voice-agent.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/eleven-labs-ai-voice-agent",
+      "permanent": true
+    },
+    {
       "source": "/ai-answering-service.html",
       "destination": "https://www.revoapp.ai/ai-answering-service",
+      "permanent": true
+    },
+    {
+      "source": "/industry_home_service",
+      "destination": "/industries",
+      "permanent": true
+    },
+    {
+      "source": "/industry_building_construction_trades",
+      "destination": "/industry_construction",
+      "permanent": true
+    },
+    {
+      "source": "/industry_small_business",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/industry_computer_repair",
+      "destination": "/industries",
+      "permanent": true
+    },
+    {
+      "source": "/industry_corporate_government",
+      "destination": "/industries",
+      "permanent": true
+    },
+    {
+      "source": "/industry_financial_service",
+      "destination": "/industries",
+      "permanent": true
+    },
+    {
+      "source": "/industry_healthcare_medical",
+      "destination": "/industries",
+      "permanent": true
+    },
+    {
+      "source": "/industry_it_technology_communications",
+      "destination": "/industries",
+      "permanent": true
+    },
+    {
+      "source": "/industry_legal",
+      "destination": "/industries",
+      "permanent": true
+    },
+    {
+      "source": "/industry_retail_ecommerce",
+      "destination": "/industries",
+      "permanent": true
+    },
+    {
+      "source": "/industry_tourism_travel_hospitality",
+      "destination": "/industries",
+      "permanent": true
+    },
+    {
+      "source": "/industry_franchises",
+      "destination": "/industries",
+      "permanent": true
+    },
+    {
+      "source": "/industry_marketing_media_advertising",
+      "destination": "/industries",
+      "permanent": true
+    },
+    {
+      "source": "/industry_real_estate_property_management",
+      "destination": "/industries",
       "permanent": true
     },
     {
@@ -4552,6 +4587,34 @@
     {
       "source": "/ai-answering-service/google-ai-voice-agent",
       "destination": "/ai-answering-service/google-ai-voice-agent.html"
+    },
+    {
+      "source": "/ai-answering-service/open-source-voice-ai-agent",
+      "destination": "/ai-answering-service/open-source-voice-ai-agent.html"
+    },
+    {
+      "source": "/ai-answering-service/ai-voice-agent-prompt-generator",
+      "destination": "/ai-answering-service/ai-voice-agent-prompt-generator.html"
+    },
+    {
+      "source": "/ai-answering-service/ai-voice-agent-crypto",
+      "destination": "/ai-answering-service/ai-voice-agent-crypto.html"
+    },
+    {
+      "source": "/ai-answering-service/ai-voice-agent-cold-calling",
+      "destination": "/ai-answering-service/ai-voice-agent-cold-calling.html"
+    },
+    {
+      "source": "/ai-answering-service/best-ai-voice-agent-for-sms-and-email",
+      "destination": "/ai-answering-service/best-ai-voice-agent-for-sms-and-email.html"
+    },
+    {
+      "source": "/ai-answering-service/sesame-ai-voice-agent",
+      "destination": "/ai-answering-service/sesame-ai-voice-agent.html"
+    },
+    {
+      "source": "/ai-answering-service/eleven-labs-ai-voice-agent",
+      "destination": "/ai-answering-service/eleven-labs-ai-voice-agent.html"
     },
     {
       "source": "/ai-answering-service",
