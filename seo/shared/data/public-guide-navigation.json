@@ -786,7 +786,7 @@
   },
   {
     "slug": "abbott-answering-service",
-    "label": "Provider buying guide",
+    "label": "For busy business owners",
     "template": "workflow"
   },
   {
@@ -1441,7 +1441,7 @@
   },
   {
     "slug": "zanus-ai-receptionist",
-    "label": "For busy home service owners",
+    "label": "Answering Calls Made Easy",
     "template": "workflow"
   },
   {
@@ -2087,6 +2087,41 @@
   {
     "slug": "google-ai-voice-agent",
     "label": "Customers want fast answers",
+    "template": "workflow"
+  },
+  {
+    "slug": "open-source-voice-ai-agent",
+    "label": "Missed calls from busy homeowners",
+    "template": "workflow"
+  },
+  {
+    "slug": "ai-voice-agent-prompt-generator",
+    "label": "Callers needing quick booking",
+    "template": "workflow"
+  },
+  {
+    "slug": "ai-voice-agent-crypto",
+    "label": "When crypto clients call for help",
+    "template": "workflow"
+  },
+  {
+    "slug": "ai-voice-agent-cold-calling",
+    "label": "Busy lines after hours",
+    "template": "workflow"
+  },
+  {
+    "slug": "best-ai-voice-agent-for-sms-and-email",
+    "label": "Customers want quick updates",
+    "template": "workflow"
+  },
+  {
+    "slug": "sesame-ai-voice-agent",
+    "label": "Clients want quick booking",
+    "template": "workflow"
+  },
+  {
+    "slug": "eleven-labs-ai-voice-agent",
+    "label": "Busy office lines",
     "template": "workflow"
   }
 ]

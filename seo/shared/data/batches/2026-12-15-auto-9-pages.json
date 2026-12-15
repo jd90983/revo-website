@@ -1,0 +1,641 @@
+{
+  "batchId": "2026-12-15-auto-9-pages",
+  "source": {
+    "kind": "owner-approved-exact-copy",
+    "reference": "Owner-approved exact public copy; evidence/2026-12-15/2026-12-15-auto-9-pages-approved-public-copy.txt SHA256 1ab01983b1160ef63f21ba6c6f58d522f833e981813e1d364309510490cae123; keywords approved by Jorge Perez (owner) in Slack (message n8n-exec-176815-keywords@2026-12-15T17:57:19.220Z) and copy approved in Slack (message n8n-exec-176815-copy@2026-12-15T17:59:44.337Z) on December 15, 2026; implementation by the Revo SEO automation"
+  },
+  "operations": [
+    {
+      "op": "add",
+      "record": {
+        "slug": "open-source-voice-ai-agent",
+        "title": "Open Source Voice AI Agent for Home Service Calls",
+        "description": "Learn how an open source voice AI agent can help home service businesses handle calls, book appointments, and follow up with clients.",
+        "navigationLabel": "Call Handling Basics",
+        "eyebrow": "Missed calls from busy homeowners",
+        "lead": "An open source voice AI agent can answer calls for home service businesses, following your script and rules. It helps manage appointments, sends SMS follow-ups, and keeps a record of every call. This guide explains how an open source voice AI agent can streamline your call handling and improve customer experience.",
+        "intro": "An open source voice AI agent can answer calls for home service businesses, following your script and rules. It helps manage appointments, sends SMS follow-ups, and keeps a record of every call. This guide explains how an open source voice AI agent can streamline your call handling and improve customer experience.",
+        "sections": [
+          {
+            "title": "How Calls Are Answered and Managed",
+            "paragraphs": [
+              "When a call is forwarded, the open source voice AI agent responds using your business’s script. It can handle calls at any hour, making sure no customer is left waiting. The agent gathers caller details, answers questions within your rules, and ensures each interaction is handled professionally and consistently."
+            ],
+            "items": []
+          },
+          {
+            "title": "Booking Appointments and Follow-up",
+            "paragraphs": [
+              "The AI agent can book appointments directly into your calendar, following your specified guidelines. After each call, it sends an SMS follow-up to the customer, confirming details or next steps. This helps reduce no-shows and keeps your clients informed without extra work for your team."
+            ],
+            "items": []
+          },
+          {
+            "title": "Connecting Calls and Logging Activity",
+            "paragraphs": [
+              "For more advanced needs, the agent can transfer calls to your team and connect with your field service software. Every call is logged with a summary, and recordings or transcripts are available for review. This ensures your team stays updated and has a clear record of all customer interactions."
+            ],
+            "items": []
+          },
+          {
+            "title": "Where Revo fits",
+            "paragraphs": [
+              "Revo answers the calls you forward to it, 24/7, and follows your script and rules. It books appointments, sends SMS follow-up and logs a summary of every call. On Crew and Fleet it can transfer calls to your team and connect to your field service software. Solo is $175/month, and new accounts pay half price for the first 3 paid months ($87.50/month). Start with 10 free calls, no credit card required. [See Revo's plans](/pricing)"
+            ],
+            "items": []
+          },
+          {
+            "title": "Frequently asked questions",
+            "paragraphs": [
+              "### Can the AI agent assign technicians or give quotes?\nNo, the agent does not assign technicians or provide quotes or prices to callers.\n### Does the agent keep a record of every call?\nYes, every call is logged with a summary, and recordings or transcripts are available for review."
+            ],
+            "items": []
+          }
+        ],
+        "faqs": [],
+        "takeaway": "Review Revo’s current plans",
+        "sourcePaths": [
+          "https://www.revoapp.ai/pricing"
+        ],
+        "template": "workflow",
+        "pricingVariant": "full",
+        "editorialDate": "2026-12-15",
+        "markdownArticle": {
+          "content": "# Open Source Voice AI Agent for Home Service Calls\n\nAn open source voice AI agent can answer calls for home service businesses, following your script and rules. It helps manage appointments, sends SMS follow-ups, and keeps a record of every call. This guide explains how an open source voice AI agent can streamline your call handling and improve customer experience.\n\nPublished by Revo, which sells an AI receptionist for home service businesses. Reviewed December 15, 2026.\n\n## How Calls Are Answered and Managed\nWhen a call is forwarded, the open source voice AI agent responds using your business’s script. It can handle calls at any hour, making sure no customer is left waiting. The agent gathers caller details, answers questions within your rules, and ensures each interaction is handled professionally and consistently.\n\n## Booking Appointments and Follow-up\nThe AI agent can book appointments directly into your calendar, following your specified guidelines. After each call, it sends an SMS follow-up to the customer, confirming details or next steps. This helps reduce no-shows and keeps your clients informed without extra work for your team.\n\n## Connecting Calls and Logging Activity\nFor more advanced needs, the agent can transfer calls to your team and connect with your field service software. Every call is logged with a summary, and recordings or transcripts are available for review. This ensures your team stays updated and has a clear record of all customer interactions.\n\n## Where Revo fits\nRevo answers the calls you forward to it, 24/7, and follows your script and rules. It books appointments, sends SMS follow-up and logs a summary of every call. On Crew and Fleet it can transfer calls to your team and connect to your field service software. Solo is $175/month, and new accounts pay half price for the first 3 paid months ($87.50/month). Start with 10 free calls, no credit card required. [See Revo's plans](/pricing)\n\n## Frequently asked questions\n### Can the AI agent assign technicians or give quotes?\nNo, the agent does not assign technicians or provide quotes or prices to callers.\n### Does the agent keep a record of every call?\nYes, every call is logged with a summary, and recordings or transcripts are available for review.\n",
+          "sha256": "e6b6e7ada71c002d6d2114e6021c4c566d51f1ff996fb8a6a63530b761c8ca1f",
+          "assets": []
+        },
+        "related": [
+          "aircall-ai-voice-agent",
+          "cloudtalk-ai-voice-agents"
+        ]
+      }
+    },
+    {
+      "op": "add",
+      "record": {
+        "slug": "ai-voice-agent-prompt-generator",
+        "title": "ai voice agent prompt generator for home service calls",
+        "description": "Learn how an ai voice agent prompt generator helps home service businesses manage calls smoothly by following scripts and booking jobs.",
+        "navigationLabel": "Call Handling Tips",
+        "eyebrow": "Callers needing quick booking",
+        "lead": "An ai voice agent prompt generator lets home service businesses create clear, consistent call scripts for their virtual receptionists. With the right prompts, your AI can answer calls, follow your booking rules, and log details, making sure every caller gets the right information and your team stays organized.",
+        "intro": "An ai voice agent prompt generator lets home service businesses create clear, consistent call scripts for their virtual receptionists. With the right prompts, your AI can answer calls, follow your booking rules, and log details, making sure every caller gets the right information and your team stays organized.",
+        "sections": [
+          {
+            "title": "Building Effective Prompts for Service Calls",
+            "paragraphs": [
+              "Start by listing the most common reasons customers call, such as booking appointments, asking about services, or checking job status. Write prompts that guide the AI to greet callers, gather key details, and follow your specific script. Make sure prompts include questions about service location, preferred dates, and any special instructions."
+            ],
+            "items": []
+          },
+          {
+            "title": "Keeping Prompts Simple and Focused",
+            "paragraphs": [
+              "Short, direct prompts help the AI stay on track and avoid confusion. Use clear language for booking appointments, confirming caller details, and sending follow-ups. Avoid adding pricing or technician assignment steps, as these should be handled by your team, not the AI."
+            ],
+            "items": []
+          },
+          {
+            "title": "Reviewing and Updating Your Prompts",
+            "paragraphs": [
+              "Regularly review your prompts to ensure they match your current business rules and customer needs. Update them when you add new services or change your booking process. Test the prompts by listening to call summaries and making adjustments for clarity and accuracy."
+            ],
+            "items": []
+          },
+          {
+            "title": "Where Revo fits",
+            "paragraphs": [
+              "Revo answers the calls you forward to it, 24/7, and follows your script and rules. It books appointments, sends SMS follow-up and logs a summary of every call. On Crew and Fleet it can transfer calls to your team and connect to your field service software. Solo is $175/month, and new accounts pay half price for the first 3 paid months ($87.50/month). Start with 10 free calls, no credit card required. [See Revo's plans](/pricing)"
+            ],
+            "items": []
+          },
+          {
+            "title": "Frequently asked questions",
+            "paragraphs": [
+              "### What should I include in my ai voice agent prompt generator?\nFocus on greetings, booking questions, and key details your team needs. Avoid pricing or technician assignments.\n### How often should I update my call prompts?\nReview and update prompts whenever your services or booking process changes to keep calls accurate and helpful."
+            ],
+            "items": []
+          }
+        ],
+        "faqs": [],
+        "takeaway": "Review Revo’s current plans",
+        "sourcePaths": [
+          "https://www.revoapp.ai/pricing"
+        ],
+        "template": "workflow",
+        "pricingVariant": "full",
+        "editorialDate": "2026-12-15",
+        "markdownArticle": {
+          "content": "# ai voice agent prompt generator for home service calls\n\nAn ai voice agent prompt generator lets home service businesses create clear, consistent call scripts for their virtual receptionists. With the right prompts, your AI can answer calls, follow your booking rules, and log details, making sure every caller gets the right information and your team stays organized.\n\nPublished by Revo, which sells an AI receptionist for home service businesses. Reviewed December 15, 2026.\n\n## Building Effective Prompts for Service Calls\nStart by listing the most common reasons customers call, such as booking appointments, asking about services, or checking job status. Write prompts that guide the AI to greet callers, gather key details, and follow your specific script. Make sure prompts include questions about service location, preferred dates, and any special instructions.\n\n## Keeping Prompts Simple and Focused\nShort, direct prompts help the AI stay on track and avoid confusion. Use clear language for booking appointments, confirming caller details, and sending follow-ups. Avoid adding pricing or technician assignment steps, as these should be handled by your team, not the AI.\n\n## Reviewing and Updating Your Prompts\nRegularly review your prompts to ensure they match your current business rules and customer needs. Update them when you add new services or change your booking process. Test the prompts by listening to call summaries and making adjustments for clarity and accuracy.\n\n## Where Revo fits\nRevo answers the calls you forward to it, 24/7, and follows your script and rules. It books appointments, sends SMS follow-up and logs a summary of every call. On Crew and Fleet it can transfer calls to your team and connect to your field service software. Solo is $175/month, and new accounts pay half price for the first 3 paid months ($87.50/month). Start with 10 free calls, no credit card required. [See Revo's plans](/pricing)\n\n## Frequently asked questions\n### What should I include in my ai voice agent prompt generator?\nFocus on greetings, booking questions, and key details your team needs. Avoid pricing or technician assignments.\n### How often should I update my call prompts?\nReview and update prompts whenever your services or booking process changes to keep calls accurate and helpful.\n",
+          "sha256": "edbdb8fd5a0621625fefec52c354f2e34419c2cd6d3b5ee4c62d52f5a255a7f4",
+          "assets": []
+        },
+        "related": [
+          "aircall-ai-voice-agent",
+          "cloudtalk-ai-voice-agents"
+        ]
+      }
+    },
+    {
+      "op": "add",
+      "record": {
+        "slug": "ai-voice-agent-crypto",
+        "title": "How an AI Voice Agent Crypto Business Handles Calls",
+        "description": "Learn how an ai voice agent crypto business manages customer calls, books appointments, and maintains professionalism with every interaction.",
+        "navigationLabel": "Answering crypto business calls",
+        "eyebrow": "When crypto clients call for help",
+        "lead": "For an ai voice agent crypto business, every call can involve complex questions and high expectations for privacy and efficiency. Using an AI receptionist ensures that each call is answered promptly, following your script and rules, while booking appointments and keeping your team informed. This approach helps maintain a professional image and keeps your operations running smoothly.",
+        "intro": "For an ai voice agent crypto business, every call can involve complex questions and high expectations for privacy and efficiency. Using an AI receptionist ensures that each call is answered promptly, following your script and rules, while booking appointments and keeping your team informed. This approach helps maintain a professional image and keeps your operations running smoothly.",
+        "sections": [
+          {
+            "title": "Consistent Call Answering for Crypto Businesses",
+            "paragraphs": [
+              "Crypto businesses often receive calls from clients who need immediate assistance or sensitive information. An AI voice agent answers every forwarded call, twenty-four seven, ensuring no opportunity is missed. It follows your business script and rules exactly, so every caller receives a consistent, professional experience, regardless of the time or day."
+            ],
+            "items": []
+          },
+          {
+            "title": "Secure Booking and Follow-Up",
+            "paragraphs": [
+              "After gathering the necessary details from callers, the AI voice agent books appointments directly into your calendar. It sends SMS follow-ups to confirm appointments and logs a summary of each call for your records. This keeps your team organized and ensures that no important client interaction is overlooked."
+            ],
+            "items": []
+          },
+          {
+            "title": "Seamless Integration and Team Collaboration",
+            "paragraphs": [
+              "With advanced plans, call transfers to your team are available, along with connection to field service software, call recordings, and transcripts. This makes it easy for your staff to review conversations and stay informed. Implementation support ensures a smooth transition, so your crypto business can focus on growth."
+            ],
+            "items": []
+          },
+          {
+            "title": "Where Revo fits",
+            "paragraphs": [
+              "Revo answers the calls you forward to it, 24/7, and follows your script and rules. It books appointments, sends SMS follow-up and logs a summary of every call. On Crew and Fleet it can transfer calls to your team and connect to your field service software. Solo is $175/month, and new accounts pay half price for the first 3 paid months ($87.50/month). Start with 10 free calls, no credit card required. [See Revo's plans](/pricing)"
+            ],
+            "items": []
+          },
+          {
+            "title": "Frequently asked questions",
+            "paragraphs": [
+              "### Can the AI voice agent provide crypto advice or quotes?\nNo, the AI voice agent does not give quotes, prices, or specific crypto advice to callers.\n### How are call details shared with my team?\nEach call is logged with a summary, and with advanced options, recordings and transcripts are available for your team."
+            ],
+            "items": []
+          }
+        ],
+        "faqs": [],
+        "takeaway": "Review Revo’s current plans",
+        "sourcePaths": [
+          "https://www.revoapp.ai/pricing"
+        ],
+        "template": "workflow",
+        "pricingVariant": "full",
+        "editorialDate": "2026-12-15",
+        "markdownArticle": {
+          "content": "# How an AI Voice Agent Crypto Business Handles Calls\n\nFor an ai voice agent crypto business, every call can involve complex questions and high expectations for privacy and efficiency. Using an AI receptionist ensures that each call is answered promptly, following your script and rules, while booking appointments and keeping your team informed. This approach helps maintain a professional image and keeps your operations running smoothly.\n\nPublished by Revo, which sells an AI receptionist for home service businesses. Reviewed December 15, 2026.\n\n## Consistent Call Answering for Crypto Businesses\nCrypto businesses often receive calls from clients who need immediate assistance or sensitive information. An AI voice agent answers every forwarded call, twenty-four seven, ensuring no opportunity is missed. It follows your business script and rules exactly, so every caller receives a consistent, professional experience, regardless of the time or day.\n\n## Secure Booking and Follow-Up\nAfter gathering the necessary details from callers, the AI voice agent books appointments directly into your calendar. It sends SMS follow-ups to confirm appointments and logs a summary of each call for your records. This keeps your team organized and ensures that no important client interaction is overlooked.\n\n## Seamless Integration and Team Collaboration\nWith advanced plans, call transfers to your team are available, along with connection to field service software, call recordings, and transcripts. This makes it easy for your staff to review conversations and stay informed. Implementation support ensures a smooth transition, so your crypto business can focus on growth.\n\n## Where Revo fits\nRevo answers the calls you forward to it, 24/7, and follows your script and rules. It books appointments, sends SMS follow-up and logs a summary of every call. On Crew and Fleet it can transfer calls to your team and connect to your field service software. Solo is $175/month, and new accounts pay half price for the first 3 paid months ($87.50/month). Start with 10 free calls, no credit card required. [See Revo's plans](/pricing)\n\n## Frequently asked questions\n### Can the AI voice agent provide crypto advice or quotes?\nNo, the AI voice agent does not give quotes, prices, or specific crypto advice to callers.\n### How are call details shared with my team?\nEach call is logged with a summary, and with advanced options, recordings and transcripts are available for your team.\n",
+          "sha256": "fe7198675e19b076b0f9a52b2b93f969c45b7e2a942d315ee802ea359585a37e",
+          "assets": []
+        },
+        "related": [
+          "aircall-ai-voice-agent",
+          "cloudtalk-ai-voice-agents"
+        ]
+      }
+    },
+    {
+      "op": "add",
+      "record": {
+        "slug": "ai-voice-agent-cold-calling",
+        "title": "How AI Voice Agent Cold Calling Handles Service Calls",
+        "description": "Learn how ai voice agent cold calling can help home service businesses manage incoming calls, book appointments, and support your team.",
+        "navigationLabel": "Appointment booking help",
+        "eyebrow": "Busy lines after hours",
+        "lead": "AI voice agent cold calling is changing how home service businesses handle incoming calls. Instead of letting calls go to voicemail or missing new leads, an AI voice agent answers every forwarded call, follows your business script, and ensures callers get the help they need right away.",
+        "intro": "AI voice agent cold calling is changing how home service businesses handle incoming calls. Instead of letting calls go to voicemail or missing new leads, an AI voice agent answers every forwarded call, follows your business script, and ensures callers get the help they need right away.",
+        "sections": [
+          {
+            "title": "How AI Voice Agents Handle Inbound Calls",
+            "paragraphs": [
+              "When a call is forwarded, the AI voice agent uses your script to greet callers and gather essential information. It can answer common questions, collect details about the service needed, and make sure every caller feels heard. This helps your business avoid missed opportunities and keeps your phone lines covered around the clock."
+            ],
+            "items": []
+          },
+          {
+            "title": "Booking Appointments and Following Up",
+            "paragraphs": [
+              "Once the caller’s needs are clear, the AI voice agent books appointments directly into your schedule. After the call, a follow-up SMS is sent to confirm the booking and provide any next steps. This ensures customers know what to expect and reduces no-shows, while freeing your team from repetitive scheduling tasks."
+            ],
+            "items": []
+          },
+          {
+            "title": "Seamless Handover to Your Team",
+            "paragraphs": [
+              "For more complex calls, such as those requiring a live conversation, the AI voice agent can transfer callers to your team. All call summaries are logged and available for your review, so you stay informed about every interaction without having to answer every call yourself."
+            ],
+            "items": []
+          },
+          {
+            "title": "Where Revo fits",
+            "paragraphs": [
+              "Revo answers the calls you forward to it, 24/7, and follows your script and rules. It books appointments, sends SMS follow-up and logs a summary of every call. On Crew and Fleet it can transfer calls to your team and connect to your field service software. Solo is $175/month, and new accounts pay half price for the first 3 paid months ($87.50/month). Start with 10 free calls, no credit card required. [See Revo's plans](/pricing)"
+            ],
+            "items": []
+          },
+          {
+            "title": "Frequently asked questions",
+            "paragraphs": [
+              "### Can the AI voice agent give quotes or prices?\nNo, the AI voice agent does not provide quotes or pricing information to callers.\n### Does the AI voice agent assign technicians?\nNo, technician assignment is not handled by the AI voice agent. It focuses on answering calls and booking appointments."
+            ],
+            "items": []
+          }
+        ],
+        "faqs": [],
+        "takeaway": "Review Revo’s current plans",
+        "sourcePaths": [
+          "https://www.revoapp.ai/pricing"
+        ],
+        "template": "workflow",
+        "pricingVariant": "full",
+        "editorialDate": "2026-12-15",
+        "markdownArticle": {
+          "content": "# How AI Voice Agent Cold Calling Handles Service Calls\n\nAI voice agent cold calling is changing how home service businesses handle incoming calls. Instead of letting calls go to voicemail or missing new leads, an AI voice agent answers every forwarded call, follows your business script, and ensures callers get the help they need right away.\n\nPublished by Revo, which sells an AI receptionist for home service businesses. Reviewed December 15, 2026.\n\n## How AI Voice Agents Handle Inbound Calls\nWhen a call is forwarded, the AI voice agent uses your script to greet callers and gather essential information. It can answer common questions, collect details about the service needed, and make sure every caller feels heard. This helps your business avoid missed opportunities and keeps your phone lines covered around the clock.\n\n## Booking Appointments and Following Up\nOnce the caller’s needs are clear, the AI voice agent books appointments directly into your schedule. After the call, a follow-up SMS is sent to confirm the booking and provide any next steps. This ensures customers know what to expect and reduces no-shows, while freeing your team from repetitive scheduling tasks.\n\n## Seamless Handover to Your Team\nFor more complex calls, such as those requiring a live conversation, the AI voice agent can transfer callers to your team. All call summaries are logged and available for your review, so you stay informed about every interaction without having to answer every call yourself.\n\n## Where Revo fits\nRevo answers the calls you forward to it, 24/7, and follows your script and rules. It books appointments, sends SMS follow-up and logs a summary of every call. On Crew and Fleet it can transfer calls to your team and connect to your field service software. Solo is $175/month, and new accounts pay half price for the first 3 paid months ($87.50/month). Start with 10 free calls, no credit card required. [See Revo's plans](/pricing)\n\n## Frequently asked questions\n### Can the AI voice agent give quotes or prices?\nNo, the AI voice agent does not provide quotes or pricing information to callers.\n### Does the AI voice agent assign technicians?\nNo, technician assignment is not handled by the AI voice agent. It focuses on answering calls and booking appointments.\n",
+          "sha256": "79a3415535ecbb19942deed95654cab66ca8b0cb32d1af605b4c3ae3095d2921",
+          "assets": []
+        },
+        "related": [
+          "aircall-ai-voice-agent",
+          "cloudtalk-ai-voice-agents"
+        ]
+      }
+    },
+    {
+      "op": "add",
+      "record": {
+        "slug": "best-ai-voice-agent-for-sms-and-email",
+        "title": "Choosing the Best AI Voice Agent for SMS and Email",
+        "description": "Discover the best AI voice agent for SMS and email to handle calls, book appointments, and follow up with your home service customers.",
+        "navigationLabel": "How it works for home services",
+        "eyebrow": "Customers want quick updates",
+        "lead": "If you are searching for the best AI voice agent for SMS and email, you need a solution that can answer calls, book appointments, and send timely follow-ups. For home service businesses, this means fewer missed opportunities and better customer communication, all without adding to your team’s workload.",
+        "intro": "If you are searching for the best AI voice agent for SMS and email, you need a solution that can answer calls, book appointments, and send timely follow-ups. For home service businesses, this means fewer missed opportunities and better customer communication, all without adding to your team’s workload.",
+        "sections": [
+          {
+            "title": "How AI Voice Agents Handle Calls and Follow-ups",
+            "paragraphs": [
+              "An AI voice agent answers forwarded calls around the clock, following your script and business rules. It can book appointments directly for your team and automatically send SMS follow-ups to confirm details with customers. Every call is logged with a summary, so you always know what was discussed and can track customer requests easily."
+            ],
+            "items": []
+          },
+          {
+            "title": "Key Features for Home Service Businesses",
+            "paragraphs": [
+              "Look for an AI voice agent that integrates with your field service software, provides call recordings and transcripts, and supports both SMS and email follow-up. These features ensure your team stays informed and your customers receive the updates they expect, even when you are busy or away from the phone."
+            ],
+            "items": []
+          },
+          {
+            "title": "Why SMS and Email Matter for Customer Experience",
+            "paragraphs": [
+              "Quick SMS and email updates reassure customers that their requests are being handled. Automated follow-up reduces no-shows and keeps everyone on the same page. With an AI voice agent managing these tasks, you can focus on running your business while keeping communication seamless and professional."
+            ],
+            "items": []
+          },
+          {
+            "title": "Where Revo fits",
+            "paragraphs": [
+              "Revo answers the calls you forward to it, 24/7, and follows your script and rules. It books appointments, sends SMS follow-up and logs a summary of every call. On Crew and Fleet it can transfer calls to your team and connect to your field service software. Solo is $175/month, and new accounts pay half price for the first 3 paid months ($87.50/month). Start with 10 free calls, no credit card required. [See Revo's plans](/pricing)"
+            ],
+            "items": []
+          },
+          {
+            "title": "Frequently asked questions",
+            "paragraphs": [
+              "### Can an AI voice agent connect with my scheduling software?\nYes, advanced AI voice agents can connect with popular field service platforms to book and manage appointments.\n### Will I get a record of each call and follow-up?\nYou receive a summary of every call, along with SMS or email follow-ups, so you always know what was discussed with your customers."
+            ],
+            "items": []
+          }
+        ],
+        "faqs": [],
+        "takeaway": "Review Revo’s current plans",
+        "sourcePaths": [
+          "https://www.revoapp.ai/pricing"
+        ],
+        "template": "workflow",
+        "pricingVariant": "full",
+        "editorialDate": "2026-12-15",
+        "markdownArticle": {
+          "content": "# Choosing the Best AI Voice Agent for SMS and Email\n\nIf you are searching for the best AI voice agent for SMS and email, you need a solution that can answer calls, book appointments, and send timely follow-ups. For home service businesses, this means fewer missed opportunities and better customer communication, all without adding to your team’s workload.\n\nPublished by Revo, which sells an AI receptionist for home service businesses. Reviewed December 15, 2026.\n\n## How AI Voice Agents Handle Calls and Follow-ups\nAn AI voice agent answers forwarded calls around the clock, following your script and business rules. It can book appointments directly for your team and automatically send SMS follow-ups to confirm details with customers. Every call is logged with a summary, so you always know what was discussed and can track customer requests easily.\n\n## Key Features for Home Service Businesses\nLook for an AI voice agent that integrates with your field service software, provides call recordings and transcripts, and supports both SMS and email follow-up. These features ensure your team stays informed and your customers receive the updates they expect, even when you are busy or away from the phone.\n\n## Why SMS and Email Matter for Customer Experience\nQuick SMS and email updates reassure customers that their requests are being handled. Automated follow-up reduces no-shows and keeps everyone on the same page. With an AI voice agent managing these tasks, you can focus on running your business while keeping communication seamless and professional.\n\n## Where Revo fits\nRevo answers the calls you forward to it, 24/7, and follows your script and rules. It books appointments, sends SMS follow-up and logs a summary of every call. On Crew and Fleet it can transfer calls to your team and connect to your field service software. Solo is $175/month, and new accounts pay half price for the first 3 paid months ($87.50/month). Start with 10 free calls, no credit card required. [See Revo's plans](/pricing)\n\n## Frequently asked questions\n### Can an AI voice agent connect with my scheduling software?\nYes, advanced AI voice agents can connect with popular field service platforms to book and manage appointments.\n### Will I get a record of each call and follow-up?\nYou receive a summary of every call, along with SMS or email follow-ups, so you always know what was discussed with your customers.\n",
+          "sha256": "f835f4dd6d759da99c589042efbad153451ab975ab57c4bd1f8270dcb7560b9f",
+          "assets": []
+        },
+        "related": [
+          "aircall-ai-voice-agent",
+          "cloudtalk-ai-voice-agents"
+        ]
+      }
+    },
+    {
+      "op": "add",
+      "record": {
+        "slug": "sesame-ai-voice-agent",
+        "title": "How a Sesame AI Voice Agent Handles Home Service Calls",
+        "description": "Discover how a sesame ai voice agent manages calls for home service businesses, streamlining appointment bookings and follow-ups.",
+        "navigationLabel": "Always-on call answering",
+        "eyebrow": "Clients want quick booking",
+        "lead": "A sesame ai voice agent can answer your home service business calls around the clock, following your script and rules. It helps your team by booking appointments, sending SMS follow-ups, and logging summaries of every call, so you never miss an opportunity or important detail.",
+        "intro": "A sesame ai voice agent can answer your home service business calls around the clock, following your script and rules. It helps your team by booking appointments, sending SMS follow-ups, and logging summaries of every call, so you never miss an opportunity or important detail.",
+        "sections": [
+          {
+            "title": "How Call Answering Works",
+            "paragraphs": [
+              "When a call is forwarded, the sesame ai voice agent responds using your business’s preferred greeting and script. It gathers caller details and ensures every conversation follows your set guidelines. This approach keeps your customer experience consistent, whether calls come in during business hours or late at night."
+            ],
+            "items": []
+          },
+          {
+            "title": "Appointment Booking and Follow-Up",
+            "paragraphs": [
+              "The sesame ai voice agent can book appointments directly into your calendar and immediately send SMS confirmations to your customers. After each call, it logs a summary, making it easy for your team to review interactions and prepare for upcoming jobs. This keeps your schedule organized and clients informed."
+            ],
+            "items": []
+          },
+          {
+            "title": "Advanced Call Handling Features",
+            "paragraphs": [
+              "With enhanced options, the sesame ai voice agent can transfer calls to your team, connect with your field service software, and provide call recordings and transcripts. These features help your business stay organized, improve team communication, and ensure you always have a record of important conversations."
+            ],
+            "items": []
+          },
+          {
+            "title": "Where Revo fits",
+            "paragraphs": [
+              "Revo answers the calls you forward to it, 24/7, and follows your script and rules. It books appointments, sends SMS follow-up and logs a summary of every call. On Crew and Fleet it can transfer calls to your team and connect to your field service software. Solo is $175/month, and new accounts pay half price for the first 3 paid months ($87.50/month). Start with 10 free calls, no credit card required. [See Revo's plans](/pricing)"
+            ],
+            "items": []
+          },
+          {
+            "title": "Frequently asked questions",
+            "paragraphs": [
+              "### Can the agent assign technicians or give quotes?\nIt does not assign technicians or provide quotes or pricing information to callers.\n### Will I receive a summary of each call?\nYes, every call is logged with a summary so you can easily review all interactions."
+            ],
+            "items": []
+          }
+        ],
+        "faqs": [],
+        "takeaway": "Review Revo’s current plans",
+        "sourcePaths": [
+          "https://www.revoapp.ai/pricing"
+        ],
+        "template": "workflow",
+        "pricingVariant": "full",
+        "editorialDate": "2026-12-15",
+        "markdownArticle": {
+          "content": "# How a Sesame AI Voice Agent Handles Home Service Calls\n\nA sesame ai voice agent can answer your home service business calls around the clock, following your script and rules. It helps your team by booking appointments, sending SMS follow-ups, and logging summaries of every call, so you never miss an opportunity or important detail.\n\nPublished by Revo, which sells an AI receptionist for home service businesses. Reviewed December 15, 2026.\n\n## How Call Answering Works\nWhen a call is forwarded, the sesame ai voice agent responds using your business’s preferred greeting and script. It gathers caller details and ensures every conversation follows your set guidelines. This approach keeps your customer experience consistent, whether calls come in during business hours or late at night.\n\n## Appointment Booking and Follow-Up\nThe sesame ai voice agent can book appointments directly into your calendar and immediately send SMS confirmations to your customers. After each call, it logs a summary, making it easy for your team to review interactions and prepare for upcoming jobs. This keeps your schedule organized and clients informed.\n\n## Advanced Call Handling Features\nWith enhanced options, the sesame ai voice agent can transfer calls to your team, connect with your field service software, and provide call recordings and transcripts. These features help your business stay organized, improve team communication, and ensure you always have a record of important conversations.\n\n## Where Revo fits\nRevo answers the calls you forward to it, 24/7, and follows your script and rules. It books appointments, sends SMS follow-up and logs a summary of every call. On Crew and Fleet it can transfer calls to your team and connect to your field service software. Solo is $175/month, and new accounts pay half price for the first 3 paid months ($87.50/month). Start with 10 free calls, no credit card required. [See Revo's plans](/pricing)\n\n## Frequently asked questions\n### Can the agent assign technicians or give quotes?\nIt does not assign technicians or provide quotes or pricing information to callers.\n### Will I receive a summary of each call?\nYes, every call is logged with a summary so you can easily review all interactions.\n",
+          "sha256": "476aa3a1fc85e603ad7c9d0205f300d2bba6b5503cc4b5e7412e65de6eacf874",
+          "assets": []
+        },
+        "related": [
+          "aircall-ai-voice-agent",
+          "cloudtalk-ai-voice-agents"
+        ]
+      }
+    },
+    {
+      "op": "add",
+      "record": {
+        "slug": "eleven-labs-ai-voice-agent",
+        "title": "Handling Calls with an Eleven Labs AI Voice Agent",
+        "description": "Learn how an eleven labs ai voice agent manages incoming calls for home service businesses, from booking appointments to sending follow-ups.",
+        "navigationLabel": "Call summaries and follow-up",
+        "eyebrow": "Busy office lines",
+        "lead": "An eleven labs ai voice agent can answer forwarded calls for your home service business at any hour, following your specific instructions. This technology helps ensure you never miss a call, books appointments, and keeps your team informed with call summaries and follow-up messages.",
+        "intro": "An eleven labs ai voice agent can answer forwarded calls for your home service business at any hour, following your specific instructions. This technology helps ensure you never miss a call, books appointments, and keeps your team informed with call summaries and follow-up messages.",
+        "sections": [
+          {
+            "title": "How an AI Voice Agent Handles Calls",
+            "paragraphs": [
+              "When a customer calls your business, the eleven labs ai voice agent answers right away, using your script and rules. It gathers the necessary information from the caller, confirms appointment details, and makes sure the conversation feels natural and professional. This keeps your business running smoothly, even outside regular office hours."
+            ],
+            "items": []
+          },
+          {
+            "title": "Booking Appointments and Sending Follow-Ups",
+            "paragraphs": [
+              "After collecting the caller’s information, the AI voice agent can book appointments directly into your calendar. It also sends a confirmation text to the customer, reducing no-shows and confusion. Every call is logged, and your team receives a summary, so you stay updated without listening to every conversation."
+            ],
+            "items": []
+          },
+          {
+            "title": "Integration and Team Collaboration",
+            "paragraphs": [
+              "The AI voice agent can connect with your field service software, making it easier to keep schedules and customer records up to date. If needed, calls can be transferred to your team for urgent issues. Recordings and transcripts help your staff review important details and improve service quality."
+            ],
+            "items": []
+          },
+          {
+            "title": "Where Revo fits",
+            "paragraphs": [
+              "Revo answers the calls you forward to it, 24/7, and follows your script and rules. It books appointments, sends SMS follow-up and logs a summary of every call. On Crew and Fleet it can transfer calls to your team and connect to your field service software. Solo is $175/month, and new accounts pay half price for the first 3 paid months ($87.50/month). Start with 10 free calls, no credit card required. [See Revo's plans](/pricing)"
+            ],
+            "items": []
+          },
+          {
+            "title": "Frequently asked questions",
+            "paragraphs": [
+              "### Can the AI voice agent give quotes or assign technicians?\nNo, it does not provide quotes or assign technicians. It focuses on answering calls, booking appointments, and sending follow-ups.\n### How are call details shared with my team?\nAfter each call, your team receives a summary and follow-up message, keeping everyone informed about new appointments and customer needs."
+            ],
+            "items": []
+          }
+        ],
+        "faqs": [],
+        "takeaway": "Review Revo’s current plans",
+        "sourcePaths": [
+          "https://www.revoapp.ai/pricing"
+        ],
+        "template": "workflow",
+        "pricingVariant": "full",
+        "editorialDate": "2026-12-15",
+        "markdownArticle": {
+          "content": "# Handling Calls with an Eleven Labs AI Voice Agent\n\nAn eleven labs ai voice agent can answer forwarded calls for your home service business at any hour, following your specific instructions. This technology helps ensure you never miss a call, books appointments, and keeps your team informed with call summaries and follow-up messages.\n\nPublished by Revo, which sells an AI receptionist for home service businesses. Reviewed December 15, 2026.\n\n## How an AI Voice Agent Handles Calls\nWhen a customer calls your business, the eleven labs ai voice agent answers right away, using your script and rules. It gathers the necessary information from the caller, confirms appointment details, and makes sure the conversation feels natural and professional. This keeps your business running smoothly, even outside regular office hours.\n\n## Booking Appointments and Sending Follow-Ups\nAfter collecting the caller’s information, the AI voice agent can book appointments directly into your calendar. It also sends a confirmation text to the customer, reducing no-shows and confusion. Every call is logged, and your team receives a summary, so you stay updated without listening to every conversation.\n\n## Integration and Team Collaboration\nThe AI voice agent can connect with your field service software, making it easier to keep schedules and customer records up to date. If needed, calls can be transferred to your team for urgent issues. Recordings and transcripts help your staff review important details and improve service quality.\n\n## Where Revo fits\nRevo answers the calls you forward to it, 24/7, and follows your script and rules. It books appointments, sends SMS follow-up and logs a summary of every call. On Crew and Fleet it can transfer calls to your team and connect to your field service software. Solo is $175/month, and new accounts pay half price for the first 3 paid months ($87.50/month). Start with 10 free calls, no credit card required. [See Revo's plans](/pricing)\n\n## Frequently asked questions\n### Can the AI voice agent give quotes or assign technicians?\nNo, it does not provide quotes or assign technicians. It focuses on answering calls, booking appointments, and sending follow-ups.\n### How are call details shared with my team?\nAfter each call, your team receives a summary and follow-up message, keeping everyone informed about new appointments and customer needs.\n",
+          "sha256": "740746f33a8c19b0843a0cc15e067b50b460525bbb5931ebff51c55ef8f6abf4",
+          "assets": []
+        },
+        "related": [
+          "aircall-ai-voice-agent",
+          "cloudtalk-ai-voice-agents"
+        ]
+      }
+    },
+    {
+      "op": "update",
+      "record": {
+        "template": "workflow",
+        "pricingVariant": "full",
+        "slug": "abbott-answering-service",
+        "title": "Abbott answering service: handle missed calls and messages",
+        "description": "See how the Abbott answering service can help your business handle calls and messages when you and your crew are on the job or unavailable.",
+        "navigationLabel": "Call handling",
+        "eyebrow": "For busy business owners",
+        "lead": "When you and your team are out on jobs, the Abbott answering service can handle incoming calls, take messages, and log details for you. This guide explains how it works so you can decide if it fits your business needs and keeps your customers connected.",
+        "intro": "When you and your team are out on jobs, the Abbott answering service can handle incoming calls, take messages, and log details for you. This guide explains how it works so you can decide if it fits your business needs and keeps your customers connected.",
+        "sections": [
+          {
+            "title": "Identify the service you would actually buy",
+            "paragraphs": [
+              "Abbott Answering Service describes live answering and customized message delivery for businesses in Buffalo, Rochester, Syracuse and Western New York. Its listed options include text, email and voicemail delivery, with after-hours answering. Local emphasis is a supplier characteristic, not evidence that Revo has an office or a distinct operation in those cities."
+            ],
+            "sources": [
+              {
+                "label": "Abbott Answering Service official service information",
+                "href": "https://www.abbottanswering.com/"
+              }
+            ],
+            "items": []
+          },
+          {
+            "title": "Understand the quoted unit and the complete commitment",
+            "paragraphs": [
+              "A complete dollar schedule was not established in the reviewed homepage. Ask whether the business location and needed hours fit Abbott’s service, then request the allowance, extra usage, message delivery and account-change terms. Keep the quote for the actual proposed office workflow rather than assuming every capability mentioned on the website is included."
+            ],
+            "sources": [
+              {
+                "label": "Abbott Answering Service reviewed public terms",
+                "href": "https://www.abbottanswering.com/"
+              }
+            ],
+            "items": []
+          },
+          {
+            "title": "Use a home-service test with a defined result",
+            "paragraphs": [
+              "A home-repair company comparing local answering with Revo can prepare a new estimate inquiry and a customer changing access instructions for an existing job. Ask which message channel is used and who checks it when the owner is on a ladder or unavailable. Verify that staff can identify the latest instruction without mixing it with an older message. Local familiarity may be a buying preference, but it should be tested alongside message completeness and task ownership."
+            ],
+            "items": [
+              "Confirm geographical fit with the supplier.",
+              "Test delivery of a corrected existing-job instruction.",
+              "Compare the same coverage and office responsibilities."
+            ]
+          },
+          {
+            "title": "Compare the same office responsibilities with Revo",
+            "paragraphs": [
+              "Use the current Pricing link to confirm Revo’s plan requirements for your chosen workflow. Compare that configuration with the specific Abbott Answering Service proposal, including the tasks that still return to your staff. A lower starting charge is not enough to establish a better fit.",
+              "Keep the selected script, permitted actions, message recipients and escalation boundary in the evaluation notes. Run a representative call before changing the business phone route. Choose only after the proposed result and the written commitment are clear; these scenarios are evaluation examples, not reported customer results."
+            ],
+            "sources": [
+              {
+                "label": "Revo current plans",
+                "href": "https://www.revoapp.ai/pricing.html"
+              }
+            ],
+            "items": []
+          }
+        ],
+        "faqs": [
+          {
+            "q": "Is this an independent rating of Abbott Answering Service?",
+            "a": "No. Revo publishes this buyer guide using the linked official pages. It does not assign a review score, report customer outcomes or claim an untested cost or quality winner."
+          },
+          {
+            "q": "What should the final comparison include?",
+            "a": "Use the actual service configuration, allowed actions, usage definition and full commitment. Keep any price or capability not established by the reviewed sources as a question for the supplier."
+          }
+        ],
+        "takeaway": "Keep the supplier identity, allowed work and total commitment clear before switching.",
+        "sourcePaths": [
+          "https://www.abbottanswering.com/",
+          "https://www.revoapp.ai/pricing.html"
+        ],
+        "related": [
+          "compare/ai-vs-live-receptionist",
+          "answering-service-cost",
+          "call-routing",
+          "choose-virtual-receptionist"
+        ],
+        "editorialDate": "2026-12-15"
+      }
+    },
+    {
+      "op": "update",
+      "record": {
+        "template": "workflow",
+        "pricingVariant": "full",
+        "slug": "zanus-ai-receptionist",
+        "title": "Exploring AI Receptionist Software Zanus: Features to Know",
+        "description": "Discover how AI receptionist software Zanus helps home service businesses manage calls and appointments. Learn about its features and what to test.",
+        "navigationLabel": "Implementation Tips",
+        "eyebrow": "Answering Calls Made Easy",
+        "lead": "If you operate a home service business and need a reliable way to handle incoming calls, AI receptionist software Zanus could be a solution. This guide covers its main features and highlights important factors to consider before integrating it into your daily operations.",
+        "intro": "If you operate a home service business and need a reliable way to handle incoming calls, AI receptionist software Zanus could be a solution. This guide covers its main features and highlights important factors to consider before integrating it into your daily operations.",
+        "sections": [
+          {
+            "title": "Identify AI Phone before comparing the larger catalog",
+            "paragraphs": [
+              "The [Zanus AI Phone page](https://zanusai.com/fo/ai-phone.html) describes incoming answering, approved business knowledge, department-specific instructions and transfers to staff. Its wider navigation also includes tools for quoting, contacts, marketing and other office work. A feature appearing elsewhere in the catalog does not establish its inclusion in the phone subscription you select.\n\nThe [Front Office pricing page](https://zanusai.com/fo/pricing.html) links to Front Office and AI Server products. The live price table was not available as readable text in this review, so this guide supplies no verified dollar tariff or allowance. Obtain the current selected offer directly rather than relying on an older comparison or a price attached to a different product.\n\nAsk for the exact product, enabled functions, usage unit and recurring commitment in one proposal. Do not compare an entire office-software package with a reception plan solely because both pages mention answering calls."
+            ],
+            "items": []
+          },
+          {
+            "title": "Distinguish a transfer recipient from a phone operator",
+            "paragraphs": [
+              "Zanus makes a useful product-specific distinction: a colleague receiving a forwarded call on an existing phone is different from an operator using a phone extension inside Front Office. Confirm which arrangement each person needs and how it affects the selected offer. This guide does not establish the current price of either arrangement.\n\nWrite down what your office needs after an AI conversation reaches its limit. Does an available employee receive a transfer, does the caller leave a request, or is another supported next step offered? Ask how the person accepts the handoff and what happens when they do not accept it. A destination number alone does not establish an available recipient.\n\nFor a service owner moving between jobs, the important demonstration is an unavailable person as well as a successful connection. Keep the office's callback responsibility visible instead of assuming the receptionist has resolved the customer's request."
+            ],
+            "items": []
+          },
+          {
+            "title": "Complete this AI Phone purchase card",
+            "paragraphs": [
+              "Use the card to obtain evidence for the particular Zanus offer you are considering. These are original evaluation questions, not a list of functions guaranteed in every subscription.\n\n| Requirement | What to confirm in the selected offer | Evidence to inspect |\n| --- | --- | --- |\n| Business answers | Which approved source supplies a service or hours answer? | A sample answer and its accepted source |\n| Incoming request | Which details are collected for a residential service inquiry? | The resulting record sent to the office |\n| Appointment | Does the action request a time or confirm a supported booking? | The authoritative appointment record and confirmation boundary |\n| Staff handoff | Is the recipient a forwarding target or an internal operator? | An accepted transfer and its accompanying context |\n| Unavailable person | What happens when nobody accepts? | The supported fallback and named follow-up owner |\n| Instruction change | Who approves an edit before it affects calls? | The accepted instruction and the observed caller response |\n| Additional office work | Is quoting, outbound contact or another task separately enabled? | A specific scope, authority and charging definition |\n\nKeep unanswered fields unresolved and use fictional requests for the demonstration."
+            ],
+            "items": []
+          },
+          {
+            "title": "Test an unanswered question and a proposed rule change",
+            "paragraphs": [
+              "Zanus describes its phone product as working from approved knowledge and supporting staff handoff. Treat those descriptions as matters to verify in the account proposal and demonstration, not as proof that every answer will be correct.\n\nUse a fictional homeowner asking about a service your business does not offer. Check whether the proposed workflow preserves that uncertainty and reaches the appropriate next step. Then provide an authorized change to ordinary office hours and ask how it becomes effective. Compare the caller's answer with the accepted instruction.\n\nThis is different from asking whether a website was imported. The business needs to know which information the active phone flow uses and who may change it. The separate [knowledge-base guide](/ai-answering-service/ai-receptionist-knowledge-base) explains the general source-review process; this purchase card connects that question to the selected Zanus phone arrangement and staff roles."
+            ],
+            "items": []
+          },
+          {
+            "title": "Keep additional automation outside the reception comparison",
+            "paragraphs": [
+              "The AI Phone product page also advertises outbound and other office actions. Those can require a different task, permission and operating arrangement from receiving an incoming service inquiry. Do not assume they are needed, included or appropriate simply because they appear in the same product tour.\n\nFor example, a caller asking to discuss an existing estimate can be recorded for an authorized employee. That does not itself authorize a revised quote, a repeated outbound campaign or a change to a customer record. Identify which role would own any later action and verify the suitable arrangement separately.\n\nThis guide establishes no legal compliance conclusion for an outbound workflow, no technical connection to a particular field-service system and no on-premises phone deployment. It evaluates a reception purchase, not the full set of advertised office applications."
+            ],
+            "items": []
+          },
+          {
+            "title": "Where Revo fits in the comparison",
+            "paragraphs": [
+              "Revo publishes AI answering, business-script intake, supported appointment booking and call summaries. Team transfers depend on the selected plan and supported configuration. Use [current Revo plans](/pricing) to verify the incoming-call scope your service business actually needs.\n\nThis page does not establish a Revo connection to Zanus, a Front Office operator panel, a back-office suite, outbound campaigns, automatic quote preparation or an on-premises server product. Compare the required reception outcomes and retained staff work, rather than treating all advertised software categories as equivalent."
+            ],
+            "items": []
+          },
+          {
+            "title": "Questions before buying",
+            "paragraphs": [
+              "### Is every Zanus Front Office function part of AI Phone?\n\nDo not infer that from shared navigation. Obtain the selected product and enabled functions in the actual proposal, including the usage and staff-role definitions.\n\n### Does a staff mobile receiving transfers need the same arrangement as an internal operator?\n\nZanus describes them separately. Confirm how your selected offer handles each role and obtain the current terms rather than assuming the same entitlement or charge.\n\n### Why are no Zanus prices listed here?\n\nIts live pricing table was not available as readable text in this review. A current proposal is needed; this guide does not substitute a third party's historical prices or another product's terms.\n\n[Review Revo's current plans](/pricing) with the completed purchase card and identify which reception tasks the supported setup can demonstrate."
+            ],
+            "items": []
+          }
+        ],
+        "faqs": [],
+        "takeaway": "Compare the supported answering workflow.",
+        "related": [],
+        "sourcePaths": [
+          "https://zanusai.com/fo/ai-phone.html",
+          "https://zanusai.com/fo/pricing.html",
+          "https://zanusai.com/industries/small-business/index.html",
+          "https://www.revoapp.ai/pricing",
+          "Approved exact public copy SHA256:028c276b1a42b52434b9f99f6b190721fb53d63e09e3127700a39729b2b29fc0"
+        ],
+        "markdownArticle": {
+          "content": "# Exploring AI Receptionist Software Zanus: Features to Know\n\nIf you operate a home service business and need a reliable way to handle incoming calls, AI receptionist software Zanus could be a solution. This guide covers its main features and highlights important factors to consider before integrating it into your daily operations.\n\nPublished by Revo, a competing AI answering provider. This documentary guide uses Zanus public product pages reviewed October 28, 2026. It is not a hands-on performance test, an endorsement or evidence that either provider supports every task your business needs.\n\n## Identify AI Phone before comparing the larger catalog\n\nThe [Zanus AI Phone page](https://zanusai.com/fo/ai-phone.html) describes incoming answering, approved business knowledge, department-specific instructions and transfers to staff. Its wider navigation also includes tools for quoting, contacts, marketing and other office work. A feature appearing elsewhere in the catalog does not establish its inclusion in the phone subscription you select.\n\nThe [Front Office pricing page](https://zanusai.com/fo/pricing.html) links to Front Office and AI Server products. The live price table was not available as readable text in this review, so this guide supplies no verified dollar tariff or allowance. Obtain the current selected offer directly rather than relying on an older comparison or a price attached to a different product.\n\nAsk for the exact product, enabled functions, usage unit and recurring commitment in one proposal. Do not compare an entire office-software package with a reception plan solely because both pages mention answering calls.\n\n## Distinguish a transfer recipient from a phone operator\n\nZanus makes a useful product-specific distinction: a colleague receiving a forwarded call on an existing phone is different from an operator using a phone extension inside Front Office. Confirm which arrangement each person needs and how it affects the selected offer. This guide does not establish the current price of either arrangement.\n\nWrite down what your office needs after an AI conversation reaches its limit. Does an available employee receive a transfer, does the caller leave a request, or is another supported next step offered? Ask how the person accepts the handoff and what happens when they do not accept it. A destination number alone does not establish an available recipient.\n\nFor a service owner moving between jobs, the important demonstration is an unavailable person as well as a successful connection. Keep the office's callback responsibility visible instead of assuming the receptionist has resolved the customer's request.\n\n## Complete this AI Phone purchase card\n\nUse the card to obtain evidence for the particular Zanus offer you are considering. These are original evaluation questions, not a list of functions guaranteed in every subscription.\n\n| Requirement | What to confirm in the selected offer | Evidence to inspect |\n| --- | --- | --- |\n| Business answers | Which approved source supplies a service or hours answer? | A sample answer and its accepted source |\n| Incoming request | Which details are collected for a residential service inquiry? | The resulting record sent to the office |\n| Appointment | Does the action request a time or confirm a supported booking? | The authoritative appointment record and confirmation boundary |\n| Staff handoff | Is the recipient a forwarding target or an internal operator? | An accepted transfer and its accompanying context |\n| Unavailable person | What happens when nobody accepts? | The supported fallback and named follow-up owner |\n| Instruction change | Who approves an edit before it affects calls? | The accepted instruction and the observed caller response |\n| Additional office work | Is quoting, outbound contact or another task separately enabled? | A specific scope, authority and charging definition |\n\nKeep unanswered fields unresolved and use fictional requests for the demonstration.\n\n## Test an unanswered question and a proposed rule change\n\nZanus describes its phone product as working from approved knowledge and supporting staff handoff. Treat those descriptions as matters to verify in the account proposal and demonstration, not as proof that every answer will be correct.\n\nUse a fictional homeowner asking about a service your business does not offer. Check whether the proposed workflow preserves that uncertainty and reaches the appropriate next step. Then provide an authorized change to ordinary office hours and ask how it becomes effective. Compare the caller's answer with the accepted instruction.\n\nThis is different from asking whether a website was imported. The business needs to know which information the active phone flow uses and who may change it. The separate [knowledge-base guide](/ai-answering-service/ai-receptionist-knowledge-base) explains the general source-review process; this purchase card connects that question to the selected Zanus phone arrangement and staff roles.\n\n## Keep additional automation outside the reception comparison\n\nThe AI Phone product page also advertises outbound and other office actions. Those can require a different task, permission and operating arrangement from receiving an incoming service inquiry. Do not assume they are needed, included or appropriate simply because they appear in the same product tour.\n\nFor example, a caller asking to discuss an existing estimate can be recorded for an authorized employee. That does not itself authorize a revised quote, a repeated outbound campaign or a change to a customer record. Identify which role would own any later action and verify the suitable arrangement separately.\n\nThis guide establishes no legal compliance conclusion for an outbound workflow, no technical connection to a particular field-service system and no on-premises phone deployment. It evaluates a reception purchase, not the full set of advertised office applications.\n\n## Where Revo fits in the comparison\n\nRevo publishes AI answering, business-script intake, supported appointment booking and call summaries. Team transfers depend on the selected plan and supported configuration. Use [current Revo plans](/pricing) to verify the incoming-call scope your service business actually needs.\n\nThis page does not establish a Revo connection to Zanus, a Front Office operator panel, a back-office suite, outbound campaigns, automatic quote preparation or an on-premises server product. Compare the required reception outcomes and retained staff work, rather than treating all advertised software categories as equivalent.\n\n## Questions before buying\n\n### Is every Zanus Front Office function part of AI Phone?\n\nDo not infer that from shared navigation. Obtain the selected product and enabled functions in the actual proposal, including the usage and staff-role definitions.\n\n### Does a staff mobile receiving transfers need the same arrangement as an internal operator?\n\nZanus describes them separately. Confirm how your selected offer handles each role and obtain the current terms rather than assuming the same entitlement or charge.\n\n### Why are no Zanus prices listed here?\n\nIts live pricing table was not available as readable text in this review. A current proposal is needed; this guide does not substitute a third party's historical prices or another product's terms.\n\n[Review Revo's current plans](/pricing) with the completed purchase card and identify which reception tasks the supported setup can demonstrate.\n",
+          "sha256": "f21c97b5eec2af0a0a31d1aa8cb0607739875f7741ca2dee190c47b6401862ed",
+          "assets": []
+        },
+        "editorialDate": "2026-12-15"
+      }
+    }
+  ]
+}

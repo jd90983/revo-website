@@ -1676,5 +1676,34 @@
       "updated 3cx-ai-receptionist; back to draft until re-approved",
       "approved 3cx-ai-receptionist"
     ]
+  },
+  {
+    "batchId": "2026-12-15-auto-9-pages",
+    "batchHash": "sha256:5e55c790af26ff395fa4c2689473711408e391c10a0437756d36f8a01f058f22",
+    "source": {
+      "kind": "owner-approved-exact-copy",
+      "reference": "Owner-approved exact public copy; evidence/2026-12-15/2026-12-15-auto-9-pages-approved-public-copy.txt SHA256 1ab01983b1160ef63f21ba6c6f58d522f833e981813e1d364309510490cae123; keywords approved by Jorge Perez (owner) in Slack (message n8n-exec-176815-keywords@2026-12-15T17:57:19.220Z) and copy approved in Slack (message n8n-exec-176815-copy@2026-12-15T17:59:44.337Z) on December 15, 2026; implementation by the Revo SEO automation"
+    },
+    "appliedAt": "2026-12-15",
+    "changes": [
+      "added open-source-voice-ai-agent as draft",
+      "approved open-source-voice-ai-agent",
+      "added ai-voice-agent-prompt-generator as draft",
+      "approved ai-voice-agent-prompt-generator",
+      "added ai-voice-agent-crypto as draft",
+      "approved ai-voice-agent-crypto",
+      "added ai-voice-agent-cold-calling as draft",
+      "approved ai-voice-agent-cold-calling",
+      "added best-ai-voice-agent-for-sms-and-email as draft",
+      "approved best-ai-voice-agent-for-sms-and-email",
+      "added sesame-ai-voice-agent as draft",
+      "approved sesame-ai-voice-agent",
+      "added eleven-labs-ai-voice-agent as draft",
+      "approved eleven-labs-ai-voice-agent",
+      "updated abbott-answering-service; back to draft until re-approved",
+      "approved abbott-answering-service",
+      "updated zanus-ai-receptionist; back to draft until re-approved",
+      "approved zanus-ai-receptionist"
+    ]
   }
 ]
