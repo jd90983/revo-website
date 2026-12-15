@@ -135,7 +135,7 @@
   .rv-demo__after{padding-top:8px;order:3}
   .rv-demo__bg{overflow:hidden}
   .rv-demo__bg img{width:92%;right:-20%;bottom:-24%;opacity:.4;max-width:none}
-  .rv-phone-wrap{grid-column:auto;grid-row:auto;order:2;--ph-scale:.8;margin:16px 0 0;justify-self:center;z-index:1}
+  .rv-phone-wrap{grid-column:auto;grid-row:auto;order:2;--ph-scale:.8;margin:16px 0 0;justify-self:center;z-index:1;max-width:100%}
   .rv-demo__select-wrap{display:block}
   .rv-demo__try{display:none}
   .rv-demo__cta{flex-direction:column;align-items:stretch;gap:12px}

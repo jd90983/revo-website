@@ -14,6 +14,7 @@ the live index.html, so these pages stay in step with the live home. Run:
 """
 import html
 import json
+import os
 import re
 from pathlib import Path
 
@@ -44,6 +45,10 @@ GTM_NOSCRIPT = between(INDEX, '<noscript><iframe src="https://www.googletagmanag
 
 def home_section(cls):
     """A whole <section class="cls ..."> from the home body (sections are not nested)."""
+    if f'<section class="{cls}' not in HOME:
+        # Frozen copy for sections the home no longer has (the .hv3-sample player, Dec 14, 2026).
+        part = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'partials', cls.split()[0] + '.html')
+        return open(part).read().strip()
     i = HOME.index(f'<section class="{cls}')
     j = HOME.index('</section>', i) + len('</section>')
     # A section hidden on the home (e.g. "Hear the difference", Dec 11) stays visible on the v3 pages.
@@ -252,6 +257,8 @@ def footer():
     f = f.replace('<a href="/industries">Industries</a>', '<a href="/v3/industries">Industries</a>')
     f = f.replace('<a href="/pricing">Pricing</a>', '<a href="/v3/pricing">Pricing</a>')
     f = f.replace('<a href="#how-it-works">How it works</a>', '<a href="/#how-it-works">How it works</a>')
+    # v3 pages have no .hv3-sheet for the animated footer mark: show the wordmark statically.
+    f = f.replace('<footer class="hv3-foot">', '<footer class="hv3-foot is-mark-in">', 1)
     return f
 
 
