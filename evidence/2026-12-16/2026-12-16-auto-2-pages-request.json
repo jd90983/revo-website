@@ -1,0 +1,38 @@
+{
+  "batchId": "2026-12-16-auto-2-pages",
+  "date": "2026-12-16",
+  "approver": "Jorge Perez (owner)",
+  "slack": {
+    "keywordsTs": "n8n-exec-178242-keywords@2026-12-16T18:10:33.581Z",
+    "copyTs": "n8n-exec-178242-copy@2026-12-16T18:11:23.774Z"
+  },
+  "comments": {
+    "keywords": "",
+    "copy": ""
+  },
+  "pages": [
+    {
+      "op": "update",
+      "slug": "small-business-technology-priorities",
+      "keyword": "small business technology",
+      "title": "Small business technology: choosing the right operational tool",
+      "description": "Learn how to choose the next operational tool for your small business by focusing on your most pressing workflow needs and team responsibilities.",
+      "navigationLabel": "Choosing operational tools",
+      "eyebrow": "Solving workflow headaches",
+      "firstParagraph": "If you’re running a service business, the right technology can help you solve daily workflow problems and keep your team on track. Start by identifying your biggest operational challenge, then look for a tool that directly addresses that need before adding more software to your stack.",
+      "approvedSha256": "b9d999bc997f4457e8a92d64158ce4ed20401af86bdd4699ab72467a5603c2fe"
+    },
+    {
+      "op": "update",
+      "slug": "compare/pest-control-answering-services",
+      "keyword": "pest control",
+      "title": "Pest control answering services: what works for your calls",
+      "description": "See how answering services handle pest control calls, book jobs, and keep your records organized—so you can pick the right fit for your business.",
+      "navigationLabel": "Service features",
+      "eyebrow": "For pest control owners",
+      "firstParagraph": "Find out how answering services manage calls for pest control businesses, whether it’s for new jobs or existing customers. Learn what to expect from each option, from booking appointments to keeping a clear record of every call, so you can choose the right service for your business needs.",
+      "approvedSha256": "35ba2c5a45776cecd482fa38299c77729e068281e8a6c90cb40a915586ee68e9"
+    }
+  ],
+  "copySha256": "90987f30a14392ee38632fe36c06d03cf5077265ed57e6d45abb3a19c9dabc8b"
+}
