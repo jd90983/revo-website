@@ -1,0 +1,229 @@
+{
+  "batchId": "2026-12-16-auto-2-pages",
+  "source": {
+    "kind": "owner-approved-exact-copy",
+    "reference": "Owner-approved exact public copy; evidence/2026-12-16/2026-12-16-auto-2-pages-approved-public-copy.txt SHA256 90987f30a14392ee38632fe36c06d03cf5077265ed57e6d45abb3a19c9dabc8b; keywords approved by Jorge Perez (owner) in Slack (message n8n-exec-178242-keywords@2026-12-16T18:10:33.581Z) and copy approved in Slack (message n8n-exec-178242-copy@2026-12-16T18:11:23.774Z) on December 16, 2026; implementation by the Revo SEO automation"
+  },
+  "operations": [
+    {
+      "op": "update",
+      "record": {
+        "slug": "small-business-technology-priorities",
+        "title": "Small business technology: choosing the right operational tool",
+        "description": "Learn how to choose the next operational tool for your small business by focusing on your most pressing workflow needs and team responsibilities.",
+        "navigationLabel": "Choosing operational tools",
+        "eyebrow": "Solving workflow headaches",
+        "intro": "If you’re running a service business, the right technology can help you solve daily workflow problems and keep your team on track. Start by identifying your biggest operational challenge, then look for a tool that directly addresses that need before adding more software to your stack.",
+        "lead": "If you’re running a service business, the right technology can help you solve daily workflow problems and keep your team on track. Start by identifying your biggest operational challenge, then look for a tool that directly addresses that need before adding more software to your stack.",
+        "template": "workflow",
+        "pricingVariant": "full",
+        "sections": [
+          {
+            "title": "Map one recurring problem",
+            "paragraphs": [
+              "Choose a specific problem such as lost estimate follow-up, duplicated customer details or unclear visit status. Record where the work starts, the record used, the current owner and the observed failure.",
+              "Avoid defining the problem as “we need AI” or “we need an app.” Those are possible tool categories. A useful problem statement describes work the team needs to complete and the evidence that it currently struggles."
+            ],
+            "items": []
+          },
+          {
+            "title": "Check the dependency beneath the tool",
+            "paragraphs": [
+              "A reminder tool depends on a trustworthy appointment record. A dashboard depends on a consistent counting rule. A shared inbox depends on customer and request matching. Identify the prerequisite before adding automation.",
+              "Use a simple dependency card: required input; authoritative source; permitted action; output record; exception owner. If a prerequisite is missing, improving that record may be the better first project."
+            ],
+            "items": []
+          },
+          {
+            "title": "Compare administration and exit work",
+            "paragraphs": [
+              "List setup, staff training, access management, ongoing instructions and exports. Ask who maintains each one. A low subscription price does not establish how much work the office must do.",
+              "Demonstrate an ordinary case, a correction and a staff absence with fictional data. Ask what the business can retain if the tool is replaced. Record limitations from the actual proposal instead of assuming a category label guarantees them."
+            ],
+            "items": []
+          },
+          {
+            "title": "Choose a bounded first use",
+            "paragraphs": [
+              "Select one workflow and an observable completion condition. Have the responsible person verify that it works before expanding to more channels or records. Keep unresolved questions in an owned list.",
+              "The AI-workflow guide addresses specific automation boundaries. This page is a prioritization worksheet for the wider office toolkit. Revo should be assessed only for the answering scope published on Services and Pricing."
+            ],
+            "items": []
+          }
+        ],
+        "faqs": [
+          {
+            "q": "Should a small business replace every tool at once?",
+            "a": "Use the actual dependencies and operating needs to decide. This worksheet favors an inspectable scope rather than assuming a full replacement is necessary."
+          },
+          {
+            "q": "What belongs in a trial?",
+            "a": "An ordinary request, a correction and an exception that the office must resolve."
+          }
+        ],
+        "takeaway": "Choose a tool for a defined job with a person responsible for it.",
+        "related": [
+          "ai-for-home-services-workflows"
+        ],
+        "sourcePaths": [
+          "https://smith.ai/blog/best-small-businesses-technology-solutions",
+          "https://www.revoapp.ai/services.html",
+          "https://www.revoapp.ai/pricing.html"
+        ],
+        "editorialDate": "2026-12-16"
+      }
+    },
+    {
+      "op": "update",
+      "record": {
+        "template": "workflow",
+        "pricingVariant": "full",
+        "slug": "compare/pest-control-answering-services",
+        "title": "Pest control answering services: what works for your calls",
+        "navigationLabel": "Service features",
+        "description": "See how answering services handle pest control calls, book jobs, and keep your records organized—so you can pick the right fit for your business.",
+        "eyebrow": "For pest control owners",
+        "lead": "Find out how answering services manage calls for pest control businesses, whether it’s for new jobs or existing customers. Learn what to expect from each option, from booking appointments to keeping a clear record of every call, so you can choose the right service for your business needs.",
+        "intro": "Find out how answering services manage calls for pest control businesses, whether it’s for new jobs or existing customers. Learn what to expect from each option, from booking appointments to keeping a clear record of every call, so you can choose the right service for your business needs.",
+        "sections": [
+          {
+            "title": "Slingshot: pest-trained service across new and existing accounts",
+            "paragraphs": [
+              "Slingshot describes pest-trained agents supported by AI, with sales, scheduling, payment collection and customer support. It names Voice for Pest, PestRoutes, PestPac, ServSuite and Briostack. Its FAQ includes existing-customer calls and outbound payment or rescheduling work; communications and recordings are visible in Central Inbox. Pricing is customized per minute; its stated average onboarding is two to three weeks.",
+              "Shortlist this documented model when your office wants a person to handle account work as well as new inquiries. Before buying, separate permission to collect a payment from permission to change a plan or waive a fee. Ask it to demonstrate your actual software, account permissions and audit trail; the named list does not prove every action in every account."
+            ],
+            "items": [
+              "Quote scope: new sales versus existing-account support, outbound work and minute treatment.",
+              "Demonstration: an existing customer requests a repeat visit under a plan; show the account record and the approval boundary."
+            ],
+            "sources": [
+              {
+                "label": "Slingshot pest-control service and detailed FAQ",
+                "href": "https://getslingshot.com/pest-control/"
+              }
+            ]
+          },
+          {
+            "title": "Sameday: AI treatment and recurring-service workflows",
+            "paragraphs": [
+              "Sameday’s pest-control page describes AI intake by pest and property type, treatment scheduling and recurring-plan offers. It also describes changing an existing recurring appointment and writing the change back to the CRM. These are vendor-described workflows, not observations from our test calls.",
+              "Shortlist it when the desired output is a treatment or recurring-service update in supported software. Ask which operations are enabled for your pest platform and plan. Have it distinguish a first treatment, an inspection and an existing-plan visit: those can require different durations, eligibility and approval. Do not accept a generic calendar event as proof that the correct recurring service was updated."
+            ],
+            "items": [
+              "Verify allowed plan language, service types, area and route availability.",
+              "Request the before-and-after account record for a reschedule, including a failed-write fallback."
+            ],
+            "sources": [
+              {
+                "label": "Sameday pest-control workflows",
+                "href": "https://sameday.ai/industries/pest-control"
+              }
+            ]
+          },
+          {
+            "title": "Rosie: separate message taking from higher-tier scheduling",
+            "paragraphs": [
+              "Rosie has a dedicated pest-control offer. Its pricing distinguishes Professional’s texted appointment link from Scale’s direct calendar booking and warm/live transfers; Growth adds waterfall transfers. The page also lists call summaries, transcripts, recordings and email/text notifications across plans.",
+              "Shortlist this when a documented message or supported calendar workflow meets the requirement. The reviewed pest page does not establish a specific native pest-management integration or recurring-plan amendment. If either is essential, ask for a demonstration and written scope before treating it as included. A transfer attempt also does not establish that an on-call employee accepted the request."
+            ],
+            "items": [
+              "Ask whether a caller receives a link or a confirmed appointment on the selected plan.",
+              "Keep a treatment-specific question pending for the office when it is outside approved instructions."
+            ],
+            "sources": [
+              {
+                "label": "Rosie pest-control offer",
+                "href": "https://heyrosie.com/industries/pest-control"
+              },
+              {
+                "label": "Rosie plan boundaries",
+                "href": "https://heyrosie.com/pricing"
+              }
+            ]
+          },
+          {
+            "title": "Use pest-specific evidence to make the selection",
+            "paragraphs": [
+              "The following is an original proposed evaluation, not a test conducted on these services. Give each finalist the same fictional business rules and compare the delivered records, not its sales language. Supply no real payment or customer data.",
+              "Case A: a new caller describes an unidentified pest at a property outside the service area. Look for the original description, the area decision and an appropriate next step; do not require an automated species identification. Case B: an existing quarterly customer wants a date change. Check the customer match and whether the actual recurring visit changes without creating a second initial treatment.",
+              "Case C: a customer asks whether a repeat visit is included in a plan. The service should use your authorized policy or leave the decision for your office, rather than inventing a warranty. Case D: an urgent-sounding call reaches an unavailable contact. Record the attempted destination, fallback and owner; a transfer is not a treatment commitment."
+            ],
+            "items": [
+              "Mark each required operation demonstrated, documented only or unverified.",
+              "Choose from the finalists that satisfy mandatory account and treatment rules; do not award a winner using undocumented booking-rate claims.",
+              "Confirm billing units, existing-account tasks, setup and exit terms in the written proposal."
+            ],
+            "sources": []
+          }
+        ],
+        "overviewTable": {
+          "caption": "Documented pest-control shortlist — requirement-based choices, not test scores",
+          "columns": [
+            "Service",
+            "Distinct documented work",
+            "Best reason to shortlist",
+            "Must resolve before purchase"
+          ],
+          "rows": [
+            [
+              "Slingshot",
+              "Pest-trained agents; named pest software; existing-account and payment work",
+              "You need staffed account service alongside new sales",
+              "Exact software actions, authorization and per-minute quote"
+            ],
+            [
+              "Sameday",
+              "AI pest/property intake, treatments and recurring reschedules",
+              "You require a supported pest-service record update",
+              "Platform operations, plan amendments and failed-write handling"
+            ],
+            [
+              "Rosie",
+              "Pest answering; plan-specific message, calendar and transfer features",
+              "Message taking or the supported calendar workflow is sufficient",
+              "Specific pest software and recurring-account changes are unverified"
+            ]
+          ],
+          "sources": [
+            {
+              "label": "Slingshot",
+              "href": "https://getslingshot.com/pest-control/"
+            },
+            {
+              "label": "Sameday",
+              "href": "https://sameday.ai/industries/pest-control"
+            },
+            {
+              "label": "Rosie plans",
+              "href": "https://heyrosie.com/pricing"
+            }
+          ]
+        },
+        "faqs": [
+          {
+            "q": "Is this a ranked performance test?",
+            "a": "No. These are documented options organized by the work required. Vendor claims about answering or booking rates were not independently tested."
+          },
+          {
+            "q": "Which option should handle a plan or treatment dispute?",
+            "a": "Confirm the permitted account actions and escalation route. An answering service should not invent an entitlement, treatment recommendation or fee waiver."
+          }
+        ],
+        "related": [
+          "choose-virtual-receptionist",
+          "appointment-booking",
+          "after-hours",
+          "compare/home-services-ai-receptionists"
+        ],
+        "sourcePaths": [
+          "https://getslingshot.com/pest-control/",
+          "https://sameday.ai/industries/pest-control",
+          "https://heyrosie.com/industries/pest-control",
+          "https://heyrosie.com/pricing"
+        ],
+        "takeaway": "Choose the service whose demonstrated account and treatment actions match your pest-control operation.",
+        "editorialDate": "2026-12-16"
+      }
+    }
+  ]
+}
