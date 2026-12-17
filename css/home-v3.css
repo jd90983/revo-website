@@ -1477,3 +1477,11 @@
   .hv3-video__play { width: 28px; height: 28px; }
   .hv3-video__play::after { left: 11px; top: 8px; border-width: 6px 0 6px 9px; }
 }
+
+/* Footer: call-guide links injected by the SEO build into the slot above the legal row (Dec 17, 2026) */
+.hv3-foot__guides { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; margin-top: 64px; padding-top: 24px; border-top: 1px solid rgba(255, 255, 255, .08); }
+.hv3-foot__guides-label { font-size: 14px; line-height: 1.4; color: #8a8a8c; margin-right: 4px; }
+.hv3-foot__guides a { font-size: 14px; line-height: 1.4; color: #b5b5b6; padding: 8px 0; transition: color .2s ease; }
+.hv3-foot__guides a:hover { color: #fff; }
+.hv3-foot__guides + .hv3-foot__bottom { margin-top: 24px; }
+@media (max-width: 720px) { .hv3-foot__guides { margin-top: 48px; gap: 0 16px; } .hv3-foot__guides-label { width: 100%; margin-bottom: 4px; } }
