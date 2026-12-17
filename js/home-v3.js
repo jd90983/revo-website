@@ -679,3 +679,23 @@
     try { (window.dataLayer = window.dataLayer || []).push({ event: 'video_play', video_id: id, video_location: 'home_explainer' }); } catch (e) {}
   });
 })();
+
+/* Footer reveal on short screens (e.g. a browser with a bookmarks bar).
+   The footer is pinned with `position: sticky; bottom: 0`. When it is taller than the window,
+   that pins its bottom edge and its top (logo, columns) never scrolls into view. A negative
+   `bottom` of (footer height - window height + 24px breathing room) pins its top edge instead,
+   so the whole footer is reachable; the mark at the bottom shows as the page ends. */
+(function () {
+  var pin = document.querySelector('.hv3-foot-pin');
+  if (!pin) return;
+  var GAP = 24;
+  function sync() {
+    if (getComputedStyle(pin).position !== 'sticky') { pin.style.bottom = ''; return; }
+    var over = pin.offsetHeight - window.innerHeight;
+    pin.style.bottom = over > -GAP ? -(over + GAP) + 'px' : '';
+  }
+  sync();
+  window.addEventListener('resize', sync);
+  window.addEventListener('load', sync);
+  if ('ResizeObserver' in window) new ResizeObserver(sync).observe(pin);
+})();
