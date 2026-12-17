@@ -1,0 +1,57 @@
+{
+  "batchId": "2026-12-17-auto-3-pages",
+  "date": "2026-12-17",
+  "approver": "Jorge Perez (owner)",
+  "slack": {
+    "keywordsTs": "n8n-exec-179729-keywords@2026-12-17T18:13:46.038Z",
+    "copyTs": "n8n-exec-179729-copy@2026-12-17T18:15:30.525Z"
+  },
+  "comments": {
+    "keywords": "",
+    "copy": ""
+  },
+  "pages": [
+    {
+      "op": "add",
+      "slug": "voice-ai-agent-n8n",
+      "keyword": "voice ai agent n8n",
+      "title": "How to Use a Voice AI Agent N8N for Home Service Calls",
+      "description": "Learn how a voice AI agent n8n can help home service businesses manage and streamline their incoming calls with practical integration tips.",
+      "navigationLabel": "Appointment booking steps",
+      "eyebrow": "Missed calls during busy hours",
+      "related": [
+        "aircall-ai-voice-agent",
+        "cloudtalk-ai-voice-agents"
+      ],
+      "markdown": "# How to Use a Voice AI Agent N8N for Home Service Calls\n\nA voice AI agent n8n can transform the way home service businesses handle incoming calls. By integrating this workflow automation, you ensure every call is answered, appointments are booked, and follow-ups are seamless, even when your team is busy or off the clock.\n\nPublished by Revo, which sells an AI receptionist for home service businesses. Reviewed December 17, 2026.\n\n## Setting Up a Voice AI Agent N8N Workflow\nBegin by forwarding your business calls to the voice AI agent n8n. Configure the workflow to follow your specific call script and rules, ensuring the agent gathers all necessary information from callers. This setup helps maintain consistency and professionalism, no matter when the call comes in.\n\n## Booking Appointments and Sending Follow-Ups\nUse the automation to capture appointment requests directly from callers. The voice AI agent n8n can book appointments based on your availability and send SMS confirmations or reminders. This reduces manual scheduling tasks and keeps your customers informed without extra effort from your team.\n\n## Logging Calls and Integrating with Field Software\nEvery call handled by the voice AI agent n8n is logged with a summary, making it easy to review interactions. Advanced integrations can connect to your field service software, allowing seamless data transfer and improved team coordination, so nothing falls through the cracks.\n\n## Where Revo fits\nRevo answers the calls you forward to it, 24/7, and follows your script and rules. It books appointments, sends SMS follow-up and logs a summary of every call. On Crew and Fleet it can transfer calls to your team and connect to your field service software. Solo is $175/month, and new accounts pay half price for the first 3 paid months ($87.50/month). Start with 10 free calls, no credit card required. [See Revo's plans](/pricing)\n\n## Frequently asked questions\n### Can the voice AI agent n8n transfer calls to my team?\nYes, advanced integration allows for live call transfers to your staff when needed.\n### Does the voice AI agent n8n handle quotes or technician assignments?\nNo, the agent does not provide quotes or assign technicians to jobs.\n",
+      "approvedSha256": "8af79bb5ca676d4fdecde885e81835a3ef6f9f25c95b17767a3ec358bec8d3ef"
+    },
+    {
+      "op": "add",
+      "slug": "whatsapp-voice-ai-agent",
+      "keyword": "whatsapp voice ai agent",
+      "title": "Using a WhatsApp Voice AI Agent for Home Service Calls",
+      "description": "A WhatsApp voice AI agent can handle incoming calls for home service businesses, booking appointments and sending follow-ups efficiently.",
+      "navigationLabel": "Key benefits",
+      "eyebrow": "Clients want quick responses",
+      "related": [
+        "aircall-ai-voice-agent",
+        "cloudtalk-ai-voice-agents"
+      ],
+      "markdown": "# Using a WhatsApp Voice AI Agent for Home Service Calls\n\nA WhatsApp voice AI agent can answer calls for home service businesses at any time, following your script and booking appointments. This tool ensures that every caller is greeted professionally, and no opportunity is missed, even when your team is busy or unavailable.\n\nPublished by Revo, which sells an AI receptionist for home service businesses. Reviewed December 17, 2026.\n\n## How a WhatsApp Voice AI Agent Handles Calls\nWhen a client calls your business, the WhatsApp voice AI agent answers based on your instructions. It can book appointments directly into your calendar, send SMS follow-ups, and log a summary of every conversation. The AI agent never gives quotes or assigns technicians but ensures each caller is helped and their requests are captured.\n\n## Integrating with Your Workflow\nFor businesses using field service software, a WhatsApp voice AI agent can connect to your system to keep records updated and streamline scheduling. It can also transfer calls to your team when needed, ensuring urgent matters reach the right person without delay.\n\n## Keeping Clients Informed and Engaged\nAfter each call, the agent sends a follow-up SMS to confirm the appointment and provide any next steps. This keeps clients informed and reduces no-shows. Every call is logged, and recordings and transcripts are available for review, helping you monitor service quality.\n\n## Where Revo fits\nRevo answers the calls you forward to it, 24/7, and follows your script and rules. It books appointments, sends SMS follow-up and logs a summary of every call. On Crew and Fleet it can transfer calls to your team and connect to your field service software. Solo is $175/month, and new accounts pay half price for the first 3 paid months ($87.50/month). Start with 10 free calls, no credit card required. [See Revo's plans](/pricing)\n\n## Frequently asked questions\n### Can the AI agent give callers a quote or price?\nThe AI agent does not provide quotes or pricing to callers. It focuses on booking appointments and gathering information.\n### Will the AI agent assign a specific technician?\nNo, the AI agent does not assign technicians. It collects the necessary details and ensures your team receives the information.\n",
+      "approvedSha256": "e1d33c7630e287f9d111bf9ef7fb80ceebaa134e7355893b85fa61d0646207a7"
+    },
+    {
+      "op": "update",
+      "slug": "ai-phone-assistant",
+      "keyword": "best ai phone call assistant",
+      "title": "Best AI Phone Call Assistant for Home Service Businesses",
+      "description": "Discover how the best AI phone call assistant helps home service businesses answer calls, book appointments, and support your operations.",
+      "navigationLabel": "Getting Started",
+      "eyebrow": "AI for Home Services",
+      "firstParagraph": "The best AI phone call assistant is designed to answer every call your home service business receives, using your script and rules. It can book appointments, send follow-up texts, and log call summaries, ensuring you capture every lead. This guide explains how the best AI phone call assistant fits into your workflow and helps your team.",
+      "approvedSha256": "ca4c780ba65005004910009248b44aa516beab0a67325297ec2f9d59849c302f"
+    }
+  ],
+  "copySha256": "96de3821e41e6c212d1938bcfce4d4061ffe459f3babb2a002d12aa7582b9266"
+}

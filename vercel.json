@@ -2127,6 +2127,16 @@
       "permanent": true
     },
     {
+      "source": "/ai-answering-service/voice-ai-agent-n8n.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/voice-ai-agent-n8n",
+      "permanent": true
+    },
+    {
+      "source": "/ai-answering-service/whatsapp-voice-ai-agent.html",
+      "destination": "https://www.revoapp.ai/ai-answering-service/whatsapp-voice-ai-agent",
+      "permanent": true
+    },
+    {
       "source": "/ai-answering-service.html",
       "destination": "https://www.revoapp.ai/ai-answering-service",
       "permanent": true
@@ -4615,6 +4625,14 @@
     {
       "source": "/ai-answering-service/eleven-labs-ai-voice-agent",
       "destination": "/ai-answering-service/eleven-labs-ai-voice-agent.html"
+    },
+    {
+      "source": "/ai-answering-service/voice-ai-agent-n8n",
+      "destination": "/ai-answering-service/voice-ai-agent-n8n.html"
+    },
+    {
+      "source": "/ai-answering-service/whatsapp-voice-ai-agent",
+      "destination": "/ai-answering-service/whatsapp-voice-ai-agent.html"
     },
     {
       "source": "/ai-answering-service",
