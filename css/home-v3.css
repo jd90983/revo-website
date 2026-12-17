@@ -669,13 +669,18 @@
   /* Mobbin uses -mb-32 (~128px); keep enough pad so menus clear the sheet curve */
   .hv3-sheet { margin-bottom: -128px; border-radius: 0 0 48px 48px; }
   .hv3-foot-pin { position: sticky; bottom: 0; }
-  .hv3-foot { padding-top: calc(96px + 128px); }
-  .hv3-foot__stage { padding-top: 160px; }
+  /* More air under the sheet curve (168px visible + 128px overlap) — handoff Dec 17, 2026 */
+  .hv3-foot { padding-top: calc(168px + 128px); }
+  /* Tighter gap before the call guides and the copyright / legal row */
+  .hv3-foot__bottom { margin-top: 40px; }
+  .hv3-foot__guides { margin-top: 40px; }
+  /* Wordmark stage a bit closer */
+  .hv3-foot__stage { padding-top: 96px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .hv3-sheet { margin-bottom: 0; border-radius: 0; }
   .hv3-foot-pin { position: relative; }
-  .hv3-foot { padding-top: 96px; }
+  .hv3-foot { padding-top: 168px; }
   .hv3-foot__letter { transition: none; opacity: 1; transform: none; }
 }
 
@@ -1479,7 +1484,7 @@
 }
 
 /* Footer: call-guide links injected by the SEO build into the slot above the legal row (Dec 17, 2026) */
-.hv3-foot__guides { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; margin-top: 64px; padding-top: 24px; border-top: 1px solid rgba(255, 255, 255, .08); }
+.hv3-foot__guides { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; margin-top: 40px; padding-top: 24px; border-top: 1px solid rgba(255, 255, 255, .08); }
 .hv3-foot__guides-label { font-size: 14px; line-height: 1.4; color: #8a8a8c; margin-right: 4px; }
 .hv3-foot__guides a { font-size: 14px; line-height: 1.4; color: #b5b5b6; padding: 8px 0; transition: color .2s ease; }
 .hv3-foot__guides a:hover { color: #fff; }
