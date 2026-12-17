@@ -1720,5 +1720,22 @@
       "updated compare/pest-control-answering-services; back to draft until re-approved",
       "approved compare/pest-control-answering-services"
     ]
+  },
+  {
+    "batchId": "2026-12-17-auto-3-pages",
+    "batchHash": "sha256:b36981d4cb8b29627c357122e2cb2816cee53c60224c822676b9fcc8abad09ad",
+    "source": {
+      "kind": "owner-approved-exact-copy",
+      "reference": "Owner-approved exact public copy; evidence/2026-12-17/2026-12-17-auto-3-pages-approved-public-copy.txt SHA256 96de3821e41e6c212d1938bcfce4d4061ffe459f3babb2a002d12aa7582b9266; keywords approved by Jorge Perez (owner) in Slack (message n8n-exec-179729-keywords@2026-12-17T18:13:46.038Z) and copy approved in Slack (message n8n-exec-179729-copy@2026-12-17T18:15:30.525Z) on December 17, 2026; implementation by the Revo SEO automation"
+    },
+    "appliedAt": "2026-12-17",
+    "changes": [
+      "added voice-ai-agent-n8n as draft",
+      "approved voice-ai-agent-n8n",
+      "added whatsapp-voice-ai-agent as draft",
+      "approved whatsapp-voice-ai-agent",
+      "updated ai-phone-assistant; back to draft until re-approved",
+      "approved ai-phone-assistant"
+    ]
   }
 ]

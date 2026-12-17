@@ -2016,7 +2016,7 @@
   },
   {
     "slug": "ai-phone-assistant",
-    "label": "Home Service Solutions",
+    "label": "AI for Home Services",
     "template": "workflow"
   },
   {
@@ -2122,6 +2122,16 @@
   {
     "slug": "eleven-labs-ai-voice-agent",
     "label": "Busy office lines",
+    "template": "workflow"
+  },
+  {
+    "slug": "voice-ai-agent-n8n",
+    "label": "Missed calls during busy hours",
+    "template": "workflow"
+  },
+  {
+    "slug": "whatsapp-voice-ai-agent",
+    "label": "Clients want quick responses",
     "template": "workflow"
   }
 ]
