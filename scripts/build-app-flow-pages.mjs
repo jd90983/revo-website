@@ -19,6 +19,27 @@ export const TRADES = [
   { slug: 'roofing', label: 'Roofing', word: 'roofing', noun: 'roofer', plural: 'Roofers', issue: 'my roof started leaking after the rain' }
 ];
 
+// Home-service trades offered on /start only: no landing page of their own (see TRADES in api/_app-flow.js).
+export const START_ONLY_TRADES = [
+  { slug: 'landscaping', label: 'Landscaping / lawn care' },
+  { slug: 'cleaning', label: 'Cleaning' },
+  { slug: 'handyman', label: 'Handyman' },
+  { slug: 'pool-service', label: 'Pool service' },
+  { slug: 'appliance-repair', label: 'Appliance repair' },
+  { slug: 'general-contractor', label: 'General contractor / construction' },
+  { slug: 'restoration', label: 'Restoration' },
+  { slug: 'carpet-cleaning', label: 'Carpet cleaning' },
+  { slug: 'junk-removal', label: 'Junk removal' },
+  { slug: 'moving', label: 'Moving' },
+  { slug: 'window-cleaning', label: 'Window cleaning' },
+  { slug: 'towing', label: 'Towing' },
+  { slug: 'solar', label: 'Solar' },
+  { slug: 'air-duct-cleaning', label: 'Air duct cleaning' },
+  { slug: 'chimney-sweep', label: 'Chimney sweep' },
+  { slug: 'alarm-security', label: 'Alarm / security' },
+  { slug: 'snow-removal', label: 'Snow removal' }
+];
+
 // Cache-busting: the file hash changes the URL whenever the CSS or JS changes.
 const ver = f => createHash('sha256').update(readFileSync(join(root, f))).digest('hex').slice(0, 10);
 const CSS_V = ver('css/app-flow.css');
@@ -187,7 +208,7 @@ ${footer}
 }
 
 export function start() {
-  const options = TRADES.map(t => `<option value="${t.slug}">${esc(t.label)}</option>`).join('') + '<option value="other">Other</option>';
+  const options = [...TRADES, ...START_ONLY_TRADES].map(t => `<option value="${t.slug}">${esc(t.label)}</option>`).join('') + '<option value="other">Other</option>';
   return `${head('Create your Revo account | 10 Free Calls', 'Tell us about your business, then create your login and pick your Revo number. 10 free calls, no credit card.', '/start')}
 <body class="af-on-step" data-progress="66">
 ${gtmNoscript}

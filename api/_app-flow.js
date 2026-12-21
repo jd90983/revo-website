@@ -20,7 +20,25 @@ export const TRADES = {
   'garage-door': { label: 'Garage door', word: 'garage door', noun: 'garage door company' },
   'pest-control': { label: 'Pest control', word: 'pest control', noun: 'pest control company' },
   roofing: { label: 'Roofing', word: 'roofing', noun: 'roofer' },
-  other: { label: 'Other', word: 'home service', noun: 'home service company' }
+  // Home-service trades with no landing page of their own (landing: false): offered on /start only.
+  landscaping: { label: 'Landscaping / lawn care', word: 'landscaping', noun: 'landscaper', landing: false },
+  cleaning: { label: 'Cleaning', word: 'cleaning', noun: 'cleaning company', landing: false },
+  handyman: { label: 'Handyman', word: 'handyman', noun: 'handyman', landing: false },
+  'pool-service': { label: 'Pool service', word: 'pool service', noun: 'pool service company', landing: false },
+  'appliance-repair': { label: 'Appliance repair', word: 'appliance repair', noun: 'appliance repair company', landing: false },
+  'general-contractor': { label: 'General contractor / construction', word: 'construction', noun: 'contractor', landing: false },
+  restoration: { label: 'Restoration', word: 'restoration', noun: 'restoration company', landing: false },
+  'carpet-cleaning': { label: 'Carpet cleaning', word: 'carpet cleaning', noun: 'carpet cleaning company', landing: false },
+  'junk-removal': { label: 'Junk removal', word: 'junk removal', noun: 'junk removal company', landing: false },
+  moving: { label: 'Moving', word: 'moving', noun: 'moving company', landing: false },
+  'window-cleaning': { label: 'Window cleaning', word: 'window cleaning', noun: 'window cleaning company', landing: false },
+  towing: { label: 'Towing', word: 'towing', noun: 'towing company', landing: false },
+  solar: { label: 'Solar', word: 'solar', noun: 'solar installer', landing: false },
+  'air-duct-cleaning': { label: 'Air duct cleaning', word: 'air duct cleaning', noun: 'air duct cleaning company', landing: false },
+  'chimney-sweep': { label: 'Chimney sweep', word: 'chimney sweep', noun: 'chimney sweep', landing: false },
+  'alarm-security': { label: 'Alarm / security', word: 'alarm and security', noun: 'security company', landing: false },
+  'snow-removal': { label: 'Snow removal', word: 'snow removal', noun: 'snow removal company', landing: false },
+  other: { label: 'Other', word: 'home service', noun: 'home service company', landing: false }
 };
 
 // Defaults used only when the link carries no utm_source / utm_medium.
@@ -117,7 +135,7 @@ export function goTarget(channel, query) {
     for (const [key, value] of Object.entries(CHANNELS[ch])) if (!attribution[key]) attribution[key] = value;
   }
   const trade = tradeSlug(query && query.trade);
-  const path = trade && trade !== 'other' ? '/' + trade : '/start';
+  const path = trade && TRADES[trade].landing !== false ? '/' + trade : '/start';
   const params = new URLSearchParams(attribution);
   if (trade && path === '/start') params.set('trade', trade);
   const search = params.toString();

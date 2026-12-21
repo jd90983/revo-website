@@ -6,7 +6,8 @@ import {
 } from '../api/_app-flow.js';
 import { validate, crmPayload } from '../api/app-start.js';
 import goHandler from '../api/go.js';
-import { TRADES } from '../scripts/build-app-flow-pages.mjs';
+import { TRADES, START_ONLY_TRADES } from '../scripts/build-app-flow-pages.mjs';
+import { TRADES as FLOW_TRADES } from '../api/_app-flow.js';
 
 const read = f => readFileSync(new URL('../' + f, import.meta.url), 'utf8');
 
@@ -134,4 +135,20 @@ test('vercel.json: new routes only added, never replacing existing ones', () => 
   for (const slug of pages) assert.equal(rewrite('/' + slug).destination, '/' + slug + '.html');
   const sources = v.rewrites.map(r => r.source).concat(v.redirects.map(r => r.source));
   assert.equal(new Set(sources).size, sources.length, 'duplicate route source');
+});
+
+test('/start offers every home-service trade; trades with no landing go to /start', () => {
+  const html = read('start.html');
+  for (const t of [...TRADES, ...START_ONLY_TRADES]) {
+    assert.ok(html.includes(`<option value="${t.slug}">`), 'missing option ' + t.slug);
+    assert.ok(FLOW_TRADES[t.slug], 'missing trade in the API ' + t.slug);
+    assert.equal(FLOW_TRADES[t.slug].label, t.label);
+  }
+  for (const t of TRADES) assert.notEqual(FLOW_TRADES[t.slug].landing, false);
+  assert.equal(goTarget('google', { trade: 'landscaping' }), '/start?utm_source=google&utm_medium=cpc&trade=landscaping');
+  assert.equal(goTarget('google', { trade: 'hvac' }), '/hvac?utm_source=google&utm_medium=cpc');
+  const v = validate({ email: 'a@b.co', business_name: 'Green Yard', trade: 'landscaping', zip: '92101', phone: '6195550134' });
+  const p = crmPayload(v, 'L3', {}, '', '', 'now');
+  assert.equal(p.trade, 'Landscaping / lawn care');
+  assert.equal(p.tags, 'revo-app-start,trade-landscaping,icp');
 });
