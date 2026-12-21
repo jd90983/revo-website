@@ -3,12 +3,13 @@ window.__onb=async function(D){
  const ST={400:'Regular',500:'Medium',600:'Semi Bold',700:'Bold'};
  const paint=c=>({type:'SOLID',color:{r:c[0],g:c[1],b:c[2]},opacity:c[3]});
  const NM={cta:'Button','cta ghost':'Button / Secondary',fld:'Input',tile:'Option','tile on':'Option / Selected',row:'Row',pill:'Pill button',lk:'Link',note:'Note',dr:'Draft badge',ib:'Icon box'};
- const issues=[],links=[]; let cur='',count=0;
+ const issues=[],links=[],NOFILL=new Set(); let cur='',count=0;
  const near=(a,b,t=1.2)=>Math.abs(a-b)<=t;
  function T(q){const t=figma.createText();t.fontName={family:'Inter',style:'Regular'};t.characters=q.runs.map(r=>r.s).join('');let i=0;
   for(const r of q.runs){const e=i+r.s.length;t.setRangeFontName(i,e,{family:'Inter',style:ST[r.wt]||'Regular'});t.setRangeFontSize(i,e,r.size);t.setRangeFills(i,e,[paint(r.col)]);t.setRangeLetterSpacing(i,e,{unit:'PIXELS',value:r.ls||0});t.setRangeLineHeight(i,e,{unit:'PIXELS',value:r.lh||Math.round(r.size*121.02)/100});i=e;}
   t.textAlignHorizontal=q.al;t.textAutoResize='WIDTH_AND_HEIGHT';
-  if(q.lines>1||q.runs.some(r=>r.s==='\n')||(q.blk&&t.width<q.w-1)){t.textAutoResize='HEIGHT';t.resize(Math.max(1,q.blk?q.w:Math.ceil(q.w+1)),t.height);}
+  const br=q.runs.some(r=>r.s==='\n')&&Math.abs(t.height-q.h)<=2;if(!br&&(q.lines>1||(q.blk&&t.width<q.w-1))){t.textAutoResize='HEIGHT';t.resize(Math.max(1,q.blk?q.w:Math.ceil(q.w+1)),t.height);}
+  if(t.textAutoResize==='HEIGHT'){const w0=t.width;for(let d=1;d<=8&&t.height-q.h>2;d++){t.resize(w0+d,t.height);NOFILL.add(t.id)}}
   if(Math.abs(t.height-q.h)>2) issues.push([cur,q.name,'h',q.h,t.height]);
   return t;}
  function svg(s,w,h,name){const n=figma.createNodeFromSvg(s);n.name=name;if(w)n.rescale(w/n.width);n.fills=[];return n;}
@@ -33,7 +34,7 @@ window.__onb=async function(D){
     if(v){n.primaryAxisSizingMode='AUTO';n.counterAxisSizingMode='FIXED'}else{n.primaryAxisSizingMode='FIXED';n.counterAxisSizingMode='AUTO'}
     n.resize(q.w,n.height); if(!v&&A.pc){n.paddingLeft=Math.min(p1,16);n.paddingRight=Math.min(p2,16);}
     const inner=q.w-(v?q1+q2:0);
-    for(const [c,m] of ks) if(v&&(c.k==='F'||c.k==='T')&&!c.spin&&near(c.w,inner)&&ks.length>=1&&!(c.k==='T'&&m.textAutoResize==='WIDTH_AND_HEIGHT')) {try{m.layoutSizingHorizontal='FILL'}catch(e){}}
+    for(const [c,m] of ks) if(v&&(c.k==='F'||c.k==='T')&&!c.spin&&near(c.w,inner)&&!NOFILL.has(m.id)&&!(c.k==='T'&&m.textAutoResize==='WIDTH_AND_HEIGHT')) {try{m.layoutSizingHorizontal='FILL'}catch(e){}}
     if(Math.abs(n.height-q.h)>1.5) issues.push([cur,n.name,'frameH',q.h,n.height]);
    }
    if(q.to)links.push([n,q.to]);
@@ -44,7 +45,7 @@ window.__onb=async function(D){
  for(const b of D.boards){cur=b.id;const X=b.X,Y=b.Y;const n=mk(b);page.appendChild(n);n.name=b.name;n.x=X;n.y=Y;n.clipsContent=true;by[b.id]=n;
   if(!b.al) for(const c of n.children){const wide=c.width>330;const low=c.y+c.height>n.height-40&&c.y>n.height*.55;c.constraints={horizontal:wide?'STRETCH':'MIN',vertical:low?'MAX':'MIN'};}}
  const lab=(s,x,y,size)=>{const t=figma.createText();t.fontName={family:'Inter',style:'Bold'};t.fontSize=size;t.characters=s;t.fills=[{type:'SOLID',color:{r:1,g:1,b:1}}];page.appendChild(t);t.x=x;t.y=y;return t};
- lab('Cuenta',0,-160,64);lab('Tu negocio',0,1084,64);lab('Borrador de Maggie (sugerencias)',0,2328,64);lab('Revisar, plan, número y salir en vivo',0,3768,64);
+ lab('Cuenta',0,-220,64);lab('Tu negocio',0,1024,64);lab('Borrador de Maggie (sugerencias)',0,2268,64);lab('Revisar, plan, número y salir en vivo',0,3708,64);
  const nf=figma.createFrame();nf.name='Nota';nf.layoutMode='VERTICAL';nf.paddingTop=nf.paddingBottom=nf.paddingLeft=nf.paddingRight=24;nf.fills=[{type:'SOLID',color:{r:1,g:.89,b:.45}}];nf.counterAxisSizingMode='FIXED';nf.resize(420,100);nf.primaryAxisSizingMode='AUTO';nf.cornerRadius=8;
  const nt=figma.createText();nt.fontName={family:'Inter',style:'Regular'};nt.fontSize=16;nt.characters=D.note;nf.appendChild(nt);nt.layoutSizingHorizontal='FILL';nt.textAutoResize='HEIGHT';page.appendChild(nf);nf.x=960;nf.y=0;
  page.backgrounds=[{type:'SOLID',color:{r:.118,g:.118,b:.118}}];
