@@ -6833,12 +6833,12 @@
     "template": "workflow",
     "pricingVariant": "full",
     "slug": "hvac-after-hours-answering",
-    "title": "After-Hours HVAC Answering for No-Heat and No-Cool Calls",
-    "description": "An HVAC answering service for calls after your office closes: capture no-heat and no-cooling calls, maintenance requests and callbacks under your on-call rules.",
-    "navigationLabel": "HVAC answering service",
-    "eyebrow": "HVAC calls after hours",
-    "lead": "An HVAC answering service matters most after your office closes. A homeowner with a failed air conditioner, a tenant following up on a heating visit and a customer asking for maintenance need different next steps. Revo answers with your business greeting and collects each request under your on-call rules.",
-    "intro": "An HVAC answering service matters most after your office closes. A homeowner with a failed air conditioner, a tenant following up on a heating visit and a customer asking for maintenance need different next steps. Revo answers with your business greeting and collects each request under your on-call rules.\n\nSet the overnight conversation around your actual coverage. Capture the system involved, the service address and what the caller wants, then make the available next step clear. Phone coverage is available around the clock; a technician visit still depends on your business.",
+    "title": "HVAC Answering Service for After-Hours Emergencies",
+    "description": "An HVAC answering service ensures your business never misses urgent calls after hours. Discover how an HVAC answering service manages every request.",
+    "navigationLabel": "Emergency Call Handling",
+    "eyebrow": "Always Available",
+    "lead": "An HVAC answering service is essential when your office is closed. Whether a homeowner reports a broken air conditioner, a tenant checks on a heating repair, or a customer requests maintenance, each situation needs a different response. The answering service greets callers with your business script and gathers every request according to your on-call instructions.",
+    "intro": "An HVAC answering service is essential when your office is closed. Whether a homeowner reports a broken air conditioner, a tenant checks on a heating repair, or a customer requests maintenance, each situation needs a different response. The answering service greets callers with your business script and gathers every request according to your on-call instructions.\n\nSet the overnight conversation around your actual coverage. Capture the system involved, the service address and what the caller wants, then make the available next step clear. Phone coverage is available around the clock; a technician visit still depends on your business.",
     "sourcePaths": [
       "ai-receptionist-demo.html",
       "pricing.html",
@@ -6926,23 +6926,23 @@
       "after-hours",
       "overflow-answering"
     ],
-    "source": {
-      "kind": "owner-approved-exact-copy",
-      "reference": "Owner-approved exact public copy; evidence/2026-11-06/mixed-batch-approved-public-copy.txt SHA256 c00505bdde4985a1da9565636df4e2752e9d7f4181530e7555e6af812d18fd32; keywords and copy approved by Jorge Perez in chat on November 6, 2026; implementation by Claude"
-    },
-    "editorialDate": "2026-12-14",
-    "publicationStatus": "approved",
-    "review": {
-      "reviewer": "Jorge Perez (owner)",
-      "reviewedAt": "2026-12-14",
-      "contentHash": "sha256:ee0e651969087cbfd1f9b1c90b54c2471c994b62e7fb1b156c067b1f9d15eb7d",
-      "note": "Jorge Perez (owner) supplied the /industry_hvac copy brief (guide title, H1 and HVAC answering service links) and asked for this PR in chat December 14, 2026; implemented by Claude"
-    },
+    "editorialDate": "2026-12-21",
     "seoTitle": "After-Hours HVAC Answering: No-Heat & No-Cool Calls | Revo",
     "tradeLink": {
       "text": "For plans, pricing and an example HVAC call, see our",
       "label": "HVAC answering service",
       "href": "/industry_hvac"
+    },
+    "source": {
+      "kind": "owner-approved-exact-copy",
+      "reference": "Owner-approved exact public copy; evidence/2026-12-21/2026-12-21-auto-3-pages-approved-public-copy.txt SHA256 dc96c2dbea4444c6afa6c090701fe86555c1c1ba768788f3b6cc37d52d88ef8f; keywords approved by Jorge Perez (owner) in Slack (message n8n-exec-183715-keywords@2026-12-21T17:30:23.857Z) and copy approved in Slack (message n8n-exec-183715-copy@2026-12-21T17:35:11.790Z) on December 21, 2026; implementation by the Revo SEO automation (batch 2026-12-21-auto-3-pages)"
+    },
+    "publicationStatus": "approved",
+    "review": {
+      "reviewer": "Jorge Perez (owner)",
+      "reviewedAt": "2026-12-21",
+      "contentHash": "sha256:3c0d30df8c7db1838ea2827b58b443ce71bba5705fb27a52f2fe88593fd06144",
+      "note": "Jorge Perez (owner) approved keywords and exact copy in Slack on December 21, 2026 (messages n8n-exec-183715-keywords@2026-12-21T17:30:23.857Z, n8n-exec-183715-copy@2026-12-21T17:35:11.790Z); implemented by the Revo SEO automation"
     }
   },
   {
@@ -29197,12 +29197,12 @@
   },
   {
     "slug": "ai-receptionist-under-100",
-    "title": "Cheap Answering Service Under $100: Compare the Task First",
-    "description": "Looking for a cheap or affordable answering service? Compare low-cost AI receptionist plans by task, billing unit and renewal terms, not the starting price.",
-    "navigationLabel": "Affordable answering service",
-    "eyebrow": "Reception buying decisions",
-    "lead": "A cheap answering service only saves money if it handles your calls and the bill stays low after any promotion ends. An owner with a monthly ceiling around 100 dollars needs two answers: does the plan do the phone task you need, and does the whole bill stay under the ceiling? A low starting price answers neither.",
-    "intro": "A cheap answering service only saves money if it handles your calls and the bill stays low after any promotion ends. An owner with a monthly ceiling around 100 dollars needs two answers: does the plan do the phone task you need, and does the whole bill stay under the ceiling? A low starting price answers neither.",
+    "title": "How to Choose an Answering Service Under 100 for Your Business",
+    "description": "Find out how to compare answering services under 100 to make sure they handle your calls the way you need and keep your monthly costs predictable.",
+    "navigationLabel": "What to Look For",
+    "eyebrow": "Keep Your Phone Covered",
+    "lead": "If you need an answering service under 100, start by checking if it actually handles the calls you get and keeps your monthly bill steady. A low base price doesn’t guarantee the service will do what you need or stay affordable after any trial period or extra fees.",
+    "intro": "If you need an answering service under 100, start by checking if it actually handles the calls you get and keeps your monthly bill steady. A low base price doesn’t guarantee the service will do what you need or stay affordable after any trial period or extra fees.",
     "sections": [
       {
         "title": "Compare the unit before the allowance",
@@ -29242,23 +29242,23 @@
     ],
     "template": "workflow",
     "pricingVariant": "full",
-    "editorialDate": "2026-11-06",
+    "editorialDate": "2026-12-21",
     "markdownArticle": {
-      "content": "# Cheap Answering Service Under $100: Compare the Task First\n\nA cheap answering service only saves money if it handles your calls and the bill stays low after any promotion ends. An owner with a monthly ceiling around 100 dollars needs two answers: does the plan do the phone task you need, and does the whole bill stay under the ceiling? A low starting price answers neither.\n\nPublished by Revo, which sells an AI receptionist for home service businesses. Reviewed November 6, 2026.\n\n## Compare the unit before the allowance\n- **Goodcall** counts unique customers, by phone number within the month, rather than calls or minutes ([Goodcall's pricing page](https://www.goodcall.com/pricing)).\n- **Rosie**'s entry plan sends an appointment link by text; direct calendar booking and transfers are listed on a higher plan ([Rosie's pricing page](https://heyrosie.com/pricing)).\n- **Revo** includes minutes in each plan, and calls under 20 seconds do not count.\n\nA texted booking link is not an appointment booked by the receptionist.\n\n## Apply a task-first budget check\n- **Required result:** message, booking link, confirmed appointment or transfer?\n- **Workload:** distinct callers, calls and minutes from the same month.\n- **Full recurring cost:** base, extra usage, add-ons, taxes and fees.\n- **Renewal:** when a promotion ends, the regular price and how to cancel.\n\nA cheaper plan that cannot perform the task is not a budget solution.\n\n## Where Revo fits\nRevo Solo is $87.50/mo at launch for the first three monthly payments after the trial, then $175/mo, with 100 minutes. It fits a 100-dollar ceiling only during the launch period; if the regular price does not fit, leave it off your list. Every plan includes 24/7 answering, booking with your rules, SMS follow-up and call summaries, and transfers to your team start on Crew. [See Revo's plans](/pricing)\n\n## Frequently asked questions\n### Is the plan with the lower headline always cheaper?\nNo. Apply each plan's unit and required tasks to the same workload.\n### Does \"under 100\" guarantee the final bill?\nNo. Get a complete quote for your expected use, including what happens at renewal.",
-      "sha256": "5dea07331b70e94283c0577b22d6944af466b39fc787db4ecc5a35bfd254c68c",
+      "content": "# How to Choose an Answering Service Under 100 for Your Business\n\nIf you need an answering service under 100, start by checking if it actually handles the calls you get and keeps your monthly bill steady. A low base price doesn’t guarantee the service will do what you need or stay affordable after any trial period or extra fees.\n\nPublished by Revo, which sells an AI receptionist for home service businesses. Reviewed November 6, 2026.\n\n## Compare the unit before the allowance\n- **Goodcall** counts unique customers, by phone number within the month, rather than calls or minutes ([Goodcall's pricing page](https://www.goodcall.com/pricing)).\n- **Rosie**'s entry plan sends an appointment link by text; direct calendar booking and transfers are listed on a higher plan ([Rosie's pricing page](https://heyrosie.com/pricing)).\n- **Revo** includes minutes in each plan, and calls under 20 seconds do not count.\n\nA texted booking link is not an appointment booked by the receptionist.\n\n## Apply a task-first budget check\n- **Required result:** message, booking link, confirmed appointment or transfer?\n- **Workload:** distinct callers, calls and minutes from the same month.\n- **Full recurring cost:** base, extra usage, add-ons, taxes and fees.\n- **Renewal:** when a promotion ends, the regular price and how to cancel.\n\nA cheaper plan that cannot perform the task is not a budget solution.\n\n## Where Revo fits\nRevo Solo is $87.50/mo at launch for the first three monthly payments after the trial, then $175/mo, with 100 minutes. It fits a 100-dollar ceiling only during the launch period; if the regular price does not fit, leave it off your list. Every plan includes 24/7 answering, booking with your rules, SMS follow-up and call summaries, and transfers to your team start on Crew. [See Revo's plans](/pricing)\n\n## Frequently asked questions\n### Is the plan with the lower headline always cheaper?\nNo. Apply each plan's unit and required tasks to the same workload.\n### Does \"under 100\" guarantee the final bill?\nNo. Get a complete quote for your expected use, including what happens at renewal.",
+      "sha256": "d296c4986fc1423ed630949350bfaa7a50311f35e120c69d8b0d031d1c175cb0",
       "assets": []
     },
     "related": [],
     "source": {
       "kind": "owner-approved-exact-copy",
-      "reference": "Owner-approved public copy; evidence/2026-11-06/six-traffic-retargets-approved-public-copy.txt SHA256 2c0b9feb5892dc596faa9c087da8cf1aff231d65590811eb3eea294535854506; keywords and copy approved by Jorge Perez in chat on November 6, 2026 (two titles shortened to the 62-character limit); implementation by Claude"
+      "reference": "Owner-approved exact public copy; evidence/2026-12-21/2026-12-21-auto-3-pages-approved-public-copy.txt SHA256 dc96c2dbea4444c6afa6c090701fe86555c1c1ba768788f3b6cc37d52d88ef8f; keywords approved by Jorge Perez (owner) in Slack (message n8n-exec-183715-keywords@2026-12-21T17:30:23.857Z) and copy approved in Slack (message n8n-exec-183715-copy@2026-12-21T17:35:11.790Z) on December 21, 2026; implementation by the Revo SEO automation (batch 2026-12-21-auto-3-pages)"
     },
     "publicationStatus": "approved",
     "review": {
       "reviewer": "Jorge Perez (owner)",
-      "reviewedAt": "2026-11-06",
-      "contentHash": "sha256:583210519da7a442429265e1e29f73fb21187439e7da519b78fd762b8ff46761",
-      "note": "Jorge Perez (owner) approved keywords and copy in chat November 6, 2026; implemented by Claude"
+      "reviewedAt": "2026-12-21",
+      "contentHash": "sha256:cc4f10cc21b58adc800d530b62d8f8aa1de39a8d996f644d62086db0df527518",
+      "note": "Jorge Perez (owner) approved keywords and exact copy in Slack on December 21, 2026 (messages n8n-exec-183715-keywords@2026-12-21T17:30:23.857Z, n8n-exec-183715-copy@2026-12-21T17:35:11.790Z); implemented by the Revo SEO automation"
     }
   },
   {
@@ -35454,12 +35454,12 @@
   },
   {
     "slug": "answering-service-for-contractors",
-    "title": "Contractor and Construction Answering Service for Job Calls",
-    "description": "A contractor and construction answering service for work hours and after hours: new job requests, project updates and urgent calls from active sites.",
-    "navigationLabel": "Contractor answering service",
-    "eyebrow": "Job calls during the workday",
-    "lead": "Contractors and construction companies miss calls for a simple reason: the people who know the work are on site, on a ladder or driving between jobs. A construction answering service covers the phone while the crew works, so new job requests and project questions get a real answer instead of voicemail.",
-    "intro": "Contractors and construction companies miss calls for a simple reason: the people who know the work are on site, on a ladder or driving between jobs. A construction answering service covers the phone while the crew works, so new job requests and project questions get a real answer instead of voicemail.",
+    "title": "Construction Companies Answering Service for Job Calls",
+    "description": "A construction companies answering service helps your team handle calls, book appointments, and capture new job leads while you focus on the work.",
+    "navigationLabel": "Why Use an Answering Service",
+    "eyebrow": "For Busy Construction Teams",
+    "lead": "Construction companies often miss important calls because the crew is busy on site, on a ladder, or traveling between projects. A construction companies answering service keeps your business connected by handling calls, so new job requests and client questions get answered right away instead of going to voicemail.",
+    "intro": "Construction companies often miss important calls because the crew is busy on site, on a ladder, or traveling between projects. A construction companies answering service keeps your business connected by handling calls, so new job requests and client questions get answered right away instead of going to voicemail.",
     "sections": [
       {
         "title": "Calls a contractor's phone line gets",
@@ -35504,10 +35504,10 @@
     ],
     "template": "workflow",
     "pricingVariant": "full",
-    "editorialDate": "2026-11-06",
+    "editorialDate": "2026-12-21",
     "markdownArticle": {
-      "content": "# Contractor and Construction Answering Service for Job Calls\n\nContractors and construction companies miss calls for a simple reason: the people who know the work are on site, on a ladder or driving between jobs. A construction answering service covers the phone while the crew works, so new job requests and project questions get a real answer instead of voicemail.\n\nPublished by Revo, which sells an AI receptionist for home service businesses. Reviewed November 6, 2026.\n\n## Calls a contractor's phone line gets\nMost contractor calls fall into a few groups. Sort them before you choose a service:\n\n- **New job requests**: a homeowner wants a quote or an estimate visit.\n- **Current customers**: questions about schedule, materials or the next step on their project.\n- **Urgent problems**: a leak, a safety issue or damage on an active job.\n- **Vendors and inspectors**: deliveries, permits and inspection times.\n\nEach group needs a different outcome. New requests get booked, current customers get a message to the project lead, and urgent problems go to the person on call.\n\n## What to capture on a new job request\nAsk for the name, callback number, job address, type of work and how soon they want to start. Add one or two questions that tell you whether the job fits your business, such as the size of the project. That way you call back the right leads first.\n\n## During work hours and after hours\nCoverage during the workday matters as much as nights and weekends. If your office is small, calls pile up while you are on site. Set clear rules for each time block: who gets transferred, what gets booked and what waits for a callback.\n\n## Where Revo fits\nRevo answers the calls you forward to it, 24/7, with the questions and rules you set. It can book estimate visits, send SMS follow-up and log a call summary for each call. On Crew and Fleet it can transfer calls to your team and connect to your field service software. Plans start from $87.50/mo at launch. [See Revo's plans](/pricing)\n\n## Frequently asked questions\n### Does an answering service work for construction companies?\nYes, if the rules match how your company works. Write down which calls get booked, which get transferred and which get a message.\n### Can Revo give quotes to callers?\nNo. Revo collects the job details and books the visit or callback. Your team prepares the quote.\n",
-      "sha256": "e2987c9524bc1e5d724aaab5867697703f8ea2c895f4849041de30d301a21510",
+      "content": "# Construction Companies Answering Service for Job Calls\n\nConstruction companies often miss important calls because the crew is busy on site, on a ladder, or traveling between projects. A construction companies answering service keeps your business connected by handling calls, so new job requests and client questions get answered right away instead of going to voicemail.\n\nPublished by Revo, which sells an AI receptionist for home service businesses. Reviewed November 6, 2026.\n\n## Calls a contractor's phone line gets\nMost contractor calls fall into a few groups. Sort them before you choose a service:\n\n- **New job requests**: a homeowner wants a quote or an estimate visit.\n- **Current customers**: questions about schedule, materials or the next step on their project.\n- **Urgent problems**: a leak, a safety issue or damage on an active job.\n- **Vendors and inspectors**: deliveries, permits and inspection times.\n\nEach group needs a different outcome. New requests get booked, current customers get a message to the project lead, and urgent problems go to the person on call.\n\n## What to capture on a new job request\nAsk for the name, callback number, job address, type of work and how soon they want to start. Add one or two questions that tell you whether the job fits your business, such as the size of the project. That way you call back the right leads first.\n\n## During work hours and after hours\nCoverage during the workday matters as much as nights and weekends. If your office is small, calls pile up while you are on site. Set clear rules for each time block: who gets transferred, what gets booked and what waits for a callback.\n\n## Where Revo fits\nRevo answers the calls you forward to it, 24/7, with the questions and rules you set. It can book estimate visits, send SMS follow-up and log a call summary for each call. On Crew and Fleet it can transfer calls to your team and connect to your field service software. Plans start from $87.50/mo at launch. [See Revo's plans](/pricing)\n\n## Frequently asked questions\n### Does an answering service work for construction companies?\nYes, if the rules match how your company works. Write down which calls get booked, which get transferred and which get a message.\n### Can Revo give quotes to callers?\nNo. Revo collects the job details and books the visit or callback. Your team prepares the quote.\n",
+      "sha256": "80e40ebf3537160039022729686f24f8e72ec79d9de44067dc3b45afc9bfd323",
       "assets": []
     },
     "related": [
@@ -35516,14 +35516,14 @@
     ],
     "source": {
       "kind": "owner-approved-exact-copy",
-      "reference": "Owner-approved public copy; evidence/2026-11-06/six-traffic-retargets-approved-public-copy.txt SHA256 2c0b9feb5892dc596faa9c087da8cf1aff231d65590811eb3eea294535854506; keywords and copy approved by Jorge Perez in chat on November 6, 2026 (two titles shortened to the 62-character limit); implementation by Claude"
+      "reference": "Owner-approved exact public copy; evidence/2026-12-21/2026-12-21-auto-3-pages-approved-public-copy.txt SHA256 dc96c2dbea4444c6afa6c090701fe86555c1c1ba768788f3b6cc37d52d88ef8f; keywords approved by Jorge Perez (owner) in Slack (message n8n-exec-183715-keywords@2026-12-21T17:30:23.857Z) and copy approved in Slack (message n8n-exec-183715-copy@2026-12-21T17:35:11.790Z) on December 21, 2026; implementation by the Revo SEO automation (batch 2026-12-21-auto-3-pages)"
     },
     "publicationStatus": "approved",
     "review": {
       "reviewer": "Jorge Perez (owner)",
-      "reviewedAt": "2026-11-06",
-      "contentHash": "sha256:8d68ae2c411b271973045b68f23172d1815bd338a5cedf45c57620fe86125b52",
-      "note": "Jorge Perez (owner) approved keywords and copy in chat November 6, 2026; implemented by Claude"
+      "reviewedAt": "2026-12-21",
+      "contentHash": "sha256:221fa1c97f7c2e47b621ea2d4d35668c5622bf2d7fb5d32e637991f2ccc2e3b4",
+      "note": "Jorge Perez (owner) approved keywords and exact copy in Slack on December 21, 2026 (messages n8n-exec-183715-keywords@2026-12-21T17:30:23.857Z, n8n-exec-183715-copy@2026-12-21T17:35:11.790Z); implemented by the Revo SEO automation"
     }
   },
   {

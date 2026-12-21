@@ -1737,5 +1737,22 @@
       "updated ai-phone-assistant; back to draft until re-approved",
       "approved ai-phone-assistant"
     ]
+  },
+  {
+    "batchId": "2026-12-21-auto-3-pages",
+    "batchHash": "sha256:f7139328d5256319cca6b090eb3e8c47f74de2b5e7f8f939879223991582b2e3",
+    "source": {
+      "kind": "owner-approved-exact-copy",
+      "reference": "Owner-approved exact public copy; evidence/2026-12-21/2026-12-21-auto-3-pages-approved-public-copy.txt SHA256 dc96c2dbea4444c6afa6c090701fe86555c1c1ba768788f3b6cc37d52d88ef8f; keywords approved by Jorge Perez (owner) in Slack (message n8n-exec-183715-keywords@2026-12-21T17:30:23.857Z) and copy approved in Slack (message n8n-exec-183715-copy@2026-12-21T17:35:11.790Z) on December 21, 2026; implementation by the Revo SEO automation"
+    },
+    "appliedAt": "2026-12-21",
+    "changes": [
+      "updated hvac-after-hours-answering; back to draft until re-approved",
+      "approved hvac-after-hours-answering",
+      "updated answering-service-for-contractors; back to draft until re-approved",
+      "approved answering-service-for-contractors",
+      "updated ai-receptionist-under-100; back to draft until re-approved",
+      "approved ai-receptionist-under-100"
+    ]
   }
 ]
