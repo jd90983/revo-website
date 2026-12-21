@@ -1,0 +1,49 @@
+{
+  "batchId": "2026-12-21-auto-3-pages",
+  "date": "2026-12-21",
+  "approver": "Jorge Perez (owner)",
+  "slack": {
+    "keywordsTs": "n8n-exec-183715-keywords@2026-12-21T17:30:23.857Z",
+    "copyTs": "n8n-exec-183715-copy@2026-12-21T17:35:11.790Z"
+  },
+  "comments": {
+    "keywords": "",
+    "copy": ""
+  },
+  "pages": [
+    {
+      "op": "update",
+      "slug": "hvac-after-hours-answering",
+      "keyword": "hvac answering service",
+      "title": "HVAC Answering Service for After-Hours Emergencies",
+      "description": "An HVAC answering service ensures your business never misses urgent calls after hours. Discover how an HVAC answering service manages every request.",
+      "navigationLabel": "Emergency Call Handling",
+      "eyebrow": "Always Available",
+      "firstParagraph": "An HVAC answering service is essential when your office is closed. Whether a homeowner reports a broken air conditioner, a tenant checks on a heating repair, or a customer requests maintenance, each situation needs a different response. The answering service greets callers with your business script and gathers every request according to your on-call instructions.",
+      "approvedSha256": "0c7a41dc7fd0dc4d50dacb0e1c9c73ddc8a03e97333009cb70f175bbee340659"
+    },
+    {
+      "op": "update",
+      "slug": "answering-service-for-contractors",
+      "keyword": "construction companies answering service",
+      "title": "Construction Companies Answering Service for Job Calls",
+      "description": "A construction companies answering service helps your team handle calls, book appointments, and capture new job leads while you focus on the work.",
+      "navigationLabel": "Why Use an Answering Service",
+      "eyebrow": "For Busy Construction Teams",
+      "firstParagraph": "Construction companies often miss important calls because the crew is busy on site, on a ladder, or traveling between projects. A construction companies answering service keeps your business connected by handling calls, so new job requests and client questions get answered right away instead of going to voicemail.",
+      "approvedSha256": "9870769c99d1bfb2c696193d6d4a237dc02b6e078493848f8461dcfc7f4d30c5"
+    },
+    {
+      "op": "update",
+      "slug": "ai-receptionist-under-100",
+      "keyword": "under 100",
+      "title": "How to Choose an Answering Service Under 100 for Your Business",
+      "description": "Find out how to compare answering services under 100 to make sure they handle your calls the way you need and keep your monthly costs predictable.",
+      "navigationLabel": "What to Look For",
+      "eyebrow": "Keep Your Phone Covered",
+      "firstParagraph": "If you need an answering service under 100, start by checking if it actually handles the calls you get and keeps your monthly bill steady. A low base price doesn’t guarantee the service will do what you need or stay affordable after any trial period or extra fees.",
+      "approvedSha256": "2c52c30d675fa65e63df4d949c6b85aff9b5d2d30ef5096d0176231e5482f675"
+    }
+  ],
+  "copySha256": "dc96c2dbea4444c6afa6c090701fe86555c1c1ba768788f3b6cc37d52d88ef8f"
+}
