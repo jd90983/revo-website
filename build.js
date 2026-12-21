@@ -27,7 +27,7 @@ window.__onb=async function(D){
    if(q.bw){n.strokes=[paint(q.bc)];n.strokeAlign='INSIDE';if(new Set(q.bw).size===1)n.strokeWeight=q.bw[0];else{n.strokeTopWeight=q.bw[0];n.strokeRightWeight=q.bw[1];n.strokeBottomWeight=q.bw[2];n.strokeLeftWeight=q.bw[3];}if(q.dash)n.dashPattern=[4,4];}
    const ks=q.ch.map(c=>{const m=mk(c);n.appendChild(m);m.x=c.x;m.y=c.k==='T'?c.y+(c.h-m.height)/2:c.y;return [c,m]});
    const A=q.al;
-   if(A){const v=A.v;n.layoutMode=v?'VERTICAL':'HORIZONTAL';n.itemSpacing=Math.max(0,A.gap);
+   if(A){const v=A.v;n.layoutMode=v?'VERTICAL':'HORIZONTAL';n.strokesIncludedInLayout=false;n.itemSpacing=A.gap;
     const [p1,p2,q1,q2]=A.p; if(v){n.paddingTop=p1;n.paddingBottom=p2;n.paddingLeft=q1;n.paddingRight=q2}else{n.paddingLeft=p1;n.paddingRight=p2;n.paddingTop=q1;n.paddingBottom=q2}
     n.counterAxisAlignItems=A.ca; if(A.pc)n.primaryAxisAlignItems='CENTER';
     if(v){n.primaryAxisSizingMode='AUTO';n.counterAxisSizingMode='FIXED'}else{n.primaryAxisSizingMode='FIXED';n.counterAxisSizingMode='AUTO'}
@@ -39,7 +39,7 @@ window.__onb=async function(D){
    if(q.to)links.push([n,q.to]);
   }
   return n;}
- const page=figma.createPage();page.name='Onboarding app Revo · Editable';await figma.setCurrentPageAsync(page);
+ const page=await figma.getNodeByIdAsync('56:2');if(!page||page.name!=='Onboarding app Revo · Editable')throw Error('page');await figma.setCurrentPageAsync(page);for(const c of [...page.children])c.remove();
  const by={};
  for(const b of D.boards){cur=b.id;const X=b.X,Y=b.Y;const n=mk(b);page.appendChild(n);n.name=b.name;n.x=X;n.y=Y;n.clipsContent=true;by[b.id]=n;
   if(!b.al) for(const c of n.children){const wide=c.width>330;const low=c.y+c.height>n.height-40&&c.y>n.height*.55;c.constraints={horizontal:wide?'STRETCH':'MIN',vertical:low?'MAX':'MIN'};}}
