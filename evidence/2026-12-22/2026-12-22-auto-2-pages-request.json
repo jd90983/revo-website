@@ -1,0 +1,38 @@
+{
+  "batchId": "2026-12-22-auto-2-pages",
+  "date": "2026-12-22",
+  "approver": "Jorge Perez (owner)",
+  "slack": {
+    "keywordsTs": "n8n-exec-185280-keywords@2026-12-22T17:22:39.607Z",
+    "copyTs": "n8n-exec-185280-copy@2026-12-22T17:23:06.245Z"
+  },
+  "comments": {
+    "keywords": "",
+    "copy": ""
+  },
+  "pages": [
+    {
+      "op": "update",
+      "slug": "compare/home-services-ai-receptionists",
+      "keyword": "home",
+      "title": "Choosing an AI Receptionist for Your Home Service Business",
+      "description": "See how different AI receptionists handle bookings, call transfers, and call tracking so you can choose the best fit for your home service business.",
+      "navigationLabel": "Key Features to Compare",
+      "eyebrow": "For busy home service owners",
+      "firstParagraph": "If you’re missing calls while out on jobs, comparing AI receptionist options can help you keep up. This guide explains how different services book appointments, transfer calls, and track usage, so you can pick the solution that fits your home service business needs.",
+      "approvedSha256": "75c00143d56f450a584be38e5ae88c92b442308bfef444d475525c9013d702d7"
+    },
+    {
+      "op": "update",
+      "slug": "answerhero-answering-service",
+      "keyword": "answerhero answering service",
+      "title": "AnswerHero Answering Service: Human vs AI vs Hybrid",
+      "description": "Compare human, AI, and hybrid call answering with AnswerHero. See which setup fits your business needs and how each model handles your calls.",
+      "navigationLabel": "Compare Answering Types",
+      "eyebrow": "Business Call Handling",
+      "firstParagraph": "AnswerHero lets you choose between human receptionists, AI receptionists, or a hybrid of both for answering your business calls. Each option handles calls differently and can affect your workflow. Decide which approach matches your business needs before comparing their monthly plans, as the way calls are managed will vary with each method.",
+      "approvedSha256": "f5b7fcb2c76f56d02557eaa5608f5145e547ed777bee7b04672580ffabcdbd21"
+    }
+  ],
+  "copySha256": "c01cd582c283189d3a64c3e08f97b20340914f6cb02f9671aac56046d60a38b2"
+}
