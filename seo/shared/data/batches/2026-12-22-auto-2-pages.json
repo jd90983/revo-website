@@ -1,0 +1,140 @@
+{
+  "batchId": "2026-12-22-auto-2-pages",
+  "source": {
+    "kind": "owner-approved-exact-copy",
+    "reference": "Owner-approved exact public copy; evidence/2026-12-22/2026-12-22-auto-2-pages-approved-public-copy.txt SHA256 c01cd582c283189d3a64c3e08f97b20340914f6cb02f9671aac56046d60a38b2; keywords approved by Jorge Perez (owner) in Slack (message n8n-exec-185280-keywords@2026-12-22T17:22:39.607Z) and copy approved in Slack (message n8n-exec-185280-copy@2026-12-22T17:23:06.245Z) on December 22, 2026; implementation by the Revo SEO automation"
+  },
+  "operations": [
+    {
+      "op": "update",
+      "record": {
+        "slug": "compare/home-services-ai-receptionists",
+        "title": "Choosing an AI Receptionist for Your Home Service Business",
+        "description": "See how different AI receptionists handle bookings, call transfers, and call tracking so you can choose the best fit for your home service business.",
+        "navigationLabel": "Key Features to Compare",
+        "eyebrow": "For busy home service owners",
+        "lead": "If you’re missing calls while out on jobs, comparing AI receptionist options can help you keep up. This guide explains how different services book appointments, transfer calls, and track usage, so you can pick the solution that fits your home service business needs.",
+        "intro": "If you’re missing calls while out on jobs, comparing AI receptionist options can help you keep up. This guide explains how different services book appointments, transfer calls, and track usage, so you can pick the solution that fits your home service business needs.",
+        "sections": [
+          {
+            "title": "Seven options and what sets them apart",
+            "paragraphs": [
+              "- **Avoca:** inbound answering and scheduling, with a [ServiceTitan integration](https://www.avoca.ai/integrations/servicetitan) that creates job records and a handoff to your customer service reps.\n- **Goodcall:** calendar booking, CRM updates, recordings, transcripts and transfers; [its pricing page](https://www.goodcall.com/pricing) counts unique customers rather than minutes.\n- **Sameday:** an AI customer service rep for home service calls, with ServiceTitan and Jobber scheduling workflows and escalation to your people ([Sameday's pricing page](https://sameday.ai/pricing)).\n- **Smith.ai:** AI scheduling, lead qualification, summaries and transfers, plus live-agent options ([Smith.ai's AI receptionist page](https://smith.ai/ai-receptionist)).\n- **Ruby:** live receptionists rather than AI, with chat sold separately ([Ruby's plans page](https://www.ruby.com/plans-and-pricing/)).\n- **Rosie:** message taking with booking links sent by text; direct calendar booking and transfers are on a higher plan ([Rosie's pricing page](https://heyrosie.com/pricing)).\n- **Revo:** AI answering on published monthly plans, described below."
+            ],
+            "items": []
+          },
+          {
+            "title": "Three differences that change the shortlist",
+            "paragraphs": [
+              "- **Booking:** a calendar event, a captured time request and a job record in field service software are different outputs.\n- **Handoff:** a transfer to your employee and a vendor's live receptionist are different arrangements.\n- **Billing unit:** a minute, a call and a unique customer are not equivalent."
+            ],
+            "items": []
+          },
+          {
+            "title": "Ask every finalist for the same demo",
+            "paragraphs": [
+              "Give each one four situations: a routine estimate request, an existing customer changing a booking, an out-of-area request and an unavailable transfer recipient. Record what was captured and who owns the next step."
+            ],
+            "items": []
+          },
+          {
+            "title": "Where Revo fits",
+            "paragraphs": [
+              "Every Revo plan answers 24/7, books appointments with your script, hours and rules, sends SMS follow-up and logs call summaries, from $87.50/mo at launch. Transfers to your team, field service software connection, recordings and transcripts start on Crew. [See Revo's plans](/pricing)"
+            ],
+            "items": []
+          },
+          {
+            "title": "Frequently asked questions",
+            "paragraphs": [
+              "### Do all AI receptionists connect to the same field service software?\nNo. Compare the named integration and confirm the exact booking actions for your account.\n### Does human handoff mean the vendor supplies a receptionist?\nNot necessarily. A transfer to your team and a provider's live receptionist are different arrangements.\n### Which alternative is best?\nThere is no universal winner. Choose against your booking destination, handoff and written billing terms."
+            ],
+            "items": []
+          }
+        ],
+        "faqs": [],
+        "takeaway": "Review Revo’s current plans",
+        "sourcePaths": [
+          "https://www.avoca.ai/integrations/servicetitan",
+          "https://www.goodcall.com/pricing",
+          "https://sameday.ai/pricing",
+          "https://smith.ai/ai-receptionist",
+          "https://www.ruby.com/plans-and-pricing/",
+          "https://heyrosie.com/pricing",
+          "https://www.revoapp.ai/pricing"
+        ],
+        "template": "workflow",
+        "pricingVariant": "missed-calls",
+        "editorialDate": "2026-12-22",
+        "markdownArticle": {
+          "content": "# Choosing an AI Receptionist for Your Home Service Business\n\nIf you’re missing calls while out on jobs, comparing AI receptionist options can help you keep up. This guide explains how different services book appointments, transfer calls, and track usage, so you can pick the solution that fits your home service business needs.\n\nPublished by Revo, which sells an AI receptionist for home service businesses. Reviewed November 4, 2026.\n\n## Seven options and what sets them apart\n- **Avoca:** inbound answering and scheduling, with a [ServiceTitan integration](https://www.avoca.ai/integrations/servicetitan) that creates job records and a handoff to your customer service reps.\n- **Goodcall:** calendar booking, CRM updates, recordings, transcripts and transfers; [its pricing page](https://www.goodcall.com/pricing) counts unique customers rather than minutes.\n- **Sameday:** an AI customer service rep for home service calls, with ServiceTitan and Jobber scheduling workflows and escalation to your people ([Sameday's pricing page](https://sameday.ai/pricing)).\n- **Smith.ai:** AI scheduling, lead qualification, summaries and transfers, plus live-agent options ([Smith.ai's AI receptionist page](https://smith.ai/ai-receptionist)).\n- **Ruby:** live receptionists rather than AI, with chat sold separately ([Ruby's plans page](https://www.ruby.com/plans-and-pricing/)).\n- **Rosie:** message taking with booking links sent by text; direct calendar booking and transfers are on a higher plan ([Rosie's pricing page](https://heyrosie.com/pricing)).\n- **Revo:** AI answering on published monthly plans, described below.\n\n## Three differences that change the shortlist\n- **Booking:** a calendar event, a captured time request and a job record in field service software are different outputs.\n- **Handoff:** a transfer to your employee and a vendor's live receptionist are different arrangements.\n- **Billing unit:** a minute, a call and a unique customer are not equivalent.\n\n## Ask every finalist for the same demo\nGive each one four situations: a routine estimate request, an existing customer changing a booking, an out-of-area request and an unavailable transfer recipient. Record what was captured and who owns the next step.\n\n## Where Revo fits\nEvery Revo plan answers 24/7, books appointments with your script, hours and rules, sends SMS follow-up and logs call summaries, from $87.50/mo at launch. Transfers to your team, field service software connection, recordings and transcripts start on Crew. [See Revo's plans](/pricing)\n\n## Frequently asked questions\n### Do all AI receptionists connect to the same field service software?\nNo. Compare the named integration and confirm the exact booking actions for your account.\n### Does human handoff mean the vendor supplies a receptionist?\nNot necessarily. A transfer to your team and a provider's live receptionist are different arrangements.\n### Which alternative is best?\nThere is no universal winner. Choose against your booking destination, handoff and written billing terms.",
+          "sha256": "c17389a103484ced548ec7c0a36d27482470f0a87ed2396570ff46cf34543f23",
+          "assets": []
+        },
+        "related": [
+          "choose-virtual-receptionist",
+          "answering-service-cost",
+          "appointment-booking",
+          "compare/ai-vs-live-receptionist"
+        ]
+      }
+    },
+    {
+      "op": "update",
+      "record": {
+        "slug": "answerhero-answering-service",
+        "title": "AnswerHero Answering Service: Human vs AI vs Hybrid",
+        "description": "Compare human, AI, and hybrid call answering with AnswerHero. See which setup fits your business needs and how each model handles your calls.",
+        "navigationLabel": "Compare Answering Types",
+        "eyebrow": "Business Call Handling",
+        "lead": "AnswerHero lets you choose between human receptionists, AI receptionists, or a hybrid of both for answering your business calls. Each option handles calls differently and can affect your workflow. Decide which approach matches your business needs before comparing their monthly plans, as the way calls are managed will vary with each method.",
+        "intro": "AnswerHero lets you choose between human receptionists, AI receptionists, or a hybrid of both for answering your business calls. Each option handles calls differently and can affect your workflow. Decide which approach matches your business needs before comparing their monthly plans, as the way calls are managed will vary with each method.",
+        "sections": [
+          {
+            "title": "Confirm each card in writing",
+            "paragraphs": [
+              "In the version reviewed, the AI-only card did not show a numeric included allowance, and the hybrid cards did not all show the same AI rate. Treat both as questions for AnswerHero, not blanks to fill in yourself. Its FAQ also describes rounding and a charge for transferred calls, so confirm how they apply to your plan.\n\n- **Human:** which tasks the staffed plan includes and what counts toward its minutes.\n- **AI-only:** the allowance, chargeable time and outcome when the AI cannot finish.\n- **Hybrid:** which minutes belong to each stage and how each is charged."
+            ],
+            "items": []
+          },
+          {
+            "title": "Price one call from start to finish",
+            "paragraphs": [
+              "Use a fictional caller who asks whether you serve an address, requests an estimate and then asks for the office. Have AnswerHero show the message, appointment or transfer that results and the charge for each stage. A message with a preferred time is not an appointment in your calendar."
+            ],
+            "items": []
+          },
+          {
+            "title": "Where Revo fits",
+            "paragraphs": [
+              "Revo is an AI receptionist that starts from $87.50/mo at launch. Every plan answers 24/7, books appointments with your script, hours and rules, sends SMS follow-up and logs call summaries on a dashboard. Transfers to your own team start on Crew. [See Revo's plans](/pricing)"
+            ],
+            "items": []
+          },
+          {
+            "title": "Frequently asked questions",
+            "paragraphs": [
+              "### Does AnswerHero require a contract?\nIt advertises no contracts, but its FAQ describes notice before the end of a billing cycle. Read the terms and get the actual cancellation process.\n### Does Revo supply human receptionists?\nNo. Revo answers with AI. If contracted human handling is essential, evaluate a staffed option separately."
+            ],
+            "items": []
+          }
+        ],
+        "faqs": [],
+        "takeaway": "Review Revo’s current plans",
+        "sourcePaths": [
+          "https://answerhero.com/pricing-plans/",
+          "https://www.revoapp.ai/pricing"
+        ],
+        "template": "workflow",
+        "pricingVariant": "full",
+        "editorialDate": "2026-12-22",
+        "markdownArticle": {
+          "content": "# AnswerHero Answering Service: Human vs AI vs Hybrid\n\nAnswerHero lets you choose between human receptionists, AI receptionists, or a hybrid of both for answering your business calls. Each option handles calls differently and can affect your workflow. Decide which approach matches your business needs before comparing their monthly plans, as the way calls are managed will vary with each method.\n\nPublished by Revo, which sells an AI receptionist for home service businesses. Reviewed November 4, 2026.\n\n## Confirm each card in writing\nIn the version reviewed, the AI-only card did not show a numeric included allowance, and the hybrid cards did not all show the same AI rate. Treat both as questions for AnswerHero, not blanks to fill in yourself. Its FAQ also describes rounding and a charge for transferred calls, so confirm how they apply to your plan.\n\n- **Human:** which tasks the staffed plan includes and what counts toward its minutes.\n- **AI-only:** the allowance, chargeable time and outcome when the AI cannot finish.\n- **Hybrid:** which minutes belong to each stage and how each is charged.\n\n## Price one call from start to finish\nUse a fictional caller who asks whether you serve an address, requests an estimate and then asks for the office. Have AnswerHero show the message, appointment or transfer that results and the charge for each stage. A message with a preferred time is not an appointment in your calendar.\n\n## Where Revo fits\nRevo is an AI receptionist that starts from $87.50/mo at launch. Every plan answers 24/7, books appointments with your script, hours and rules, sends SMS follow-up and logs call summaries on a dashboard. Transfers to your own team start on Crew. [See Revo's plans](/pricing)\n\n## Frequently asked questions\n### Does AnswerHero require a contract?\nIt advertises no contracts, but its FAQ describes notice before the end of a billing cycle. Read the terms and get the actual cancellation process.\n### Does Revo supply human receptionists?\nNo. Revo answers with AI. If contracted human handling is essential, evaluate a staffed option separately.",
+          "sha256": "9539c8335aa08042fff5b393c82710084f18bb75ffe96a2fb0030b2bf7db43c5",
+          "assets": []
+        },
+        "related": []
+      }
+    }
+  ]
+}

@@ -1754,5 +1754,20 @@
       "updated ai-receptionist-under-100; back to draft until re-approved",
       "approved ai-receptionist-under-100"
     ]
+  },
+  {
+    "batchId": "2026-12-22-auto-2-pages",
+    "batchHash": "sha256:c25e542377234c46588f382fa811ce70c9e93f6f1a6569ea8ebb21645fc03da6",
+    "source": {
+      "kind": "owner-approved-exact-copy",
+      "reference": "Owner-approved exact public copy; evidence/2026-12-22/2026-12-22-auto-2-pages-approved-public-copy.txt SHA256 c01cd582c283189d3a64c3e08f97b20340914f6cb02f9671aac56046d60a38b2; keywords approved by Jorge Perez (owner) in Slack (message n8n-exec-185280-keywords@2026-12-22T17:22:39.607Z) and copy approved in Slack (message n8n-exec-185280-copy@2026-12-22T17:23:06.245Z) on December 22, 2026; implementation by the Revo SEO automation"
+    },
+    "appliedAt": "2026-12-22",
+    "changes": [
+      "updated compare/home-services-ai-receptionists; back to draft until re-approved",
+      "approved compare/home-services-ai-receptionists",
+      "updated answerhero-answering-service; back to draft until re-approved",
+      "approved answerhero-answering-service"
+    ]
   }
 ]
